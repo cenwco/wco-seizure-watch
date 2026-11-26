@@ -155,8 +155,8 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
     </section>
   </main>
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script src="vendor/d3.min.js"></script>
+<script src="vendor/topojson.min.js"></script>
 <script id="world" type="application/json">__WORLD__</script>
 <script id="geo" type="application/json">__GEO__</script>
 <script id="lbl" type="application/json">__LBL__</script>
