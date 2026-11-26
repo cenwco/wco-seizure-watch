@@ -1,8 +1,13 @@
 name: Daily seizure watch
 on:
   schedule:
-    - cron: "15 4 * * *"   # chaque jour 04:15 UTC
-  workflow_dispatch:
+    - cron: "15 4 * * *"   # chaque nuit 04:15 UTC : nouvelles données
+  push:
+    branches: [main]       # chaque version validée poussée sur main est déployée
+  workflow_dispatch:       # lancement manuel depuis l'onglet Actions
+concurrency:
+  group: pages
+  cancel-in-progress: false
 permissions:
   contents: write
   pages: write
