@@ -92,7 +92,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 </head>
 <body>
 <header class="top">
-  <div><div class="t" data-i="title">Open Source Seizure Watch</div><div class="s" data-i="unit">World Customs Organization · Enforcement Policy Unit · CEN Programme</div></div>
+  <div class="t" data-i="title">Open Source Seizure Watch</div>
   <span class="badge" data-i="badge">Prototype · open source news reports, not official WCO data</span>
 </header>
 <div class="wrap">
