@@ -62,7 +62,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 .small{font-size:.78rem;color:var(--muted);line-height:1.5}
 
 /* Motion board: dark operations-room look, scoped to its page */
-#p-motion{display:block}
+#p-motion:not([hidden]){display:block}
 .mo{background:#0b1420;color:#e8eef5;border-radius:12px;padding:16px;display:grid;gap:12px;font-family:var(--font)}
 .mo *{box-sizing:border-box}
 .mo .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px}
