@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seizure Watch Prototype</title>
+<title>WCO Seizure Watch</title>
 <style>
-:root{color-scheme:light;--bg:#EEF2F7;--panel:#FFFFFF;--edge:#D9E1EC;--ink:#2A2733;--muted:#5F6B7A;--blue:#2F6DB5;--navy:#1F4E8C;--tint:#EEF4FB;--tint2:#E5F1F8;--warn:#8a2b2b;--amber:#FBF1D8;--green:#EAF3E2;--now:#E8862B;--font:-apple-system,"Segoe UI",system-ui,Roboto,sans-serif}
+:root{color-scheme:light;--bg:#EEF2F7;--panel:#FFFFFF;--edge:#D9E1EC;--ink:#2A2733;--muted:#5F6B7A;--blue:#0064b1;--navy:#004b86;--sky:#00aeef;--tint:#EEF4FB;--tint2:#E5F1F8;--warn:#8a2b2b;--amber:#FBF1D8;--green:#EAF3E2;--now:#E8862B;--font:-apple-system,"Segoe UI",system-ui,Roboto,sans-serif}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1722;--panel:#162233;--edge:#243448;--ink:#E8EEF5;--muted:#9AA9BC;--tint:#1B2A3F;--tint2:#1B2A3F;--amber:#3A2F14;--green:#1F3320}}
 :root[data-theme="dark"]{--bg:#0F1722;--panel:#162233;--edge:#243448;--ink:#E8EEF5;--muted:#9AA9BC;--tint:#1B2A3F;--tint2:#1B2A3F;--amber:#3A2F14;--green:#1F3320}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px}
@@ -16,7 +16,7 @@
 .wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;padding:14px 16px;max-width:1440px;margin:0 auto}
 .nav{display:flex;flex-direction:column;gap:8px;align-self:start;position:sticky;top:14px;min-height:calc(100vh - 28px);background:var(--blue);border-radius:12px;padding:10px}
 .nav .note{margin-top:auto}
-.brand{background:#fff;border-radius:10px;padding:12px;display:grid;gap:6px;text-align:center}.brand .org{font-size:.68rem;font-weight:700;color:var(--blue);line-height:1.3}.brand .ttl{font-size:1.1rem;font-weight:700;color:var(--navy)}
+.brand{background:#fff;border-radius:10px;padding:12px 10px 10px;display:grid;gap:8px;text-align:center}.brand .logo{width:100%;height:auto;display:block}.brand .ttl{font-size:1.1rem;font-weight:700;color:var(--navy)}
 .lang{display:flex;border:1px solid rgba(255,255,255,.7);border-radius:8px;overflow:hidden}.lang button{flex:1;font:700 .9rem var(--font);letter-spacing:.06em;border:0;background:transparent;color:#fff;padding:9px 0;cursor:pointer}.lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
 .nav>button{font:500 .92rem var(--font);text-align:left;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:12px 12px;cursor:pointer}
 .nav>button[aria-current="page"]{background:rgba(255,255,255,.3);font-weight:700}
@@ -78,12 +78,12 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 </head>
 <body>
 <header class="top">
-  <div><div class="t" data-i="title">Open-Source Seizure Watch</div><div class="s" data-i="unit">World Customs Organization · Enforcement Policy Unit · CEN Programme</div></div>
-  <span class="badge" data-i="badge">Prototype · open-source news, not official WCO data</span>
+  <div><div class="t" data-i="title">Open Source Seizure Watch</div><div class="s" data-i="unit">World Customs Organization · Enforcement Policy Unit · CEN Programme</div></div>
+  <span class="badge" data-i="badge">Prototype · open source news reports, not official WCO data</span>
 </header>
 <div class="wrap">
   <nav class="nav" aria-label="Pages">
-    <div class="brand"><div class="org">World Customs Organization<br>Organisation mondiale des douanes</div><div class="ttl" data-i="nav_title">Seizure Watch</div></div>
+    <div class="brand"><img src="assets/wco_logo.svg" alt="World Customs Organization / Organisation mondiale des douanes" class="logo"><div class="ttl" data-i="nav_title">Seizure Watch</div></div>
     <div class="lang"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
     <button type="button" data-p="overview" aria-current="page" data-i="p_overview">Overview</button>
     <button type="button" data-p="watch" data-i="p_watch">Daily watch</button>
@@ -108,7 +108,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
       <div class="tile s6"><h3 data-i="t_com">Cases by commodity</h3><div class="bars" id="o-com"></div></div>
       <div class="tile s6"><h3 data-i="t_ctry">Cases by country of seizure</h3><div class="bars" id="o-ctry"></div></div>
       <div class="tile s6"><h3 data-i="t_conv">Conveyance</h3><div class="bars e" id="o-conv"></div></div>
-      <div class="tile s6"><h3 data-i="t_src">Source type</h3><div class="sub" data-i="t_src_sub">official customs and police sources versus media</div><div class="bars" id="o-src"></div></div>
+      <div class="tile s6"><h3 data-i="t_src">Source type</h3><div class="sub" data-i="t_src_sub">official Customs and police sources versus media</div><div class="bars" id="o-src"></div></div>
     </section>
 
     <section class="page" id="p-watch" hidden>
@@ -166,6 +166,8 @@ document.querySelectorAll("[data-i]").forEach(el=>{I18N.en[el.dataset.i]=el.text
 let LANG="en";const T=k=>(I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;
 const W=(en,fr,es)=>LANG==="fr"?fr:LANG==="es"?(es||en):en;
 const fmt=n=>Number(n).toLocaleString(LANG==="fr"?"fr-FR":LANG==="es"?"es-ES":"en-GB");
+const MFULL={en:["January","February","March","April","May","June","July","August","September","October","November","December"],fr:["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],es:["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]};
+const dfull=d=>{if(!d)return"";const p=d.split("-"),m=MFULL[LANG][+p[1]-1];return LANG==="es"?+p[2]+" de "+m+" de "+p[0]:+p[2]+" "+m+" "+p[0]};
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const cnt=(arr,f)=>{const m=new Map();for(const x of arr){const k=f(x);if(!k)continue;m.set(k,(m.get(k)||0)+1)}return[...m].sort((a,b)=>b[1]-a[1]||String(a[0]).localeCompare(String(b[0])))};
 const COM_FR={"Drugs":"Drogues","IPR":"DPI","Tobacco":"Tabac","Fauna and flora":"Faune et flore","Weapons and explosives":"Armes et explosifs","Medicine and pharmaceutical products":"Médicaments et produits pharmaceutiques","Currency":"Devises","Cultural objects":"Biens culturels","Beverages":"Boissons","Drug precursor chemicals":"Précurseurs chimiques","Other prohibitions and restrictions":"Autres prohibitions et restrictions","Tax and duty evasion":"Fraude fiscale et douanière","Radioactive and nuclear materials":"Matières radioactives et nucléaires","Pornography":"Pornographie"};
@@ -173,7 +175,7 @@ const LBL=JSON.parse($("lbl").textContent);
 const tr=v=>{if(!v||LANG==="en")return v;return String(v).split("; ").map(x=>{const h=LBL[x];return h?(h[LANG==="fr"?0:1]||x):x}).join("; ")};
 const cl=tr;
 function i18n(){document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=T(el.dataset.i)});const q=$("askq");q.placeholder=T("ph_ask");document.documentElement.lang=LANG;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===LANG));
-$("srcline").textContent=W("Cases published in open sources (customs and police press releases, specialised media), collected and classified automatically by the monitoring engine. Data to "+ASOF+". Facts can be wrong: verify through the link. Cite as “open-source news article”.","Cas publiés en sources ouvertes (communiqués des douanes et polices, médias spécialisés), collectés et classés automatiquement par le moteur de veille. Données au "+ASOF+". Les faits peuvent être erronés : vérifier via le lien. Citer comme « open-source news article ».","Casos publicados en fuentes abiertas (comunicados de aduanas y policía, medios especializados), recopilados y clasificados automáticamente por el motor de vigilancia. Datos a "+ASOF+". Los hechos pueden ser erróneos: verificar mediante el enlace. Citar como “open-source news article”.")}
+$("srcline").textContent=W("Cases published in open sources (Customs and police press releases, specialized media), collected and classified automatically by the monitoring engine. Data to "+dfull(ASOF)+". Facts are read automatically and can be wrong: verify through the link. Cite as “open source news article”.","Cas publiés en sources ouvertes (communiqués des douanes et polices, médias spécialisés), collectés et classés automatiquement par le moteur de veille. Données au "+dfull(ASOF)+". Les faits peuvent être erronés : vérifier via le lien. Citer comme « open-source news article ».","Casos publicados en fuentes abiertas (comunicados de aduanas y policía, medios especializados), recopilados y clasificados automáticamente por el motor de vigilancia. Datos a "+dfull(ASOF)+". Los hechos pueden ser erróneos: verificar mediante el enlace. Citar como “open-source news article”.")}
 function fillSel(el,vals,all){const cur=el.value;el.innerHTML='<option value="">'+all+'</option>'+vals.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(cl(v))+' ('+fmt(n)+')</option>').join("");el.value=vals.some(v=>v[0]===cur)?cur:""}
 function setup(){fillSel($("f-com"),cnt(ALL,e=>e.co),W("All","Toutes","Todas"));fillSel($("f-ctry"),cnt(ALL,e=>e.c),W("All","Tous","Todos"))}
 function view(){const per=+$("f-per").value,sc=$("f-scope").value,co=$("f-com").value,ct=$("f-ctry").value;const from=per?new Date(new Date(ASOF+"T00:00:00Z").getTime()-(per-1)*864e5).toISOString().slice(0,10):"";
@@ -183,10 +185,10 @@ const wk=d=>{const t=new Date(d+"T00:00:00Z"),dow=(t.getUTCDay()+6)%7;return new
 function weeks(el,rows,a0,a1){const m=new Map();rows.forEach(e=>{const k=wk(e.d);m.set(k,(m.get(k)||0)+1)});const ks=[...m.keys()].sort();if(!ks.length){el.innerHTML="";return}
 const first=new Date(ks[0]+"T00:00:00Z"),last=new Date(ks[ks.length-1]+"T00:00:00Z"),all=[];for(let t=first;t<=last;t=new Date(t.getTime()+7*864e5))all.push(t.toISOString().slice(0,10));
 const max=Math.max(...m.values());el.innerHTML=all.map(k=>'<i title="'+k+': '+(m.get(k)||0)+'" style="height:'+(100*(m.get(k)||0)/max).toFixed(1)+'%"></i>').join("");$(a0).textContent=all[0];$(a1).textContent=all[all.length-1]}
-function overview(v){$("k1").textContent=fmt(v.length);const e=v.filter(x=>x.e).length;$("k2").textContent=fmt(e);$("k3").textContent=v.length?Math.round(100*e/v.length)+" %":"–";$("k4").textContent=fmt(new Set(v.map(x=>x.c).filter(Boolean)).size);
+function overview(v){$("k1").textContent=fmt(v.length);const e=v.filter(x=>x.e).length;$("k2").textContent=fmt(e);$("k3").textContent=v.length?Math.round(100*e/v.length)+(LANG==="en"?"%":" %"):"–";$("k4").textContent=fmt(new Set(v.map(x=>x.c).filter(Boolean)).size);
 weeks($("o-weeks"),v,"ax0","ax1");bars($("o-com"),cnt(v,x=>x.co),cl);bars($("o-ctry"),cnt(v,x=>x.c).slice(0,20),tr);bars($("o-conv"),cnt(v,x=>x.cv),tr);
-bars($("o-src"),cnt(v,x=>x.st==="customs"||x.st==="police"||x.st==="government_other"||x.st==="prosecution"?W("Official (customs, police, prosecution)","Officielle (douane, police, parquet)","Oficial (aduanas, policía, fiscalía)"):x.st==="international"?W("International organisation","Organisation internationale","Organización internacional"):W("Media and other","Médias et autres","Medios y otros")))}
-function feed(v){const rows=v.slice(0,120);let last="",h="";rows.forEach(e=>{if(e.d!==last){last=e.d;h+='<div class="day">'+e.d+'</div>'}
+bars($("o-src"),cnt(v,x=>x.st==="customs"||x.st==="police"||x.st==="government_other"||x.st==="prosecution"?W("Official (Customs, police, prosecution)","Officielle (douane, police, parquet)","Oficial (Aduanas, policía, fiscalía)"):x.st==="international"?W("International organisation","Organisation internationale","Organización internacional"):W("Media and other","Médias et autres","Medios y otros")))}
+function feed(v){const rows=v.slice(0,120);let last="",h="";rows.forEach(e=>{if(e.d!==last){last=e.d;h+='<div class="day">'+dfull(e.d)+'</div>'}
 const off=e.st&&["customs","police","prosecution","government_other"].includes(e.st);
 h+='<div class="card'+(e.e?" e":"")+'"><div class="h"><span>'+esc(cl(e.co))+(e.c1?' · <span style="font-weight:400">'+esc(tr(e.c1))+'</span>':"")+'</span><span class="chip">'+esc(e.c||"?")+'</span>'+(e.e?'<span class="chip e">e-commerce</span>':"")+(off?'<span class="chip o">'+W("official source","source officielle","fuente oficial")+'</span>':"")+'</div>'
 +'<div class="m">'+esc(e.mo||"")+(e.q?' · '+fmt(e.q)+' '+esc(e.u||""):"")+(e.cv?' · '+esc(tr(e.cv)):"")+(e.cc?' · '+esc(tr(e.cc)):"")+((e.o||e.de)?' · '+esc([tr(e.o),tr(e.de)].filter(Boolean).join(" → ")):"")+'</div>'
@@ -250,10 +252,10 @@ let ct=ctrs.find(c=>n.includes(norm(c))||(LBL[c]&&LBL[c].some(x=>x&&n.includes(n
 if(ct){rows=rows.filter(e=>e.c===ct);parts.push(ct)}
 const scope=parts.length?" ("+parts.join(", ")+")":"";
 if(/official|officiel/.test(n)){const off=rows.filter(e=>["customs","police","prosecution","government_other"].includes(e.st)).length;return W(`${fmt(off)} of ${fmt(rows.length)} cases${scope} come from an official source (customs, police or prosecution), that is ${rows.length?Math.round(100*off/rows.length):0} %.`,`${fmt(off)} cas sur ${fmt(rows.length)}${scope} proviennent d'une source officielle (douane, police ou parquet), soit ${rows.length?Math.round(100*off/rows.length):0} %.`)}
-if(/latest|last cases|derniers cas|recent/.test(n)){const r=rows.slice(0,5);return W(`The ${r.length} most recent cases${scope}:`,`Les ${r.length} cas les plus récents${scope} :`)+"<table>"+r.map(e=>`<tr><td>${e.d}</td><td>${esc(tr(e.c)||"")}</td><td>${esc(cl(e.co))}</td><td><a href="${esc(e.url||"#")}" target="_blank" rel="noopener">${esc(e.src||"link")}</a></td></tr>`).join("")+"</table>"}
+if(/latest|last cases|derniers cas|recent/.test(n)){const r=rows.slice(0,5);return W(`The ${r.length} most recent cases${scope}:`,`Les ${r.length} cas les plus récents${scope} :`)+"<table>"+r.map(e=>`<tr><td>${dfull(e.d)}</td><td>${esc(tr(e.c)||"")}</td><td>${esc(cl(e.co))}</td><td><a href="${esc(e.url||"#")}" target="_blank" rel="noopener">${esc(e.src||"link")}</a></td></tr>`).join("")+"</table>"}
 if(/which countr|quels pays|where|ou /.test(n)||(/top|principal|most|plus/.test(n)&&/countr|pays/.test(n))){const t=cnt(rows,e=>e.c).slice(0,8);return W(`Countries with the most published cases${scope}:`,`Pays avec le plus de cas publiés${scope} :`,`Países con más casos publicados${scope}:`)+"<table>"+t.map(x=>`<tr><td>${esc(tr(x[0]))}</td><td>${fmt(x[1])}</td></tr>`).join("")+"</table>"}
 if(/top|principal|most|plus|which commod|quelles marchandises|what is seized|ce qui est saisi/.test(n)){const t=cnt(rows,e=>e.co).slice(0,8);return W(`Main commodities${scope}:`,`Principales marchandises${scope} :`)+"<table>"+t.map(x=>`<tr><td>${esc(cl(x[0]))}</td><td>${fmt(x[1])}</td></tr>`).join("")+"</table>"}
-const e=rows.filter(x=>x.e).length;return W(`${fmt(rows.length)} published cases${scope}, of which ${fmt(e)} flagged e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), in ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} countries. Data to ${ASOF}.`,`${fmt(rows.length)} cas publiés${scope}, dont ${fmt(e)} marqués e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), dans ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} pays. Données au ${ASOF}.`)}
+const e=rows.filter(x=>x.e).length;return W(`${fmt(rows.length)} published cases${scope}, of which ${fmt(e)} flagged e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), in ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} countries. Data to ${dfull(ASOF)}.`,`${fmt(rows.length)} cas publiés${scope}, dont ${fmt(e)} marqués e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), dans ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} pays. Données au ${dfull(ASOF)}.`)}
 function ask(){const q=$("askq").value.trim();if(!q)return;const m=$("msgs");m.insertAdjacentHTML("beforeend",'<div class="msg q">'+esc(q)+'</div>');m.insertAdjacentHTML("beforeend",'<div class="msg a">'+answer(q)+'</div>');m.scrollTop=m.scrollHeight;$("askq").value=""}
 $("askf").addEventListener("submit",e=>{e.preventDefault();ask()});
 /* nav & render */
