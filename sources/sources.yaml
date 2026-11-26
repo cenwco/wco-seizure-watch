@@ -1,0 +1,5141 @@
+version: 1
+note: Generated from Source_Registry_v1.xlsx (453 sources). Regenerate from the latest source_registry.xlsx (666 sources)
+  when available.
+sources:
+- id: SRC-0017
+  name: Australian Border Force (ABF)
+  country: Australia
+  url: https://www.abf.gov.au/newsroom-subsite/Pages/default.aspx
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - air cargo
+  - mail
+  - e-commerce
+  - parcels
+  - low value goods
+  - international mail
+- id: SRC-0027
+  name: Belgian Customs & Excise
+  country: Belgium
+  url: https://finances.belgium.be/fr/douanes_accises/propos-de-lagda/communiques-de-presse
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - petits colis
+  - envois de faible valeur
+  - colis
+  - Liège
+  - H7
+- id: SRC-0081
+  name: Belgium Press Center
+  country: Belgium
+  url: https://news.belgium.be/nl
+  type: government_other
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0008
+  name: Aduana Nacional
+  country: Bolivia
+  url: https://www.aduana.gob.bo/p-gina-de-notas-de-prensa
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - comercio electrónico
+  - courier
+  - encomiendas
+  - envíos postales
+  - mensajería
+- id: SRC-0002
+  name: Receita Federal
+  country: Brazil
+  url: https://www.gov.br/receitafederal/pt-br/assuntos/noticias
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - Remessa Conforme
+  - remessas postais
+  - remessas expressas
+  - encomendas internacionais
+  - courier
+  - comércio eletrônico
+- id: SRC-0088
+  name: Brazil Federal Police
+  country: Brazil
+  url: https://www.gov.br/pf/pt-br/assuntos/noticias
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0090
+  name: Brazil Highway Police
+  country: Brazil
+  url: https://www.gov.br/prf/pt-br/noticias
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0013
+  name: Servicio Nacional de Aduanas
+  country: Chile
+  url: https://www.aduana.cl/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - comercio electrónico
+  - courier
+  - envíos expresos
+  - envíos postales
+  - encomiendas
+- id: SRC-0021
+  name: General Administration of Customs (GACC)
+  country: China
+  url: http://english.customs.gov.cn/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - 跨境电子商务
+  - 跨境电商
+  - 跨境电商零售进口
+  - 快件
+  - 邮件
+  - cross-border e-commerce
+- id: SRC-0010
+  name: Servicio Nacional de Aduana del Ecuador (SENAE)
+  country: Ecuador
+  url: https://www.aduana.gob.ec/noticias/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - courier
+  - mensajería acelerada
+  - 4x4
+  - comercio electrónico
+  - encomiendas
+- id: SRC-0152
+  name: Ecuador, Policia
+  country: Ecuador
+  url: https://noticias.policia.gob.ec/
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0026
+  name: Direction générale des douanes et droits indirects
+  country: France
+  url: https://www.douane.gouv.fr/actualites
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - achats en ligne
+  - commerce électronique
+  - colis
+  - fret express
+  - envois de faible valeur
+- id: SRC-0163
+  name: France Coastguard
+  country: France
+  url: https://www.premar-atlantique.gouv.fr/communiques-presse.html
+  type: navy_coastguard
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0166
+  name: France Customs
+  country: France
+  url: https://www.douane.gouv.fr/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0167
+  name: France Customs News
+  country: France
+  url: https://www.douane.gouv.fr/la-douane/espace-presse
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0025
+  name: Zoll
+  country: Germany
+  url: https://www.zoll.de/SharedDocs/Pressemitteilungen/DE/Pressemitteilungen.html
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - E-Commerce
+  - Kleinsendungen
+  - Expresssendungen
+  - Postsendungen
+  - Onlinehandel
+  - Paketsendungen
+- id: SRC-0182
+  name: Germany Presseportal
+  country: Germany
+  url: http://www.presseportal.de/blaulicht/
+  type: government_other
+  tier: Tier 1
+  priority: high
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0183
+  name: Germany Presseportal
+  country: Germany
+  url: http://www.presseportal.de/polizeipresse/p_dienststellen.htx
+  type: government_other
+  tier: Tier 1
+  priority: high
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0184
+  name: Germany Presseportal 'Schmuggel'
+  country: Germany
+  url: http://www.presseportal.de/blaulicht/top/schmuggel
+  type: government_other
+  tier: Tier 1
+  priority: high
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0020
+  name: Customs & Excise Department
+  country: Hong Kong
+  url: https://www.customs.gov.hk/en/customs-announcement/press-release/index.html
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - parcel
+  - express parcel
+  - courier
+  - air cargo
+  - e-commerce
+  - postal parcel
+- id: SRC-0018
+  name: Central Board of Indirect Taxes & Customs (CBIC)
+  country: India
+  url: https://www.cbic.gov.in/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - ECCS
+  - courier
+  - express cargo
+  - e-commerce
+  - Courier Bill of Entry
+  - RTO
+  - Return to Origin
+- id: SRC-0022
+  name: Ministry of Finance / Japan Customs
+  country: Japan
+  url: https://www.customs.go.jp/news/hodo.htm
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - 越境EC
+  - 通販貨物
+  - 少額貨物
+  - 国際郵便
+  - 国際スピード郵便
+  - 急送貨物
+- id: SRC-0005
+  name: State Customs Service
+  country: Kyrgyzstan
+  url: https://www.customs.gov.kg/site/ru/master/customskg
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - электронная торговля
+  - посылки
+  - экспресс
+  - почтовые отправления
+  - маркетплейс
+- id: SRC-0015
+  name: Agencia Nacional de Aduanas de México (ANAM)
+  country: Mexico
+  url: https://www.anam.gob.mx/comunicados-de-prensa-2026
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce, comercio electrónico, mensajería, paquetería, procedimiento simplificado, importaciones simplificadas, courier,
+    de minimis
+- id: SRC-0024
+  name: Douane Nederland
+  country: Netherlands
+  url: https://www.douane.nl/nieuws/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - DECO
+  - kleine zendingen
+  - pakketten
+  - postzendingen
+- id: SRC-0264
+  name: Netherlands Customs (no news)
+  country: Netherlands
+  url: http://www.douane.nl/sitemap/en/
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0270
+  name: Netherlands Public Prosecution Service
+  country: Netherlands
+  url: https://www.om.nl/actueel
+  type: prosecution
+  tier: Tier 1
+  priority: high
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0271
+  name: Netherlands, Police
+  country: Netherlands
+  url: https://www.politie.nl/nieuws
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0287
+  name: Panama Aeronaval
+  country: Panama
+  url: http://www.aeronaval.gob.pa/?op=noticias
+  type: navy_coastguard
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0288
+  name: Panama Police
+  country: Panama
+  url: http://www.policia.gob.pa/
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0326
+  name: Portugal, Policia Judiciaria
+  country: Portugal
+  url: https://www.policiajudiciaria.pt/noticias/
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0327
+  name: Portugal, Policia Judiciaria
+  country: Portugal
+  url: https://www.policiajudiciaria.pt/
+  type: police
+  tier: Tier 1
+  priority: high
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0023
+  name: Border Force / Home Office
+  country: United Kingdom
+  url: https://www.gov.uk/search/news-and-communications?organisations%5B%5D=border-force
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - low value imports
+  - parcels
+  - e-commerce
+  - postal
+  - express freight
+  - courier
+- id: SRC-0407
+  name: UK National Crime Agency
+  country: United Kingdom
+  url: http://nationalcrimeagency.gov.uk/news
+  type: government_other
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0001
+  name: U.S. Customs and Border Protection (CBP)
+  country: United States
+  url: https://www.cbp.gov/newsroom
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - de minimis
+  - Section 321
+  - express consignment
+  - low-value shipment
+  - international mail
+- id: SRC-0004
+  name: Customs Committee
+  country: Uzbekistan
+  url: https://www.customs.uz/uz/news/index
+  type: customs
+  tier: Tier 1
+  priority: high
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - elektron tijorat
+  - электронная коммерция
+  - e-commerce
+  - express
+  - pochta
+  - courier
+- id: SRC-0056
+  name: Albania Customs
+  country: Albania
+  url: http://www.dogana.gov.al/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0057
+  name: Albania Police
+  country: Albania
+  url: https://asp.gov.al/?cat=15
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0058
+  name: Albania Prosecuter's Office
+  country: Albania
+  url: http://www.pp.gov.al/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0059
+  name: Andorra Police
+  country: Andorra
+  url: https://www.policia.ad/ca/noticies/categoria/noticies/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0060
+  name: Antilles, BES, Curacao, St. Maarten, Prosecution Office
+  country: Antilles
+  url: https://www.openbaarministerie.org/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0065
+  name: Armenia, Customs
+  country: Armenia
+  url: https://www.petekamutner.am/mdNews.aspx?sid=cs
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0068
+  name: Austria
+  country: Austria
+  url: https://www.bmf.gv.at/presse/pressemeldungen.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0069
+  name: Austria Police
+  country: Austria
+  url: https://www.polizei.gv.at/wien/lpd/start.aspx
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0072
+  name: Belarus Customs
+  country: Belarus
+  url: https://www.customs.gov.by/news
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0073
+  name: Belarus Customs
+  country: Belarus
+  url: https://www.customs.gov.by/eng/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0074
+  name: Belarus Border Guard
+  country: Belarus
+  url: https://gpk.gov.by/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0075
+  name: Belgium Customs
+  country: Belgium
+  url: https://financien.belgium.be/nl/Actueel/overview?f%5B0%5D=field_themes%3A56
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0076
+  name: Belgium Customs
+  country: Belgium
+  url: https://financien.belgium.be/nl/douane_accijnzen/over-de-aada/persberichten
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0077
+  name: Belgium Police (in Dutch)
+  country: Belgium
+  url: https://www.politie.be/5998/nl/pers
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0078
+  name: Belgium Police (in French)
+  country: Belgium
+  url: https://www.police.be/5998/fr/presse
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0079
+  name: Belgium Prosecuter Office
+  country: Belgium
+  url: http://justitie.belgium.be/nl/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0080
+  name: Belgium Prosecuter Office
+  country: Belgium
+  url: https://www.om-mp.be/nl/onze-publicaties?f%5B0%5D=type%3A2&f%5B1%5D=type%3A3
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0082
+  name: Bolivia
+  country: Bolivia
+  url: http://www.felcn.gob.bo/Noticias_Anteriores.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0083
+  name: Bolivia
+  country: Bolivia
+  url: http://www.felcn.gob.bo/#ultimas_noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0084
+  name: Bolivia Fiscalia
+  country: Bolivia
+  url: https://www.fiscalia.gob.bo/noticias/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0049
+  name: Borderpol
+  country: Borderpol
+  url: http://www.borderpol.org/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0086
+  name: Bosnia & Herzegovina Border Police
+  country: Bosnia & Herzegovina Border Police
+  url: http://www.granpol.gov.ba/Publication/Category/1?pageId=22
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0085
+  name: Bosnia & Herzegovina Customs
+  country: Bosnia & Herzegovina Customs
+  url: http://www.new.uino.gov.ba/hr/clanci/novosti
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0087
+  name: Brazil Airforce
+  country: Brazil
+  url: http://www.fab.mil.br/noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0089
+  name: Brazil Sindireceita
+  country: Brazil
+  url: https://sindireceita.org.br/noticias/categorias/aduana
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0091
+  name: Brazil Navy
+  country: Brazil
+  url: https://www.agencia.marinha.mil.br/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0092
+  name: Brazil Policia Civil Santa Catarina
+  country: Brazil
+  url: https://pc.sc.gov.br//?page_id=1258
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0093
+  name: Brazil Policia Militar Parana
+  country: Brazil
+  url: https://www.pmpr.pr.gov.br/Noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0094
+  name: Brazil Policia Militar
+  country: Brazil
+  url: https://portaldenoticias.policiamilitar.sp.gov.br/noticias/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0095
+  name: Brazil Policia Civil Espírito Santo
+  country: Brazil
+  url: https://pc.es.gov.br/Noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0096
+  name: Brazil Policia Civil Parana
+  country: Brazil
+  url: http://www.policiacivil.pr.gov.br/Agencia-de-Noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0097
+  name: Brazil Policia Civil Rio Grande do Sul
+  country: Brazil
+  url: https://www.pc.rs.gov.br/noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0098
+  name: Brazil Policia Civil Sao Paulo
+  country: Brazil
+  url: https://www.policiacivil.sp.gov.br/portal/faces/pages_home/noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0099
+  name: Brazil, Sao Paulo
+  country: Brazil
+  url: https://www.saopaulo.sp.gov.br/spnoticias/ultimas-noticias/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0100
+  name: Brazil, Sao Paulo
+  country: Brazil
+  url: https://www.agenciasp.sp.gov.br/editoria/seguranca-publica/?s=cocaina&post_types=post,especiais,artigos
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0101
+  name: Brazil, Seguranca Parana
+  country: Brazil
+  url: https://www.seguranca.pr.gov.br/Agencia-de-Noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0103
+  name: Brazil Port Guard
+  country: Brazil
+  url: https://angpb.org.br/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0106
+  name: Bulgaria, Ministry of Interior (Bulgarian)
+  country: Bulgaria
+  url: https://www.mvr.bg/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0107
+  name: Bulgaria, Ministry of interior (Bulgarian)
+  country: Bulgaria
+  url: https://tinyurl.com/mr9f3nv7
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0432
+  name: CBP media releases
+  country: CBP media releases
+  url: http://www.cbp.gov/newsroom/media-releases/all
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0433
+  name: CBP news
+  country: CBP news
+  url: http://www.cbp.gov/newsroom/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0030
+  name: CEN
+  country: CEN
+  url: http://www.wcoomd.org/cen.htm
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0031
+  name: CEN (new)
+  country: CEN
+  url: https://newcen.wcoomd.org/ncen/login/login-form.jsp
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0032
+  name: CENComm (VeRIL)
+  country: CENComm
+  url: https://cencomm3.wcoomd.org/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0108
+  name: Cabo Verde, Policia Judiciaria
+  country: Cabo Verde
+  url: http://pj.gov.cv/category/noticia/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0109
+  name: Cameroon Customs
+  country: Cameroon
+  url: http://www.douanes.cm/douanes-cameroun/presse/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0110
+  name: Canada CBSA
+  country: Canada
+  url: http://www.cbsa.gc.ca/media/menu-eng.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0111
+  name: Canada CBSA
+  country: Canada
+  url: http://www.cbsa.gc.ca/menu-eng.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0112
+  name: Canada CBSA
+  country: Canada
+  url: http://www.cbsa-asfc.gc.ca/media/menu-eng.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0114
+  name: Canada RCMP
+  country: Canada
+  url: https://www.rcmp-grc.gc.ca/en/news
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0115
+  name: Canada RCMP in BC
+  country: Canada
+  url: http://bc.rcmp.ca/ViewPage.action?siteNodeId=28&languageId=1&contentId=-1
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0116
+  name: Canada RCMP Criminal Operations News
+  country: Canada
+  url: http://www.bc.rcmp.ca/ViewPage.action?siteNodeId=690&languageId=1&contentId=-1
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0117
+  name: Chili
+  country: Chile
+  url: https://www.aduana.cl/aduana/site/edic/base/port/aduana_informa.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0118
+  name: Chili Fiscalia Regional
+  country: Chile
+  url: https://www.fiscaliadechile.cl/index.php/actualidad/noticias/regionales
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0119
+  name: Chili Fiscalia Procecution Office
+  country: Chile
+  url: https://www.fiscaliadechile.cl/actualidad/noticias/nacionales
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0120
+  name: Chili, Ministro del Interior
+  country: Chile
+  url: https://www.interior.gob.cl/noticias/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0121
+  name: Chili, Armada
+  country: Chile
+  url: https://www.armada.cl/armada/site/tax/port/all/taxport_1___1.html
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0122
+  name: China (EN)
+  country: China
+  url: http://english.customs.gov.cn/newsroom/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0123
+  name: China (CN )
+  country: China
+  url: http://www.customs.gov.cn/customs/xwfb34/302425/index.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0124
+  name: Colombia
+  country: Colombia
+  url: https://cse.google.com/cse?cx=005388476028287253408:vy6wk7y61sc
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0125
+  name: Colombia Army
+  country: Colombia
+  url: https://www.ejercito.mil.co/noticias/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0126
+  name: Colombia Defense
+  country: Colombia
+  url: http://www.mindefensa.gov.co/irj/portal/Mindefensa
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0127
+  name: Colombia Fiscalia Seccionales
+  country: Colombia
+  url: http://www.fiscalia.gov.co/colombia/servicios-de-informacion-al-ciudadano/noticias-seccionales/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0128
+  name: Colombia Fiscalia
+  country: Colombia
+  url: https://www.fiscalia.gov.co/colombia/category/narcotrafico/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0129
+  name: Colombia Military Forces English
+  country: Colombia
+  url: https://www.cgfm.mil.co/en?cat=36
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0130
+  name: Colombia Military Forces Spanish
+  country: Colombia
+  url: https://www.cgfm.mil.co/es/noticias
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0131
+  name: Colombia Navy
+  country: Colombia
+  url: https://www.armada.mil.co/es/node/62349
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0132
+  name: Colombia Police
+  country: Colombia
+  url: https://www.policia.gov.co/noticias?fecha%5Bmin%5D=&fecha%5Bmax%5D=&field_noticia_ciudad_1=All&palabra_clave=cocaina
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0133
+  name: Colombia Asociación de Empresas Seguras
+  country: Colombia
+  url: http://aes.org.co/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0134
+  name: Colombia CIMCON
+  country: Colombia
+  url: http://cimcon.armada.mil.co/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0135
+  name: Costa Rica
+  country: Costa Rica
+  url: http://www.seguridadpublica.go.cr/sala_prensa/comunicados.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0054
+  name: Crimeorg ( not LE website )
+  country: Crimeorg
+  url: http://crimorg.com/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0136
+  name: Croatia Border police
+  country: Croatia
+  url: https://mup.gov.hr/vijesti-8/8
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0137
+  name: Croatia Police Osijek
+  country: Croatia
+  url: https://osjecko-baranjska-policija.gov.hr/vijesti/8
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0138
+  name: Croatia Customs
+  country: Croatia
+  url: https://carina.gov.hr/vijesti/8
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0139
+  name: Cuba
+  country: Cuba
+  url: http://www.aduana.gob.cu/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0044
+  name: Customs Museums
+  country: Customs Museums
+  url: http://www.customsmuseums.org/association.php?about
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0043
+  name: Customs collector
+  country: Customs collector
+  url: http://www.customscollector.com/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0038
+  name: Customs worldwide
+  country: Customs worldwide
+  url: http://www.visahq.com/customs/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0039
+  name: Customs worldwide
+  country: Customs worldwide
+  url: http://www.jctrans.net/tool/National.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0040
+  name: Customs worldwide
+  country: Customs worldwide
+  url: http://www.customscollector.com/customs-links/official-links.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0140
+  name: Cyprus Police
+  country: Cyprus
+  url: https://www.police.gov.cy/police/police.nsf/index_gr/index_gr?opendocument
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0141
+  name: Czech Republic
+  country: Czech Republic
+  url: http://www.celnisprava.cz/cz/tiskove-zpravy/Stranky/default.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0142
+  name: Denmark
+  country: Denmark
+  url: http://www.skat.dk/skat.aspx?oid=71701&ik_navn=subtree
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0143
+  name: Denmark Police
+  country: Denmark
+  url: https://politi.dk/nyhedsliste
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0144
+  name: Denmark Customs
+  country: Denmark
+  url: https://www.toldst.dk/nyheder/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0051
+  name: Documents
+  country: Documents
+  url: http://www.edisontd.net/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0146
+  name: Dominica Police
+  country: Dominica
+  url: https://www.policianacional.gob.do/noticias/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0147
+  name: Dominica Customs
+  country: Dominica
+  url: http://www.aduanas.gob.do/noticias
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0148
+  name: Dominica
+  country: Dominica
+  url: http://www.pgr.gob.do/category/noticias/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0149
+  name: Dubai Customs
+  country: Dubai
+  url: http://www.dubaicustoms.gov.ae/en/NewsCenter/Pages/News.aspx
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0150
+  name: Dubai Police
+  country: Dubai
+  url: https://www.dubaipolice.gov.ae/wps/portal/home/mediacenter
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0151
+  name: Dubai Police
+  country: Dubai
+  url: https://www.dubaipolice.gov.ae/wps/portal/home/mediacenter/news
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0055
+  name: Dutch Caribbean (Coastguard)
+  country: Dutch Caribbean
+  url: http://www.kustwacht.org/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0153
+  name: Ecuador, Fiscalia
+  country: Ecuador
+  url: https://www.fiscalia.gob.ec/sala-de-prensa/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0154
+  name: Ecuador, Ministerio de Defensa Nacional
+  country: Ecuador
+  url: http://www.defensa.gob.ec/noticias/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0155
+  name: Ecuador, Ministerio del Interior
+  country: Ecuador
+  url: https://www.ministeriodegobierno.gob.ec/noticias/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0156
+  name: Egypt, Port Said
+  country: Egypt
+  url: http://www.portsaid.gov.eg/default.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0157
+  name: El Salvador
+  country: El Salvador
+  url: https://www.pnc.gob.sv/category/noticias/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0158
+  name: Estonia
+  country: Estonia
+  url: https://www.emta.ee/search/keywords/eraklient/type/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0159
+  name: Estonia
+  country: Estonia
+  url: https://www.prokuratuur.ee/search/type/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0046
+  name: Eurodouane
+  country: Eurodouane
+  url: http://www.eurodouane.com/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0160
+  name: Europe OLAF
+  country: Europe
+  url: http://ec.europa.eu/anti-fraud/media-corner/all-news_nl
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0161
+  name: Finland
+  country: Finland
+  url: http://www.tulli.fi/fi/index.jsp
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0162
+  name: Finland
+  country: Finland
+  url: https://www.epressi.com/mediapankki/tiedotteet.html?mediabank=212
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0164
+  name: France Maritime Prefect for the Mediterranean
+  country: France
+  url: https://www.premar-mediterranee.gouv.fr/communiques-presse
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0165
+  name: France Polynesia
+  country: France
+  url: https://www.polynesie-francaise.pref.gouv.fr/Actualites/Communiques-de-presse/2026
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0168
+  name: France Gendarmerie
+  country: France
+  url: https://www.gendinfo.fr/actualites/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0169
+  name: France Gendarmerie
+  country: France
+  url: https://www.gendarmerie.interieur.gouv.fr/gendinfo/recherche?query=&site=all&sort=date-desc
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0170
+  name: France Interieur
+  country: France
+  url: http://www.interieur.gouv.fr/Actualites/Communiques
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0171
+  name: France Navy
+  country: France
+  url: https://www.defense.gouv.fr/salle-de-presse
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0172
+  name: France MiLDT
+  country: France
+  url: http://www.drogues.gouv.fr/actualites/toutes-les-actualites
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0173
+  name: France Ministère de l'Économie et des Finances
+  country: France
+  url: https://presse.economie.gouv.fr/?s=+&type=communiques-de-presse
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: fr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0050
+  name: Frontex
+  country: Frontex
+  url: http://frontex.europa.eu/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0174
+  name: Georgia Revenue
+  country: Georgia
+  url: https://www.rs.ge/home-en
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0175
+  name: Georgia Police
+  country: Georgia
+  url: http://police.ge/en/press-center/news
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0176
+  name: Germany BKA
+  country: Germany
+  url: http://www.bka.de/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0177
+  name: Germany BKA
+  country: Germany
+  url: https://www.bka.de/DE/AktuelleInformationen/AktuelleMeldungen/Pressemeldungen/pressemitteilungen_node.html
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0180
+  name: Germany Polizei
+  country: Germany
+  url: https://www.polizei.de/Polizei/DE/Home/home_node.html
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0181
+  name: Germany Budespolizei
+  country: Germany
+  url: https://www.bundespolizei.de/Web/DE/Service/Presse/02Pressemitteilungen/aktuellePressemitteilungen_node.html
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0185
+  name: Germany Police News
+  country: Germany
+  url: https://polizei.news/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0187
+  name: Greece Coastguard
+  country: Greece
+  url: http://www.hcg.gr/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0188
+  name: Greece Coastguard
+  country: Greece
+  url: https://www.hcg.gr/el/epikairothta/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0189
+  name: Greece Ministry of Mercantile Marine
+  country: Greece
+  url: https://www.ynanp.gr/en/press-and-communications-office/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0190
+  name: Greece Customs
+  country: Greece
+  url: https://portal.gsis.gr/portal/page/portal/ICISnet/news/announcements
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0191
+  name: Greece Min. of Finance
+  country: Greece
+  url: https://www.minfin.gr/web/guest/anakoinoseis
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0192
+  name: Greece Min. Finance Press
+  country: Greece
+  url: https://www.minfin.gr/web/guest/deltia-typou
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0193
+  name: Greece Tax Service
+  country: Greece
+  url: https://www.aade.gr/deltia-typoy-anakoinoseis
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0194
+  name: Greece Police 1
+  country: Greece
+  url: http://www.astynomia.gr/index.php?option=ozo_content&perform=view&id=2957&Itemid=529%E2%8C%A9=
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0195
+  name: Greece Police 2
+  country: Greece
+  url: http://astynomia.gr/newsite.php?%E2%8C%A9=
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0196
+  name: Guatemala Ministerio de Gobernacion
+  country: Guatemala
+  url: http://mingob.gob.gt/category/noticias/actualidad/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0197
+  name: Guatemala Ministerio Publico
+  country: Guatemala
+  url: https://www.mp.gob.gt/noticias/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0198
+  name: Guatemala Policia SCAIA
+  country: Guatemala
+  url: https://pnc.gob.gt/category/noticias-y-eventos/especialidades/sgaia/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0199
+  name: Guatemala (Government newspaper)
+  country: Guatemala
+  url: https://dca.gob.gt/noticias-guatemala-diario-centro-america/?s=cocaina
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0200
+  name: Guyana
+  country: Guyana
+  url: https://www.gra.gov.gy/category/latest-news/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0201
+  name: Honduras
+  country: Honduras
+  url: https://www.policianacional.gob.hn/noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0202
+  name: Honduras Ministerio Publico
+  country: Honduras
+  url: https://www.mp.hn/index.php/author-login
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0206
+  name: Hong Kong Government
+  country: Hong Kong
+  url: http://www.info.gov.hk/gia/general/today.htm
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0207
+  name: Hong Kong Government (Law & Order)
+  country: Hong Kong
+  url: http://www.news.gov.hk/en/categories/law_order/index.shtml
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0208
+  name: Hungary
+  country: Hungary
+  url: http://nav.gov.hu/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0209
+  name: Iceland Customs
+  country: Iceland
+  url: https://www.tollur.is/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0210
+  name: Iceland Coastguard
+  country: Iceland
+  url: http://www.lhg.is/frettirogutgafa/frettir/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0211
+  name: 'India (search Min. of Finance and Date: ''all'' )'
+  country: India
+  url: https://pib.gov.in/allRel.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0213
+  name: Ireland, Gardai
+  country: Ireland
+  url: https://www.garda.ie/en/About-Us/Our-Departments/Office-of-Corporate-Communications/News-Media/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0216
+  name: Italy
+  country: Italy
+  url: http://www.carabinieri.it/in-vostro-aiuto/informazioni/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: it
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0218
+  name: Italy
+  country: Italy
+  url: https://www.agenziadoganemonopoli.gov.it/portale/lagenzia/dogane-comunica/novita-dogane
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: it
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0219
+  name: Jamaica Customs
+  country: Jamaica
+  url: http://www.jacustoms.gov.jm/index.php
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0220
+  name: Jamaica Constabulary Force
+  country: Jamaica
+  url: https://jcf.gov.jm/jcfnews/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0221
+  name: Japan (major seizures)
+  country: Japan
+  url: http://www.customs.go.jp/tokyo/english/iio/iio-top.htm
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0222
+  name: Jordan (News Agency)
+  country: Jordan
+  url: http://petra.gov.jo/Include/Main.jsp?lang=ar
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0223
+  name: Jordan Customs
+  country: Jordan
+  url: https://www.customs.gov.jo/ar/CMS_Contents_All.aspx?SiteId=1&SubSiteId=1
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0224
+  name: Kazakhstan
+  country: Kazakhstan
+  url: https://www.gov.kz/memleket/entities/shekaraknb?lang=kk
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0225
+  name: Korea
+  country: Korea
+  url: https://www.customs.go.kr/kcs/main.do
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0226
+  name: Kosovo Customs
+  country: Kosovo
+  url: http://www.dogana-ks.org/?cid=2,12
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0227
+  name: Kosovo Police
+  country: Kosovo
+  url: http://www.kosovopolice.com/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0228
+  name: Kosovo Police English
+  country: Kosovo
+  url: https://www.kosovopolice.com/en/latest-news/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0229
+  name: Kuwait Cust oms
+  country: Kuwait
+  url: http://customs.gov.kw/News/AllNews
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0230
+  name: Kyrgyz Republic
+  country: Kyrgyz Republic
+  url: http://www.customs.gov.kg/?lang=ru
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0231
+  name: Latvia
+  country: Latvia
+  url: https://www.vid.gov.lv/lv/jaunumi
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0232
+  name: Latvia Police
+  country: Latvia
+  url: http://www.vp.gov.lv/?sadala=69
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0233
+  name: Latvia State Border Guard
+  country: Latvia
+  url: http://www.rs.gov.lv/?id=35&top=-1
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0234
+  name: Libie Douane
+  country: Libya
+  url: https://customs.ly/news/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0235
+  name: Lithuania
+  country: Lithuania
+  url: https://muitine.lrv.lt/lt/naujienos/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0236
+  name: Lithuania Borderguard
+  country: Lithuania
+  url: https://vsat.lrv.lt/lt/naujienos
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0237
+  name: Lithuania Police
+  country: Lithuania
+  url: https://policija.lrv.lt/lt/naujienos
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0238
+  name: Luxemburg Customs
+  country: Luxemburg Customs
+  url: https://douanes.public.lu/fr/actualites.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0239
+  name: Luxemburg public prosecutor's office
+  country: Luxemburg public prosecutor's office
+  url: https://justice.public.lu/fr/actualites.html
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0240
+  name: Macedonia (English)
+  country: Macedonia
+  url: http://www.customs.gov.mk/index.php/en/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0241
+  name: Macedonia Information Agency
+  country: Macedonia
+  url: https://mia.mk/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0242
+  name: Macedonia Home Office
+  country: Macedonia
+  url: https://mvr.gov.mk/vesti
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0243
+  name: Maldives
+  country: Maldives
+  url: https://www.customs.gov.mv/Media/Materials/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0244
+  name: Malta
+  country: Malta
+  url: http://mfin.gov.mt/en/news/Pages/News.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0245
+  name: Malta
+  country: Malta
+  url: https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/default.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0246
+  name: Malta Police
+  country: Malta
+  url: https://pulizija.gov.mt/en/press-releases/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0247
+  name: Malta, Customs
+  country: Malta
+  url: https://customs.gov.mt/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0248
+  name: Mauritius
+  country: Mauritius
+  url: http://www.mra.mu/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0249
+  name: Mexico, Sala de Prensa FGR
+  country: Mexico
+  url: https://www.fgr.org.mx/en/FGR/Estatal
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0256
+  name: Mexico, FGR
+  country: Mexico
+  url: https://fgr.org.mx/es/FGR/Nacional
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0257
+  name: Moldova
+  country: Moldova
+  url: http://www.border.gov.md/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0258
+  name: Moldova
+  country: Moldova
+  url: https://customs.gov.md/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0259
+  name: Moldova Police
+  country: Moldova
+  url: https://politia.md/index.php/ro/noutati
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0260
+  name: Moldova, EUBAM
+  country: Moldova
+  url: http://www.eubam.org/index.php?action=group&group=13&sid=s6p0wf3h2h207jto2ucihjt2mh53vhnd
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0261
+  name: Montenegro Customs
+  country: Montenegro
+  url: https://www.gov.me/vijesti?at=1&sort=published_at&ou=53&page=1
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0262
+  name: Morocco (official press agency)
+  country: Morocco
+  url: http://www.map.ma/fr/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0263
+  name: Morocco Customs
+  country: Morocco
+  url: http://www.douane.gov.ma/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0265
+  name: Netherlands Customs
+  country: Netherlands
+  url: http://www.rijksoverheid.nl/nieuws#ref-minfin
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0266
+  name: Netherlands FIOD
+  country: Netherlands
+  url: https://www.fiod.nl/nieuws/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0267
+  name: Netherlands (comprehensive private site about Dutch customs)
+  country: Netherlands
+  url: https://macocustoms.sgs.com/nieuws/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0268
+  name: Netherlands Caribbean
+  country: Netherlands
+  url: http://www.belastingdienst-cn.nl/douane/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0269
+  name: Netherlands Navy
+  country: Netherlands
+  url: http://www.defensie.nl/organisatie/marine/nieuws
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0272
+  name: Netherlands, KMAR
+  country: Netherlands
+  url: https://www.marechaussee.nl/actueel/nieuws
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: nl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0274
+  name: New Zealand, Customs
+  country: New Zealand
+  url: https://www.customs.govt.nz/about-us/news/media-releases/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0275
+  name: New Zealand, Police
+  country: New Zealand
+  url: http://www.police.govt.nz/news
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0276
+  name: Nicaragua Police
+  country: Nicaragua
+  url: https://www.policia.gob.ni/?cat=2
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0277
+  name: Nigeria, Customs
+  country: Nigeria
+  url: https://customs.gov.ng/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0279
+  name: Nigeria, Police
+  country: Nigeria
+  url: http://www.npf.gov.ng/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0280
+  name: Norway Customs 1
+  country: Norway
+  url: https://www.toll.no/no/om-tolletaten/nyheter/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0281
+  name: Norway Customs 2
+  country: Norway
+  url: https://kommunikasjon.ntb.no/presserom/17847994/toll/r
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0053
+  name: OIPOL
+  country: OIPOL
+  url: https://oipol.world/author/oipoloitravels/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0282
+  name: Oman Customs (Arabic)
+  country: Oman
+  url: https://www.customs.gov.om/dgcportal/ar/news
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0283
+  name: Oman Customs (English)
+  country: Oman
+  url: https://www.customs.gov.om/dgcportal/web/dgc/news
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0284
+  name: Oman Police
+  country: Oman
+  url: https://www.rop.gov.om/media/arabic/news.aspx?catg=4
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0285
+  name: Pakistan
+  country: Pakistan
+  url: http://www.anf.gov.pk/press_release.php
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0286
+  name: Pakistan Federal Board Of Revenue
+  country: Pakistan
+  url: https://www.fbr.gov.pk/pr
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0289
+  name: Panama Aduana  ( Noticias/Decomisos )
+  country: Panama
+  url: http://www.ana.gob.pa/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0290
+  name: Panama Senafront
+  country: Panama
+  url: https://www.senafront.gob.pa/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0291
+  name: Panama Senafront
+  country: Panama
+  url: https://www.senafront.gob.pa/noticias/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0292
+  name: Panama Ministerio Publico https://ministeriopublico.gob.pa/categoria/notas-de-prensa/
+  country: Panama
+  url: http://www.senafront.gob.pa/index.html
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0293
+  name: Paraguay
+  country: Paraguay
+  url: http://www.ministeriopublico.gov.py/noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0294
+  name: Paraguay
+  country: Paraguay
+  url: https://www.aduana.gov.py/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0295
+  name: Paraguay
+  country: Paraguay
+  url: https://www.aduana.gov.py/noticias-anteriores.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0296
+  name: Paraguay
+  country: Paraguay
+  url: http://www.mdi.gov.py/index.php/noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0297
+  name: Paraguay
+  country: Paraguay
+  url: http://www.senad.gov.py/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0298
+  name: Paraguay
+  country: Paraguay
+  url: http://www.ip.gov.py/ip/?cat=4
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0299
+  name: Peru, Ministerio del Interior
+  country: Peru
+  url: https://www.gob.pe/mininter#noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0300
+  name: Peru, Ministerio Publico
+  country: Peru
+  url: https://www.gob.pe/mpfn#noticias
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0301
+  name: Peru, Prosecution Office
+  country: Peru
+  url: https://www.gob.pe/institucion/mpfn/noticias
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0302
+  name: Peru, Police
+  country: Peru
+  url: https://www.gob.pe/institucion/pnp/noticias
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0303
+  name: Peru, Police
+  country: Peru
+  url: https://www.policia.gob.pe/?fbclid=IwAR0uD0pSCVC4wOMi4TrBBK--BQIJ4Lxh2a52bfGnuCwlm6e_-Xq6iysXRUI#paso2
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0304
+  name: Peru, Navy
+  country: Peru
+  url: https://www.marina.mil.pe/en/comunicacion/notas-de-prensa/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0305
+  name: Peru, Navy
+  country: Peru
+  url: https://www.marina.mil.pe/en/noticias-navales/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0306
+  name: Peru, Sunat
+  country: Peru
+  url: http://www.sunat.gob.pe/salaprensa/lima/index.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0307
+  name: Peru, official News
+  country: Peru
+  url: http://www.tvperu.gob.pe/informa
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0310
+  name: Philipines
+  country: Philippines
+  url: http://customs.gov.ph/category/news/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0311
+  name: Poland
+  country: Poland
+  url: http://www.mf.gov.pl/?const=2%E2%8C%A9=en
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0312
+  name: Poland
+  country: Poland
+  url: https://www.mf.gov.pl/web/bip/krajowa-administracja-skarbowa
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0314
+  name: Poland Customs Gdansk
+  country: Poland
+  url: http://www.pomorskie.kas.gov.pl/izba-administracji-skarbowej-w-gdansku
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0315
+  name: Poland Customs Olsztyn
+  country: Poland
+  url: https://www.warminsko-mazurskie.kas.gov.pl/izba-administracji-skarbowej-w-olsztynie/wiadomosci/aktualnosci
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0316
+  name: Poland Customs Opole
+  country: Poland
+  url: http://www.opole.scelna.gov.pl/start
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0317
+  name: Poland Customs Lublin
+  country: Poland
+  url: https://www.lubelskie.kas.gov.pl/izba-administracji-skarbowej-w-lublinie
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0318
+  name: Poland Customs Podkarpackie
+  country: Poland
+  url: https://www.podkarpackie.kas.gov.pl/podkarpacki-urzad-celno-skarbowy-w-przemyslu/wiadomosci/aktualnosci
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0319
+  name: Poland Police
+  country: Poland
+  url: http://www.policja.pl/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0320
+  name: Poland Police
+  country: Poland
+  url: http://www.policja.pl/pol/aktualnosci
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0321
+  name: Poland Police
+  country: Poland
+  url: https://cbsp.policja.pl/cbs/aktualnosci
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0322
+  name: Poland Border Guards
+  country: Poland
+  url: https://www.strazgraniczna.pl/pl/aktualnosci
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0323
+  name: Poland Nadbużański Border Guard Unit
+  country: Poland
+  url: https://www.nadbuzanski.strazgraniczna.pl/nos/aktualnosci/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0052
+  name: Politie (startpagina)
+  country: Politie
+  url: http://politie.tacweb.nl/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0324
+  name: Portugal
+  country: Portugal
+  url: http://info-aduaneiro.portaldasfinancas.gov.pt/pt/noticias/Pages/noticias.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0325
+  name: Portugal Guarda Nacional Republicana
+  country: Portugal
+  url: http://www.gnr.pt/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0328
+  name: Portugal, Policia
+  country: Portugal
+  url: https://www.psp.pt/Pages/noticias/noticias.aspx
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0329
+  name: Portugal, Maritime Police
+  country: Portugal
+  url: https://www.amn.pt/Paginas/Homepage.aspx
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0330
+  name: Portugal navy
+  country: Portugal
+  url: https://www.marinha.pt/pt/media-center/Paginas/default.aspx
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0331
+  name: Qatar
+  country: Qatar
+  url: https://www.customs.gov.qa/English/Media/Pages/Seizures.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0273
+  name: Rijksdienst Caribisch Nederland
+  country: Rijksdienst Caribisch Nederland
+  url: http://www.rijksdienstcn.com/en/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0332
+  name: Romania Customs
+  country: Romania
+  url: https://www.customs.ro/noutati
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0333
+  name: Romania Police
+  country: Romania
+  url: https://www.politiaromana.ro/ro/stiri-si-media/stiri
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0337
+  name: Romania Crime
+  country: Romania
+  url: https://www.diicot.ro/mass-media/comunicate-de-pres%C4%83
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0339
+  name: Romania Stop Contraband
+  country: Romania
+  url: https://stopcontrabanda.ro/media/stiri/
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0342
+  name: Russia 3
+  country: Russia
+  url: https://cpt.customs.gov.ru/presslugba/novosti
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0343
+  name: Russia
+  country: Russia
+  url: http://ptu.customs.gov.ru/press/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0344
+  name: Russia Far East
+  country: Russia
+  url: https://dvtu.customs.gov.ru/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0345
+  name: Russia Kaliningrad
+  country: Russia
+  url: https://koblt.customs.gov.ru/presslugba/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0346
+  name: Russia, Karelia Investigative Committee
+  country: Russia
+  url: https://karelia-sledcom-ru.translate.goog/?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=nl
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0347
+  name: Russia Moskou 1
+  country: Russia
+  url: https://domodedovo.customs.gov.ru/press/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0348
+  name: Russia Moskou 2
+  country: Russia
+  url: https://sh.customs.gov.ru/presslugba/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0349
+  name: Russia Moskou 3
+  country: Russia
+  url: https://ctu.customs.gov.ru/press
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0350
+  name: Russia South
+  country: Russia
+  url: https://yutu.customs.gov.ru/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0351
+  name: Russia St. Petersburg
+  country: Russia
+  url: https://sztu.customs.gov.ru/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0352
+  name: Russia Volga
+  country: Russia
+  url: http://ptu.customs.ru/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0353
+  name: Russia North Caucasus
+  country: Russia
+  url: https://sktu.customs.gov.ru/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0354
+  name: Russia, Ministry of Internal Affairs  ttps://xn--b1aew.xn--p1ai/news/type/2/
+  country: Russia
+  url: https://xn--b1aew.xn--p1ai/news/type/2/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0356
+  name: Saudi Arabia News Agency
+  country: Saudi Arabia
+  url: http://www.spa.gov.sa/home.php?lang=en
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0357
+  name: Saudi Arabia Customs
+  country: Saudi Arabia
+  url: https://zatca.gov.sa/ar/MediaCenter/News/Pages/default.aspx
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0358
+  name: Saudi Arabia General Directorate of Narcotics Control
+  country: Saudi Arabia
+  url: https://www.moi.gov.sa/wps/portal/Home/sectors/narcoticscontrol/contents/!ut/p/z1/pVNdb4IwFP0r82GPprcUKD52xlGmxjADSF8MX3NdBFSI7uevmGXJPqQz3rc255x7e-4pEmiFRJUc5SZpZV0lW3WOhb0GzzQ5No2pawUPwHx_Go6MCQbbQtEZMPLdMecdADMbmEeNBXgWdj0DiR6-Rz_5Y5dxk84AnJlrgcd48DzyCQFGevlf_eFCMfgn__KAGn6IBBJZ1e7aVxRXySGrW5k1d1ldtYd6ew9_XRWnpmPtMpmjOCVWjg0AMzfTlECRkCJ9oWmR0yxxiO2ckc2pgwp6cRJlVKRbleg3Kuo6aXah0xDf7QLmPAJjJOSc-sbCwT8Bv-1eFhWKe586N1F0lMUJBVV9KFVGl1eYyUGnjm9Q10jTG6SfdEFUP1W-7feCqTiqpBXvLVpdkcddGagqHVIOVyC9oTtOnfmEWJtyPW_YYPAB1O0VoQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/
+  type: narcotics
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0359
+  name: Serbia Customs (Serbian)
+  country: Serbia
+  url: http://www.carina.rs/cyr/Stranice/Vesti.aspx
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0360
+  name: Serbia Government
+  country: Serbia
+  url: https://www.srbija.gov.rs/vesti/239
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0361
+  name: Serbia Ministry of Interior
+  country: Serbia
+  url: https://www.mup.gov.rs/wps/portal/sr/aktuelno/saopstenja
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0362
+  name: Singapore, Food Agency
+  country: Singapore
+  url: https://www.sfa.gov.sg/newsroom
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0363
+  name: Singapore, Central Narcotics Bureau
+  country: Singapore
+  url: https://www.cnb.gov.sg/mediaroom/news/
+  type: narcotics
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0364
+  name: Singapore, ICA
+  country: Singapore
+  url: https://www.ica.gov.sg/pressrelease
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0365
+  name: Slovakia Policia
+  country: Slovakia
+  url: http://www.minv.sk/?tlacove-spravy-2
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0366
+  name: Slovakia Customs
+  country: Slovakia
+  url: https://www.financnasprava.sk/sk/pre-media/tlacove-spravy
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0367
+  name: Slovenia, Slovenian
+  country: Slovenia
+  url: http://www.fu.gov.si/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0368
+  name: Slovenia Police
+  country: Slovenia
+  url: https://www.policija.si/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0369
+  name: Slovenia Financial Administration
+  country: Slovenia
+  url: https://www.gov.si/drzavni-organi/organi-v-sestavi/financna-uprava-republike-slovenije/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0371
+  name: South Africa Police
+  country: South Africa
+  url: http://www.saps.gov.za/newsroom/ms.php
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0372
+  name: South Africa Police
+  country: South Africa
+  url: http://www.saps.gov.za/newsroom/selnewslist.php
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0373
+  name: South Korea, Customs
+  country: South Korea
+  url: https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?mi=2891&bbsId=1362
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0377
+  name: Spain Guardia Civil
+  country: Spain
+  url: https://web.guardiacivil.es/es/destacados/noticias/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0378
+  name: Spain Guardia Civil (video's)
+  country: Spain
+  url: http://www.guardiacivil.es/es/prensa/videos/index.html
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0379
+  name: Spain, Cuerpo Nacional de Policía
+  country: Spain
+  url: https://www.policia.es/_es/comunicacion_salaprensa.php
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0381
+  name: Spain , Delegaciones del Gobierno
+  country: Spain
+  url: http://www.mpr.gob.es/Paginas/index.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0382
+  name: Spain, Delegaciones del Gobierno
+  country: Spain
+  url: https://www.mptfp.gob.es/portal/prensa/notas_de_prensa.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0383
+  name: Spain, Catalonia Police/Mossos
+  country: Spain
+  url: https://mossos.gencat.cat/ca/actualitat/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0384
+  name: Spain International MAOC
+  country: Spain
+  url: https://maoc.eu/category/op/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0385
+  name: Sri Lanka Customs
+  country: Sri Lanka
+  url: http://www.customs.gov.lk/detections.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0386
+  name: Sri Lanka Police
+  country: Sri Lanka
+  url: https://www.police.lk/?page_id=1945
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0387
+  name: Suriname Police
+  country: Suriname
+  url: http://www.politie.sr/category/politieberichten/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0388
+  name: Sweden
+  country: Sweden
+  url: http://www.tullverket.se/sv/privat/nyheter.4.7df61c5915510cfe9e7106e7.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0389
+  name: Sweden
+  country: Sweden
+  url: http://www.tullverket.se/sv/omoss/press.4.226de36015804b8cf353e25.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0390
+  name: Switzerland
+  country: Switzerland
+  url: https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.html?lang=de
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0045
+  name: Taxation and Customs Union
+  country: Taxation and Customs Union
+  url: http://ec.europa.eu/taxation_customs/index_en.htm
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0391
+  name: Thailand Narcotics Control Board
+  country: Thailand
+  url: https://www.oncb.go.th/_layouts/15/FSBTSP2013/NewsBrowse.aspx?NewsList=ONCBNews1&NewsListDisplayName=ONCBNews1&Newssite=https://www.oncb.go.th/&ColumnName=Title,image,VisitedCounts,FormatDate,DateCreate&Header=%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3&DisplayScope=internet%20and%20intranet&Comment=no
+  type: narcotics
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0392
+  name: Thailand Customs
+  country: Thailand
+  url: http://www.customs.go.th/list_strc_simple_with_date.php?ini_content=customs_news&ini_menu=menu_public_relations_160421_04&order_by=date&sort_type=0%E2%8C%A9=th&left_menu=menu_public_relations_160421_04_160421_01
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0042
+  name: Traveldocuments
+  country: Traveldocuments
+  url: http://www.traveldocs.com/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0403
+  name: Turkey
+  country: Turkey
+  url: https://narkotikpolisianne.com/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: tr
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0393
+  name: Turkey Customs 1
+  country: Turkey Customs 1
+  url: https://www.gtb.gov.tr/yakalama-haberleri
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0394
+  name: Turkey Customs 2
+  country: Turkey Customs 2
+  url: https://muhafaza.ticaret.gov.tr/haberler
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0402
+  name: Turkey Ministry of Economy
+  country: Turkey Ministry of Economy
+  url: https://www.ticaret.gov.tr/haberler
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0401
+  name: Turkey Ministry of Home Affairs
+  country: Turkey Ministry of Home Affairs
+  url: https://www.icisleri.gov.tr/haberler-yeni
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0395
+  name: Turkey Police
+  country: Turkey Police
+  url: http://www.bitlis.pol.tr/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0396
+  name: Turkey Police, Ankara
+  country: Turkey Police
+  url: https://www.ankara.pol.tr/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0397
+  name: Turkey Police, Mersin
+  country: Turkey Police
+  url: https://www.mersin.pol.tr/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0398
+  name: Turkey Police, Antalya
+  country: Turkey Police
+  url: https://www.antalya.pol.tr/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0399
+  name: Turkey Police, Hakkari
+  country: Turkey Police
+  url: https://hakkari.pol.tr/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0400
+  name: Turkey Police stations
+  country: Turkey Police stations
+  url: https:/haberler
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0404
+  name: UAE
+  country: UAE
+  url: http://www.fca.gov.ae/En/Home/Pages/default.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0405
+  name: UAE
+  country: UAE
+  url: http://wam.ae/en/news_bulletin
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0037
+  name: UNODC, Central America & the Caribbean
+  country: UNODC
+  url: https://www.unodc.org/ropan/en/index.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0414
+  name: Ukraine, Customs
+  country: Ukraine
+  url: https://customs.gov.ua/news
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0415
+  name: Ukraine, State Fiscal Service
+  country: Ukraine
+  url: http://sfs.gov.ua/media-tsentr/novini/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0416
+  name: Ukraine, State Migration Service
+  country: Ukraine
+  url: https://dmsu.gov.ua/news.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0417
+  name: Ukraine, Economic Security Bureau
+  country: Ukraine
+  url: https://esbu.gov.ua/timeline?&type=posts
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0418
+  name: Ukraine, State Border Guard (EN )
+  country: Ukraine
+  url: https://dpsu.gov.ua/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0419
+  name: Ukraine, State Border Guard (UA)
+  country: Ukraine
+  url: https://dpsu.gov.ua/ua/news/
+  type: border
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0420
+  name: Ukraine, National Police
+  country: Ukraine
+  url: https://www.npu.gov.ua/timeline?&type=posts
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0421
+  name: Ukraine, State Bureau Of Investigations
+  country: Ukraine
+  url: https://dbr.gov.ua/news
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0422
+  name: Ukraine, Public Prosecutor's Office
+  country: Ukraine
+  url: https://gp.gov.ua/ua/categories/novini
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0423
+  name: Ukraine, Security Service
+  country: Ukraine
+  url: https://ssu.gov.ua/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0424
+  name: Ukraine, Security Service English
+  country: Ukraine
+  url: https://ssu.gov.ua/en
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0408
+  name: UK Northern Ireland Police
+  country: United Kingdom
+  url: http://www.psni.police.uk/index/news-archive/latest-news.htm
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0409
+  name: UK Royal Navy
+  country: United Kingdom
+  url: http://www.royalnavy.mod.uk/news-and-latest-activity/news
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0410
+  name: UK Crown Prosecution Service
+  country: United Kingdom
+  url: https://www.cps.gov.uk/news
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0413
+  name: UK Customs News
+  country: United Kingdom
+  url: http://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/latest_news
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0430
+  name: US Coastguard
+  country: United States
+  url: https://www.news.uscg.mil/
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0431
+  name: US Customs and Border Police
+  country: United States
+  url: http://www.cbp.gov/xp/cgov/newsroom/news_releases/
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0434
+  name: US CIA
+  country: United States
+  url: https://www.cia.gov/news-information/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0435
+  name: US DEA Documents
+  country: United States
+  url: https://www.dea.gov/documents?field_document_document_type_value=Publication
+  type: narcotics
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0436
+  name: US DEA Press Releases
+  country: United States
+  url: https://www.dea.gov/press-releases
+  type: narcotics
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0437
+  name: US Homeland Security
+  country: United States
+  url: http://www.dhs.gov/news-releases/press-releases
+  type: prosecution
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0438
+  name: US ICE
+  country: United States
+  url: https://www.ice.gov/newsroom
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0439
+  name: US FBI
+  country: United States
+  url: https://www.fbi.gov/news/pressrel
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0440
+  name: US Navy
+  country: United States
+  url: https://www.military.com/daily-news
+  type: navy_coastguard
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0442
+  name: US State Troopers websites
+  country: United States
+  url: http://www.statetroopersdirectory.com/#Menu
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0443
+  name: US NIST
+  country: United States
+  url: http://csrc.nist.gov/publications/PubsSPs.html#800-53
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0425
+  name: Uruguay, Aduanas
+  country: Uruguay
+  url: https://www.aduanas.gub.uy/innovaportal/v/27214/6/innova.front/2025.html
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0426
+  name: Uruguay, Ministerio de Defensa Nacional
+  country: Uruguay
+  url: https://www.gub.uy/ministerio-defensa-nacional/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0427
+  name: Uruguay, Junta Nacional de Drogas
+  country: Uruguay
+  url: http://www.infodrogas.gub.uy/index.php?option=com_content&view=category&layout=blog&id=14&Itemid=59
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0428
+  name: Uruguay, Customs News
+  country: Uruguay
+  url: https://aduananews.com/aduananewstv
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0429
+  name: Uruguay, Ministerio del Interior
+  country: Uruguay
+  url: https://www.minterior.gub.uy/index.php/unicom/noticias
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0444
+  name: Uzbekistan Customs
+  country: Uzbekistan
+  url: https://customs.uz/ru/news/category/1
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0445
+  name: Uzbekistan Customs
+  country: Uzbekistan
+  url: https://bojxona.uz/uz/news/category/1
+  type: customs
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0446
+  name: Venezuela, Antidrogas
+  country: Venezuela
+  url: https://www.sunad.gob.ve/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0447
+  name: Venezuela, La Guardia Nacional
+  country: Venezuela
+  url: http://www.guardia.mil.ve/web/la-voz-del-centinela/
+  type: police
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0448
+  name: Venezuela, Ministerio Relaciones Interiores y Justicia
+  country: Venezuela
+  url: http://www.mpprijp.gob.ve/?page_id=84
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0033
+  name: WCO, magazines
+  country: WCO
+  url: http://www.wcoomd.org/en/media/wco-news-magazine.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0034
+  name: WCO, news
+  country: WCO
+  url: http://www.wcoomd.org/en/media/newsroom/2021.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0035
+  name: WCO, news IRIS
+  country: WCO
+  url: https://iris.wcoomd.org/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0036
+  name: WCO, regional websites
+  country: WCO
+  url: http://www.wcoomd.org/en/about-us/wco-members/wco-regional-websites.aspx
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0041
+  name: Worldwide Travel Visa Requirements by Citizenship
+  country: World
+  url: http://www.visahq.com/citizens/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0450
+  name: World UNODC
+  country: World
+  url: http://www.unodc.org/unodc/en/press/index.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0451
+  name: World Wide Governments on the web
+  country: World
+  url: http://www.gksoft.com/govt/en/world.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0452
+  name: World Wide Government org's on the web
+  country: World
+  url: http://www.nationsonline.org/oneworld/
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0453
+  name: World Wide Governments on the web
+  country: World
+  url: http://www.lib.umich.edu/govdocs/frames/forfr.html
+  type: government_other
+  tier: Tier 1
+  priority: low
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0014
+  name: ARCA / Aduana
+  country: Argentina
+  url: https://www.arca.gob.ar/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - courier
+  - pequeños envíos
+  - envíos internacionales
+  - comercio electrónico
+  - puerta a puerta
+- id: SRC-0061
+  name: Argentina, Gendarmeria
+  country: Argentina
+  url: https://www.argentina.gob.ar/gendarmeria/noticias
+  type: police
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0062
+  name: Argentina , Ministerio Justicia
+  country: Argentina
+  url: https://www.argentina.gob.ar/justicia/noticias
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0063
+  name: Argentina, Prefectura Naval
+  country: Argentina
+  url: https://www.argentina.gob.ar/prefecturanaval/noticias-pna
+  type: navy_coastguard
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0064
+  name: Argentina, Ministerio de Seguridad
+  country: Argentina
+  url: https://www.argentina.gob.ar/seguridad/noticias
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0066
+  name: Australia
+  country: Australia
+  url: https://www.abf.gov.au/sitenewsroom
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0067
+  name: Australia Federal Police
+  country: Australia
+  url: https://www.afp.gov.au/news-media/media-releases
+  type: police
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0070
+  name: Azerbaijan Customs (AZ)
+  country: Azerbaijan
+  url: http://customs.gov.az/az/faydali/xeberler/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0071
+  name: Azerbaijan Customs (EN)
+  country: Azerbaijan
+  url: http://customs.gov.az/en/faydali/xeberler/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0102
+  name: Brazil Segurança Portuária em Foco
+  country: Brazil
+  url: http://www.segurancaportuariaemfoco.com.br/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: pt
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0104
+  name: Bulgaria (English)
+  country: Bulgaria
+  url: https://customs.bg/wps/portal/agency-en/media-center/media-center
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0105
+  name: Bulgaria (Bulgarian)
+  country: Bulgaria
+  url: https://customs.bg/wps/portal/agency/media-center/media-center
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0016
+  name: Canada Border Services Agency (CBSA)
+  country: Canada
+  url: https://www.canada.ca/en/border-services-agency/news.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - CLVS
+  - courier
+  - low value shipment
+  - e-commerce
+  - postal
+- id: SRC-0113
+  name: Canada Government
+  country: Canada
+  url: https://www.canada.ca/fr/nouvelles.html
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0011
+  name: DIAN
+  country: Colombia
+  url: https://www.dian.gov.co/Prensa/Paginas/Noticias.aspx
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - tráfico postal
+  - envíos urgentes
+  - comercio electrónico
+  - courier
+- id: SRC-0145
+  name: Dominica (Republic)
+  country: Dominica
+  url: https://dncd.gob.do/category/Noticias/
+  type: prosecution
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0028
+  name: European Commission / DG TAXUD
+  country: European Union
+  url: https://taxation-customs.ec.europa.eu/news_en
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - distance sales
+  - low value consignments
+  - small parcels
+  - IOSS
+  - H7
+- id: SRC-0047
+  name: Europol
+  country: Europol
+  url: https://www.europol.europa.eu/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0178
+  name: Germany Zoll
+  country: Germany
+  url: https://www.zoll.de/SiteGlobals/Forms/Suche/Pressemitteilungen_Formular.html?nn=315686
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0179
+  name: Germany Zoll, publications
+  country: Germany
+  url: https://www.zoll.de/DE/Presse/Mediathek/Publikationen/Zoll-aktuell/zoll-aktuell_node.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: de
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0186
+  name: Gibraltar Government
+  country: Gibraltar
+  url: https://www.gibraltar.gov.gi/press/press-releases
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0203
+  name: Hong Kong Customs 1
+  country: Hong Kong
+  url: http://www.customs.gov.hk/en/home/index.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0204
+  name: Hong Kong Customs 2
+  country: Hong Kong
+  url: http://www.customs.gov.hk/en/publication_press/press/index_current.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0205
+  name: Hong Kong Customs (CN)
+  country: Hong Kong
+  url: https://www.customs.gov.hk/tc/publication_press/press/index_year_2022.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0048
+  name: Interpol
+  country: Interpol
+  url: http://www.interpol.int/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0212
+  name: Ireland, Customs
+  country: Ireland
+  url: https://www.revenue.ie/en/news/index.aspx
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0214
+  name: Italy
+  country: Italy
+  url: https://www.adm.gov.it/portale/agosto-2026
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: it
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0215
+  name: Italy
+  country: Italy
+  url: https://www.adm.gov.it/portale/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: it
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0217
+  name: Italy (Notizie ed eventi > Comunicati stampa)
+  country: Italy
+  url: https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa
+  type: prosecution
+  tier: Tier 1
+  priority: medium
+  lang: it
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0006
+  name: State Revenue Committee (KGD)
+  country: Kazakhstan
+  url: https://kgd.gov.kz/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - электронная торговля
+  - товары электронной торговли
+  - посылки
+  - интернет-покупки
+  - маркетплейс
+- id: SRC-0253
+  name: Mexica, Sala de Prensa SEMAR
+  country: Mexica
+  url: https://www.gob.mx/semar
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0250
+  name: Mexico, Sala de prensa SAT
+  country: Mexico
+  url: https://www.gob.mx/sat/archivo/prensa?idiom=es
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0251
+  name: Mexico, Sala de Prensa Sedena
+  country: Mexico
+  url: https://www.gob.mx/sedena/archivo/prensa?idiom=es
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0252
+  name: Mexico, Sala de Prensa SEMAR
+  country: Mexico
+  url: https://www.gob.mx/semar/archivo/prensa?idiom=es
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0254
+  name: Mexico, Sala de Prensa (go to documentos, communicados)
+  country: Mexico
+  url: https://www.gob.mx/semar/es#documentos
+  type: prosecution
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0255
+  name: Mexico, Sala de Prensa SSPC
+  country: Mexico
+  url: https://www.gob.mx/sspc/archivo/prensa?idiom=es
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0278
+  name: Nigeria NDLA
+  country: Nigeria
+  url: https://ndlea.gov.ng/news/politics
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0007
+  name: DNIT / Aduanas
+  country: Paraguay
+  url: https://www.dnit.gov.py/web/portal-institucional/noticias
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - remesas expresas
+  - courier
+  - comercio electrónico
+  - envíos postales
+- id: SRC-0012
+  name: SUNAT / Aduanas
+  country: Peru
+  url: https://www.sunat.gob.pe/salaprensa/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - envíos de entrega rápida
+  - courier
+  - comercio electrónico
+  - envíos postales
+- id: SRC-0308
+  name: Philipines
+  country: Philippines
+  url: http://www.pna.gov.ph/categories/national
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0309
+  name: Pilipines  ttp://www.pna.gov.p/
+  country: Pilipines  ttp://www.pna.gov.p/
+  url: http://www.pna.gov.ph/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0313
+  name: Poland
+  country: Poland
+  url: https://www.gov.pl/web/ias-bialystok/wiadomosci
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: pl
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0334
+  name: Romania Border Police
+  country: Romania
+  url: https://www.politiadefrontiera.ro/ro/main/n-stiri-si-evenimente-1/
+  type: police
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0335
+  name: Romania Border Police
+  country: Romania
+  url: https://www.politiadefrontiera.ro/ro/media.html
+  type: police
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0336
+  name: Romania Border Police
+  country: Romania
+  url: https://www.politiadefrontiera.ro/ro/iasi/n-comunicare-200/
+  type: police
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0338
+  name: Romania Politia de Fronteira
+  country: Romania
+  url: https://www.politiadefrontiera.ro/ro/garda-de-coasta/n-comunicare-132/
+  type: prosecution
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0340
+  name: Russia 1
+  country: Russia
+  url: https://customs.gov.ru/press/federal
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0341
+  name: Russia 2
+  country: Russia
+  url: https://customs.gov.ru/press/regional
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0355
+  name: Russia FSB
+  country: Russia
+  url: http://www.fsb.ru/fsb/press/message.htm
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: ru
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0019
+  name: Singapore Customs
+  country: Singapore
+  url: https://www.customs.gov.sg/news/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - low-value goods
+  - courier
+  - parcel
+  - GST
+  - TradeNet
+- id: SRC-0370
+  name: South Africa Customs
+  country: South Africa
+  url: http://www.sars.gov.za/Media/MediaReleases/Pages/default.aspx
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0374
+  name: Spain Agencia Tributaria (ES)
+  country: Spain
+  url: https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0375
+  name: Spain Agencia Tributaria (EN)
+  country: Spain
+  url: https://sede.agenciatributaria.gob.es/Sede/en_gb/sala-prensa/notas-prensa.html
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0376
+  name: Spain Agencia Tributaria
+  country: Spain
+  url: https://sede.agenciatributaria.gob.es/Sede/en_gb/informacion-institucional/sobre-agencia-tributaria/2026.html
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0380
+  name: Spain, Ministerio Nacional del Interio
+  country: Spain
+  url: https://www.interior.gob.es/opencms/es/prensa/noticias/
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0003
+  name: Customs Service
+  country: Tajikistan
+  url: https://gumruk.tj/
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - электронная торговля
+  - почтовые отправления
+  - экспресс
+  - посылки
+  - курьер
+- id: SRC-0029
+  name: State Customs Service
+  country: Turkmenistan
+  url: https://customs.gov.tm/en
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - e-commerce
+  - postal
+  - express
+  - parcel
+  - advance information
+  - electronic customs
+- id: SRC-0406
+  name: UK MCA Maritime Coastguard Agency
+  country: United Kingdom
+  url: https://www.gov.uk/government/announcements?departments%5B%5D=maritime-and-coastguard-agency
+  type: navy_coastguard
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0411
+  name: UK Government News
+  country: United Kingdom
+  url: https://www.gov.uk/search/news-and-communications
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0412
+  name: UK Government News
+  country: United Kingdom
+  url: https://www.gov.uk/government/announcements
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0441
+  name: US States Department of Justice
+  country: United States
+  url: https://www.justice.gov/justice-news
+  type: prosecution
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []
+- id: SRC-0009
+  name: Dirección Nacional de Aduanas
+  country: Uruguay
+  url: https://www.aduanas.gub.uy/innovaportal/v/10500/1/innova.front/noticias.html
+  type: customs
+  tier: Tier 1
+  priority: medium
+  lang: es
+  method: rss_or_page
+  ecommerce_focus: true
+  keywords:
+  - encomiendas postales
+  - envíos express
+  - courier
+  - comercio electrónico
+- id: SRC-0449
+  name: World Interpol
+  country: World
+  url: https://www.interpol.int/News-and-Events
+  type: government_other
+  tier: Tier 1
+  priority: medium
+  lang: en
+  method: rss_or_page
+  ecommerce_focus: false
+  keywords: []

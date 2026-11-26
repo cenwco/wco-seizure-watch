@@ -1,0 +1,454 @@
+id,name,country,url,type,tier,priority,lang,method,ecommerce_focus
+SRC-0017,Australian Border Force (ABF),Australia,https://www.abf.gov.au/newsroom-subsite/Pages/default.aspx,customs,Tier 1,high,en,rss_or_page,True
+SRC-0027,Belgian Customs & Excise,Belgium,https://finances.belgium.be/fr/douanes_accises/propos-de-lagda/communiques-de-presse,customs,Tier 1,high,fr,rss_or_page,True
+SRC-0081,Belgium Press Center,Belgium,https://news.belgium.be/nl,government_other,Tier 1,high,fr,rss_or_page,False
+SRC-0008,Aduana Nacional,Bolivia,https://www.aduana.gob.bo/p-gina-de-notas-de-prensa,customs,Tier 1,high,es,rss_or_page,True
+SRC-0002,Receita Federal,Brazil,https://www.gov.br/receitafederal/pt-br/assuntos/noticias,customs,Tier 1,high,pt,rss_or_page,True
+SRC-0088,Brazil Federal Police,Brazil,https://www.gov.br/pf/pt-br/assuntos/noticias,police,Tier 1,high,pt,rss_or_page,False
+SRC-0090,Brazil Highway Police,Brazil,https://www.gov.br/prf/pt-br/noticias,police,Tier 1,high,pt,rss_or_page,False
+SRC-0013,Servicio Nacional de Aduanas,Chile,https://www.aduana.cl/,customs,Tier 1,high,es,rss_or_page,True
+SRC-0021,General Administration of Customs (GACC),China,http://english.customs.gov.cn/,customs,Tier 1,high,en,rss_or_page,True
+SRC-0010,Servicio Nacional de Aduana del Ecuador (SENAE),Ecuador,https://www.aduana.gob.ec/noticias/,customs,Tier 1,high,es,rss_or_page,True
+SRC-0152,"Ecuador, Policia",Ecuador,https://noticias.policia.gob.ec/,police,Tier 1,high,es,rss_or_page,False
+SRC-0026,Direction générale des douanes et droits indirects,France,https://www.douane.gouv.fr/actualites,customs,Tier 1,high,fr,rss_or_page,True
+SRC-0163,France Coastguard,France,https://www.premar-atlantique.gouv.fr/communiques-presse.html,navy_coastguard,Tier 1,high,fr,rss_or_page,False
+SRC-0166,France Customs,France,https://www.douane.gouv.fr/,customs,Tier 1,high,fr,rss_or_page,False
+SRC-0167,France Customs News,France,https://www.douane.gouv.fr/la-douane/espace-presse,customs,Tier 1,high,fr,rss_or_page,False
+SRC-0025,Zoll,Germany,https://www.zoll.de/SharedDocs/Pressemitteilungen/DE/Pressemitteilungen.html,customs,Tier 1,high,de,rss_or_page,True
+SRC-0182,Germany Presseportal,Germany,http://www.presseportal.de/blaulicht/,government_other,Tier 1,high,de,rss_or_page,False
+SRC-0183,Germany Presseportal,Germany,http://www.presseportal.de/polizeipresse/p_dienststellen.htx,government_other,Tier 1,high,de,rss_or_page,False
+SRC-0184,Germany Presseportal 'Schmuggel',Germany,http://www.presseportal.de/blaulicht/top/schmuggel,government_other,Tier 1,high,de,rss_or_page,False
+SRC-0020,Customs & Excise Department,Hong Kong,https://www.customs.gov.hk/en/customs-announcement/press-release/index.html,customs,Tier 1,high,en,rss_or_page,True
+SRC-0018,Central Board of Indirect Taxes & Customs (CBIC),India,https://www.cbic.gov.in/,customs,Tier 1,high,en,rss_or_page,True
+SRC-0022,Ministry of Finance / Japan Customs,Japan,https://www.customs.go.jp/news/hodo.htm,customs,Tier 1,high,en,rss_or_page,True
+SRC-0005,State Customs Service,Kyrgyzstan,https://www.customs.gov.kg/site/ru/master/customskg,customs,Tier 1,high,en,rss_or_page,True
+SRC-0015,Agencia Nacional de Aduanas de México (ANAM),Mexico,https://www.anam.gob.mx/comunicados-de-prensa-2026,customs,Tier 1,high,es,rss_or_page,True
+SRC-0024,Douane Nederland,Netherlands,https://www.douane.nl/nieuws/,customs,Tier 1,high,nl,rss_or_page,True
+SRC-0264,Netherlands Customs (no news),Netherlands,http://www.douane.nl/sitemap/en/,customs,Tier 1,high,nl,rss_or_page,False
+SRC-0270,Netherlands Public Prosecution Service,Netherlands,https://www.om.nl/actueel,prosecution,Tier 1,high,nl,rss_or_page,False
+SRC-0271,"Netherlands, Police",Netherlands,https://www.politie.nl/nieuws,police,Tier 1,high,nl,rss_or_page,False
+SRC-0287,Panama Aeronaval,Panama,http://www.aeronaval.gob.pa/?op=noticias,navy_coastguard,Tier 1,high,es,rss_or_page,False
+SRC-0288,Panama Police,Panama,http://www.policia.gob.pa/,police,Tier 1,high,es,rss_or_page,False
+SRC-0326,"Portugal, Policia Judiciaria",Portugal,https://www.policiajudiciaria.pt/noticias/,police,Tier 1,high,pt,rss_or_page,False
+SRC-0327,"Portugal, Policia Judiciaria",Portugal,https://www.policiajudiciaria.pt/,police,Tier 1,high,pt,rss_or_page,False
+SRC-0023,Border Force / Home Office,United Kingdom,https://www.gov.uk/search/news-and-communications?organisations%5B%5D=border-force,customs,Tier 1,high,en,rss_or_page,True
+SRC-0407,UK National Crime Agency,United Kingdom,http://nationalcrimeagency.gov.uk/news,government_other,Tier 1,high,en,rss_or_page,False
+SRC-0001,U.S. Customs and Border Protection (CBP),United States,https://www.cbp.gov/newsroom,customs,Tier 1,high,en,rss_or_page,True
+SRC-0004,Customs Committee,Uzbekistan,https://www.customs.uz/uz/news/index,customs,Tier 1,high,en,rss_or_page,True
+SRC-0056,Albania Customs,Albania,http://www.dogana.gov.al/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0057,Albania Police,Albania,https://asp.gov.al/?cat=15,police,Tier 1,low,en,rss_or_page,False
+SRC-0058,Albania Prosecuter's Office,Albania,http://www.pp.gov.al/,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0059,Andorra Police,Andorra,https://www.policia.ad/ca/noticies/categoria/noticies/,police,Tier 1,low,en,rss_or_page,False
+SRC-0060,"Antilles, BES, Curacao, St. Maarten, Prosecution Office",Antilles,https://www.openbaarministerie.org/,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0065,"Armenia, Customs",Armenia,https://www.petekamutner.am/mdNews.aspx?sid=cs,customs,Tier 1,low,en,rss_or_page,False
+SRC-0068,Austria,Austria,https://www.bmf.gv.at/presse/pressemeldungen.html,government_other,Tier 1,low,de,rss_or_page,False
+SRC-0069,Austria Police,Austria,https://www.polizei.gv.at/wien/lpd/start.aspx,police,Tier 1,low,de,rss_or_page,False
+SRC-0072,Belarus Customs,Belarus,https://www.customs.gov.by/news,customs,Tier 1,low,en,rss_or_page,False
+SRC-0073,Belarus Customs,Belarus,https://www.customs.gov.by/eng/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0074,Belarus Border Guard,Belarus,https://gpk.gov.by/,border,Tier 1,low,en,rss_or_page,False
+SRC-0075,Belgium Customs,Belgium,https://financien.belgium.be/nl/Actueel/overview?f%5B0%5D=field_themes%3A56,customs,Tier 1,low,fr,rss_or_page,False
+SRC-0076,Belgium Customs,Belgium,https://financien.belgium.be/nl/douane_accijnzen/over-de-aada/persberichten,customs,Tier 1,low,fr,rss_or_page,False
+SRC-0077,Belgium Police (in Dutch),Belgium,https://www.politie.be/5998/nl/pers,police,Tier 1,low,fr,rss_or_page,False
+SRC-0078,Belgium Police (in French),Belgium,https://www.police.be/5998/fr/presse,police,Tier 1,low,fr,rss_or_page,False
+SRC-0079,Belgium Prosecuter Office,Belgium,http://justitie.belgium.be/nl/,prosecution,Tier 1,low,fr,rss_or_page,False
+SRC-0080,Belgium Prosecuter Office,Belgium,https://www.om-mp.be/nl/onze-publicaties?f%5B0%5D=type%3A2&f%5B1%5D=type%3A3,prosecution,Tier 1,low,fr,rss_or_page,False
+SRC-0082,Bolivia,Bolivia,http://www.felcn.gob.bo/Noticias_Anteriores.aspx,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0083,Bolivia,Bolivia,http://www.felcn.gob.bo/#ultimas_noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0084,Bolivia Fiscalia,Bolivia,https://www.fiscalia.gob.bo/noticias/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0049,Borderpol,Borderpol,http://www.borderpol.org/,border,Tier 1,low,en,rss_or_page,False
+SRC-0086,Bosnia & Herzegovina Border Police,Bosnia & Herzegovina Border Police,http://www.granpol.gov.ba/Publication/Category/1?pageId=22,police,Tier 1,low,en,rss_or_page,False
+SRC-0085,Bosnia & Herzegovina Customs,Bosnia & Herzegovina Customs,http://www.new.uino.gov.ba/hr/clanci/novosti,customs,Tier 1,low,en,rss_or_page,False
+SRC-0087,Brazil Airforce,Brazil,http://www.fab.mil.br/noticias,government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0089,Brazil Sindireceita,Brazil,https://sindireceita.org.br/noticias/categorias/aduana,customs,Tier 1,low,pt,rss_or_page,False
+SRC-0091,Brazil Navy,Brazil,https://www.agencia.marinha.mil.br/,navy_coastguard,Tier 1,low,pt,rss_or_page,False
+SRC-0092,Brazil Policia Civil Santa Catarina,Brazil,https://pc.sc.gov.br//?page_id=1258,police,Tier 1,low,pt,rss_or_page,False
+SRC-0093,Brazil Policia Militar Parana,Brazil,https://www.pmpr.pr.gov.br/Noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0094,Brazil Policia Militar,Brazil,https://portaldenoticias.policiamilitar.sp.gov.br/noticias/,police,Tier 1,low,pt,rss_or_page,False
+SRC-0095,Brazil Policia Civil Espírito Santo,Brazil,https://pc.es.gov.br/Noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0096,Brazil Policia Civil Parana,Brazil,http://www.policiacivil.pr.gov.br/Agencia-de-Noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0097,Brazil Policia Civil Rio Grande do Sul,Brazil,https://www.pc.rs.gov.br/noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0098,Brazil Policia Civil Sao Paulo,Brazil,https://www.policiacivil.sp.gov.br/portal/faces/pages_home/noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0099,"Brazil, Sao Paulo",Brazil,https://www.saopaulo.sp.gov.br/spnoticias/ultimas-noticias/,government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0100,"Brazil, Sao Paulo",Brazil,"https://www.agenciasp.sp.gov.br/editoria/seguranca-publica/?s=cocaina&post_types=post,especiais,artigos",government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0101,"Brazil, Seguranca Parana",Brazil,https://www.seguranca.pr.gov.br/Agencia-de-Noticias,police,Tier 1,low,pt,rss_or_page,False
+SRC-0103,Brazil Port Guard,Brazil,https://angpb.org.br/,government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0106,"Bulgaria, Ministry of Interior (Bulgarian)",Bulgaria,https://www.mvr.bg/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0107,"Bulgaria, Ministry of interior (Bulgarian)",Bulgaria,https://tinyurl.com/mr9f3nv7,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0432,CBP media releases,CBP media releases,http://www.cbp.gov/newsroom/media-releases/all,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0433,CBP news,CBP news,http://www.cbp.gov/newsroom/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0030,CEN,CEN,http://www.wcoomd.org/cen.htm,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0031,CEN (new),CEN,https://newcen.wcoomd.org/ncen/login/login-form.jsp,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0032,CENComm (VeRIL),CENComm,https://cencomm3.wcoomd.org/,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0108,"Cabo Verde, Policia Judiciaria",Cabo Verde,http://pj.gov.cv/category/noticia/,police,Tier 1,low,en,rss_or_page,False
+SRC-0109,Cameroon Customs,Cameroon,http://www.douanes.cm/douanes-cameroun/presse/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0110,Canada CBSA,Canada,http://www.cbsa.gc.ca/media/menu-eng.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0111,Canada CBSA,Canada,http://www.cbsa.gc.ca/menu-eng.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0112,Canada CBSA,Canada,http://www.cbsa-asfc.gc.ca/media/menu-eng.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0114,Canada RCMP,Canada,https://www.rcmp-grc.gc.ca/en/news,police,Tier 1,low,en,rss_or_page,False
+SRC-0115,Canada RCMP in BC,Canada,http://bc.rcmp.ca/ViewPage.action?siteNodeId=28&languageId=1&contentId=-1,police,Tier 1,low,en,rss_or_page,False
+SRC-0116,Canada RCMP Criminal Operations News,Canada,http://www.bc.rcmp.ca/ViewPage.action?siteNodeId=690&languageId=1&contentId=-1,police,Tier 1,low,en,rss_or_page,False
+SRC-0117,Chili,Chile,https://www.aduana.cl/aduana/site/edic/base/port/aduana_informa.html,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0118,Chili Fiscalia Regional,Chile,https://www.fiscaliadechile.cl/index.php/actualidad/noticias/regionales,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0119,Chili Fiscalia Procecution Office,Chile,https://www.fiscaliadechile.cl/actualidad/noticias/nacionales,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0120,"Chili, Ministro del Interior",Chile,https://www.interior.gob.cl/noticias/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0121,"Chili, Armada",Chile,https://www.armada.cl/armada/site/tax/port/all/taxport_1___1.html,navy_coastguard,Tier 1,low,es,rss_or_page,False
+SRC-0122,China (EN),China,http://english.customs.gov.cn/newsroom/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0123,China (CN ),China,http://www.customs.gov.cn/customs/xwfb34/302425/index.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0124,Colombia,Colombia,https://cse.google.com/cse?cx=005388476028287253408:vy6wk7y61sc,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0125,Colombia Army,Colombia,https://www.ejercito.mil.co/noticias/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0126,Colombia Defense,Colombia,http://www.mindefensa.gov.co/irj/portal/Mindefensa,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0127,Colombia Fiscalia Seccionales,Colombia,http://www.fiscalia.gov.co/colombia/servicios-de-informacion-al-ciudadano/noticias-seccionales/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0128,Colombia Fiscalia,Colombia,https://www.fiscalia.gov.co/colombia/category/narcotrafico/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0129,Colombia Military Forces English,Colombia,https://www.cgfm.mil.co/en?cat=36,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0130,Colombia Military Forces Spanish,Colombia,https://www.cgfm.mil.co/es/noticias,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0131,Colombia Navy,Colombia,https://www.armada.mil.co/es/node/62349,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0132,Colombia Police,Colombia,https://www.policia.gov.co/noticias?fecha%5Bmin%5D=&fecha%5Bmax%5D=&field_noticia_ciudad_1=All&palabra_clave=cocaina,police,Tier 1,low,es,rss_or_page,False
+SRC-0133,Colombia Asociación de Empresas Seguras,Colombia,http://aes.org.co/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0134,Colombia CIMCON,Colombia,http://cimcon.armada.mil.co/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0135,Costa Rica,Costa Rica,http://www.seguridadpublica.go.cr/sala_prensa/comunicados.aspx,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0054,Crimeorg ( not LE website ),Crimeorg,http://crimorg.com/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0136,Croatia Border police,Croatia,https://mup.gov.hr/vijesti-8/8,police,Tier 1,low,en,rss_or_page,False
+SRC-0137,Croatia Police Osijek,Croatia,https://osjecko-baranjska-policija.gov.hr/vijesti/8,police,Tier 1,low,en,rss_or_page,False
+SRC-0138,Croatia Customs,Croatia,https://carina.gov.hr/vijesti/8,customs,Tier 1,low,en,rss_or_page,False
+SRC-0139,Cuba,Cuba,http://www.aduana.gob.cu/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0044,Customs Museums,Customs Museums,http://www.customsmuseums.org/association.php?about,customs,Tier 1,low,en,rss_or_page,False
+SRC-0043,Customs collector,Customs collector,http://www.customscollector.com/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0038,Customs worldwide,Customs worldwide,http://www.visahq.com/customs/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0039,Customs worldwide,Customs worldwide,http://www.jctrans.net/tool/National.html,customs,Tier 1,low,en,rss_or_page,False
+SRC-0040,Customs worldwide,Customs worldwide,http://www.customscollector.com/customs-links/official-links.html,customs,Tier 1,low,en,rss_or_page,False
+SRC-0140,Cyprus Police,Cyprus,https://www.police.gov.cy/police/police.nsf/index_gr/index_gr?opendocument,police,Tier 1,low,en,rss_or_page,False
+SRC-0141,Czech Republic,Czech Republic,http://www.celnisprava.cz/cz/tiskove-zpravy/Stranky/default.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0142,Denmark,Denmark,http://www.skat.dk/skat.aspx?oid=71701&ik_navn=subtree,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0143,Denmark Police,Denmark,https://politi.dk/nyhedsliste,police,Tier 1,low,en,rss_or_page,False
+SRC-0144,Denmark Customs,Denmark,https://www.toldst.dk/nyheder/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0051,Documents,Documents,http://www.edisontd.net/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0146,Dominica Police,Dominica,https://www.policianacional.gob.do/noticias/,police,Tier 1,low,en,rss_or_page,False
+SRC-0147,Dominica Customs,Dominica,http://www.aduanas.gob.do/noticias,customs,Tier 1,low,en,rss_or_page,False
+SRC-0148,Dominica,Dominica,http://www.pgr.gob.do/category/noticias/,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0149,Dubai Customs,Dubai,http://www.dubaicustoms.gov.ae/en/NewsCenter/Pages/News.aspx,customs,Tier 1,low,en,rss_or_page,False
+SRC-0150,Dubai Police,Dubai,https://www.dubaipolice.gov.ae/wps/portal/home/mediacenter,police,Tier 1,low,en,rss_or_page,False
+SRC-0151,Dubai Police,Dubai,https://www.dubaipolice.gov.ae/wps/portal/home/mediacenter/news,police,Tier 1,low,en,rss_or_page,False
+SRC-0055,Dutch Caribbean (Coastguard),Dutch Caribbean,http://www.kustwacht.org/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0153,"Ecuador, Fiscalia",Ecuador,https://www.fiscalia.gob.ec/sala-de-prensa/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0154,"Ecuador, Ministerio de Defensa Nacional",Ecuador,http://www.defensa.gob.ec/noticias/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0155,"Ecuador, Ministerio del Interior",Ecuador,https://www.ministeriodegobierno.gob.ec/noticias/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0156,"Egypt, Port Said",Egypt,http://www.portsaid.gov.eg/default.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0157,El Salvador,El Salvador,https://www.pnc.gob.sv/category/noticias/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0158,Estonia,Estonia,https://www.emta.ee/search/keywords/eraklient/type/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0159,Estonia,Estonia,https://www.prokuratuur.ee/search/type/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0046,Eurodouane,Eurodouane,http://www.eurodouane.com/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0160,Europe OLAF,Europe,http://ec.europa.eu/anti-fraud/media-corner/all-news_nl,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0161,Finland,Finland,http://www.tulli.fi/fi/index.jsp,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0162,Finland,Finland,https://www.epressi.com/mediapankki/tiedotteet.html?mediabank=212,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0164,France Maritime Prefect for the Mediterranean,France,https://www.premar-mediterranee.gouv.fr/communiques-presse,government_other,Tier 1,low,fr,rss_or_page,False
+SRC-0165,France Polynesia,France,https://www.polynesie-francaise.pref.gouv.fr/Actualites/Communiques-de-presse/2026,government_other,Tier 1,low,fr,rss_or_page,False
+SRC-0168,France Gendarmerie,France,https://www.gendinfo.fr/actualites/,police,Tier 1,low,fr,rss_or_page,False
+SRC-0169,France Gendarmerie,France,https://www.gendarmerie.interieur.gouv.fr/gendinfo/recherche?query=&site=all&sort=date-desc,police,Tier 1,low,fr,rss_or_page,False
+SRC-0170,France Interieur,France,http://www.interieur.gouv.fr/Actualites/Communiques,government_other,Tier 1,low,fr,rss_or_page,False
+SRC-0171,France Navy,France,https://www.defense.gouv.fr/salle-de-presse,navy_coastguard,Tier 1,low,fr,rss_or_page,False
+SRC-0172,France MiLDT,France,http://www.drogues.gouv.fr/actualites/toutes-les-actualites,government_other,Tier 1,low,fr,rss_or_page,False
+SRC-0173,France Ministère de l'Économie et des Finances,France,https://presse.economie.gouv.fr/?s=+&type=communiques-de-presse,prosecution,Tier 1,low,fr,rss_or_page,False
+SRC-0050,Frontex,Frontex,http://frontex.europa.eu/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0174,Georgia Revenue,Georgia,https://www.rs.ge/home-en,customs,Tier 1,low,en,rss_or_page,False
+SRC-0175,Georgia Police,Georgia,http://police.ge/en/press-center/news,police,Tier 1,low,en,rss_or_page,False
+SRC-0176,Germany BKA,Germany,http://www.bka.de/,police,Tier 1,low,de,rss_or_page,False
+SRC-0177,Germany BKA,Germany,https://www.bka.de/DE/AktuelleInformationen/AktuelleMeldungen/Pressemeldungen/pressemitteilungen_node.html,police,Tier 1,low,de,rss_or_page,False
+SRC-0180,Germany Polizei,Germany,https://www.polizei.de/Polizei/DE/Home/home_node.html,police,Tier 1,low,de,rss_or_page,False
+SRC-0181,Germany Budespolizei,Germany,https://www.bundespolizei.de/Web/DE/Service/Presse/02Pressemitteilungen/aktuellePressemitteilungen_node.html,police,Tier 1,low,de,rss_or_page,False
+SRC-0185,Germany Police News,Germany,https://polizei.news/,police,Tier 1,low,de,rss_or_page,False
+SRC-0187,Greece Coastguard,Greece,http://www.hcg.gr/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0188,Greece Coastguard,Greece,https://www.hcg.gr/el/epikairothta/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0189,Greece Ministry of Mercantile Marine,Greece,https://www.ynanp.gr/en/press-and-communications-office/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0190,Greece Customs,Greece,https://portal.gsis.gr/portal/page/portal/ICISnet/news/announcements,customs,Tier 1,low,en,rss_or_page,False
+SRC-0191,Greece Min. of Finance,Greece,https://www.minfin.gr/web/guest/anakoinoseis,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0192,Greece Min. Finance Press,Greece,https://www.minfin.gr/web/guest/deltia-typou,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0193,Greece Tax Service,Greece,https://www.aade.gr/deltia-typoy-anakoinoseis,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0194,Greece Police 1,Greece,http://www.astynomia.gr/index.php?option=ozo_content&perform=view&id=2957&Itemid=529%E2%8C%A9=,police,Tier 1,low,en,rss_or_page,False
+SRC-0195,Greece Police 2,Greece,http://astynomia.gr/newsite.php?%E2%8C%A9=,police,Tier 1,low,en,rss_or_page,False
+SRC-0196,Guatemala Ministerio de Gobernacion,Guatemala,http://mingob.gob.gt/category/noticias/actualidad/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0197,Guatemala Ministerio Publico,Guatemala,https://www.mp.gob.gt/noticias/,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0198,Guatemala Policia SCAIA,Guatemala,https://pnc.gob.gt/category/noticias-y-eventos/especialidades/sgaia/,police,Tier 1,low,es,rss_or_page,False
+SRC-0199,Guatemala (Government newspaper),Guatemala,https://dca.gob.gt/noticias-guatemala-diario-centro-america/?s=cocaina,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0200,Guyana,Guyana,https://www.gra.gov.gy/category/latest-news/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0201,Honduras,Honduras,https://www.policianacional.gob.hn/noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0202,Honduras Ministerio Publico,Honduras,https://www.mp.hn/index.php/author-login,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0206,Hong Kong Government,Hong Kong,http://www.info.gov.hk/gia/general/today.htm,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0207,Hong Kong Government (Law & Order),Hong Kong,http://www.news.gov.hk/en/categories/law_order/index.shtml,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0208,Hungary,Hungary,http://nav.gov.hu/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0209,Iceland Customs,Iceland,https://www.tollur.is/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0210,Iceland Coastguard,Iceland,http://www.lhg.is/frettirogutgafa/frettir/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0211,India (search Min. of Finance and Date: 'all' ),India,https://pib.gov.in/allRel.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0213,"Ireland, Gardai",Ireland,https://www.garda.ie/en/About-Us/Our-Departments/Office-of-Corporate-Communications/News-Media/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0216,Italy,Italy,http://www.carabinieri.it/in-vostro-aiuto/informazioni/news,government_other,Tier 1,low,it,rss_or_page,False
+SRC-0218,Italy,Italy,https://www.agenziadoganemonopoli.gov.it/portale/lagenzia/dogane-comunica/novita-dogane,government_other,Tier 1,low,it,rss_or_page,False
+SRC-0219,Jamaica Customs,Jamaica,http://www.jacustoms.gov.jm/index.php,customs,Tier 1,low,en,rss_or_page,False
+SRC-0220,Jamaica Constabulary Force,Jamaica,https://jcf.gov.jm/jcfnews/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0221,Japan (major seizures),Japan,http://www.customs.go.jp/tokyo/english/iio/iio-top.htm,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0222,Jordan (News Agency),Jordan,http://petra.gov.jo/Include/Main.jsp?lang=ar,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0223,Jordan Customs,Jordan,https://www.customs.gov.jo/ar/CMS_Contents_All.aspx?SiteId=1&SubSiteId=1,customs,Tier 1,low,en,rss_or_page,False
+SRC-0224,Kazakhstan,Kazakhstan,https://www.gov.kz/memleket/entities/shekaraknb?lang=kk,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0225,Korea,Korea,https://www.customs.go.kr/kcs/main.do,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0226,Kosovo Customs,Kosovo,"http://www.dogana-ks.org/?cid=2,12",customs,Tier 1,low,en,rss_or_page,False
+SRC-0227,Kosovo Police,Kosovo,http://www.kosovopolice.com/,police,Tier 1,low,en,rss_or_page,False
+SRC-0228,Kosovo Police English,Kosovo,https://www.kosovopolice.com/en/latest-news/,police,Tier 1,low,en,rss_or_page,False
+SRC-0229,Kuwait Cust oms,Kuwait,http://customs.gov.kw/News/AllNews,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0230,Kyrgyz Republic,Kyrgyz Republic,http://www.customs.gov.kg/?lang=ru,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0231,Latvia,Latvia,https://www.vid.gov.lv/lv/jaunumi,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0232,Latvia Police,Latvia,http://www.vp.gov.lv/?sadala=69,police,Tier 1,low,en,rss_or_page,False
+SRC-0233,Latvia State Border Guard,Latvia,http://www.rs.gov.lv/?id=35&top=-1,border,Tier 1,low,en,rss_or_page,False
+SRC-0234,Libie Douane,Libya,https://customs.ly/news/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0235,Lithuania,Lithuania,https://muitine.lrv.lt/lt/naujienos/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0236,Lithuania Borderguard,Lithuania,https://vsat.lrv.lt/lt/naujienos,border,Tier 1,low,en,rss_or_page,False
+SRC-0237,Lithuania Police,Lithuania,https://policija.lrv.lt/lt/naujienos,police,Tier 1,low,en,rss_or_page,False
+SRC-0238,Luxemburg Customs,Luxemburg Customs,https://douanes.public.lu/fr/actualites.html,customs,Tier 1,low,en,rss_or_page,False
+SRC-0239,Luxemburg public prosecutor's office,Luxemburg public prosecutor's office,https://justice.public.lu/fr/actualites.html,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0240,Macedonia (English),Macedonia,http://www.customs.gov.mk/index.php/en/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0241,Macedonia Information Agency,Macedonia,https://mia.mk/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0242,Macedonia Home Office,Macedonia,https://mvr.gov.mk/vesti,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0243,Maldives,Maldives,https://www.customs.gov.mv/Media/Materials/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0244,Malta,Malta,http://mfin.gov.mt/en/news/Pages/News.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0245,Malta,Malta,https://www.gov.mt/en/Government/DOI/Press%20Releases/Pages/default.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0246,Malta Police,Malta,https://pulizija.gov.mt/en/press-releases/,police,Tier 1,low,en,rss_or_page,False
+SRC-0247,"Malta, Customs",Malta,https://customs.gov.mt/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0248,Mauritius,Mauritius,http://www.mra.mu/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0249,"Mexico, Sala de Prensa FGR",Mexico,https://www.fgr.org.mx/en/FGR/Estatal,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0256,"Mexico, FGR",Mexico,https://fgr.org.mx/es/FGR/Nacional,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0257,Moldova,Moldova,http://www.border.gov.md/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0258,Moldova,Moldova,https://customs.gov.md/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0259,Moldova Police,Moldova,https://politia.md/index.php/ro/noutati,police,Tier 1,low,en,rss_or_page,False
+SRC-0260,"Moldova, EUBAM",Moldova,http://www.eubam.org/index.php?action=group&group=13&sid=s6p0wf3h2h207jto2ucihjt2mh53vhnd,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0261,Montenegro Customs,Montenegro,https://www.gov.me/vijesti?at=1&sort=published_at&ou=53&page=1,customs,Tier 1,low,en,rss_or_page,False
+SRC-0262,Morocco (official press agency),Morocco,http://www.map.ma/fr/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0263,Morocco Customs,Morocco,http://www.douane.gov.ma/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0265,Netherlands Customs,Netherlands,http://www.rijksoverheid.nl/nieuws#ref-minfin,customs,Tier 1,low,nl,rss_or_page,False
+SRC-0266,Netherlands FIOD,Netherlands,https://www.fiod.nl/nieuws/,government_other,Tier 1,low,nl,rss_or_page,False
+SRC-0267,Netherlands (comprehensive private site about Dutch customs),Netherlands,https://macocustoms.sgs.com/nieuws/,customs,Tier 1,low,nl,rss_or_page,False
+SRC-0268,Netherlands Caribbean,Netherlands,http://www.belastingdienst-cn.nl/douane/,government_other,Tier 1,low,nl,rss_or_page,False
+SRC-0269,Netherlands Navy,Netherlands,http://www.defensie.nl/organisatie/marine/nieuws,navy_coastguard,Tier 1,low,nl,rss_or_page,False
+SRC-0272,"Netherlands, KMAR",Netherlands,https://www.marechaussee.nl/actueel/nieuws,government_other,Tier 1,low,nl,rss_or_page,False
+SRC-0274,"New Zealand, Customs",New Zealand,https://www.customs.govt.nz/about-us/news/media-releases/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0275,"New Zealand, Police",New Zealand,http://www.police.govt.nz/news,police,Tier 1,low,en,rss_or_page,False
+SRC-0276,Nicaragua Police,Nicaragua,https://www.policia.gob.ni/?cat=2,police,Tier 1,low,en,rss_or_page,False
+SRC-0277,"Nigeria, Customs",Nigeria,https://customs.gov.ng/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0279,"Nigeria, Police",Nigeria,http://www.npf.gov.ng/,police,Tier 1,low,en,rss_or_page,False
+SRC-0280,Norway Customs 1,Norway,https://www.toll.no/no/om-tolletaten/nyheter/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0281,Norway Customs 2,Norway,https://kommunikasjon.ntb.no/presserom/17847994/toll/r,customs,Tier 1,low,en,rss_or_page,False
+SRC-0053,OIPOL,OIPOL,https://oipol.world/author/oipoloitravels/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0282,Oman Customs (Arabic),Oman,https://www.customs.gov.om/dgcportal/ar/news,customs,Tier 1,low,en,rss_or_page,False
+SRC-0283,Oman Customs (English),Oman,https://www.customs.gov.om/dgcportal/web/dgc/news,customs,Tier 1,low,en,rss_or_page,False
+SRC-0284,Oman Police,Oman,https://www.rop.gov.om/media/arabic/news.aspx?catg=4,police,Tier 1,low,en,rss_or_page,False
+SRC-0285,Pakistan,Pakistan,http://www.anf.gov.pk/press_release.php,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0286,Pakistan Federal Board Of Revenue,Pakistan,https://www.fbr.gov.pk/pr,customs,Tier 1,low,en,rss_or_page,False
+SRC-0289,Panama Aduana  ( Noticias/Decomisos ),Panama,http://www.ana.gob.pa/,customs,Tier 1,low,es,rss_or_page,False
+SRC-0290,Panama Senafront,Panama,https://www.senafront.gob.pa/,border,Tier 1,low,es,rss_or_page,False
+SRC-0291,Panama Senafront,Panama,https://www.senafront.gob.pa/noticias/,border,Tier 1,low,es,rss_or_page,False
+SRC-0292,Panama Ministerio Publico https://ministeriopublico.gob.pa/categoria/notas-de-prensa/,Panama,http://www.senafront.gob.pa/index.html,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0293,Paraguay,Paraguay,http://www.ministeriopublico.gov.py/noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0294,Paraguay,Paraguay,https://www.aduana.gov.py/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0295,Paraguay,Paraguay,https://www.aduana.gov.py/noticias-anteriores.html,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0296,Paraguay,Paraguay,http://www.mdi.gov.py/index.php/noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0297,Paraguay,Paraguay,http://www.senad.gov.py/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0298,Paraguay,Paraguay,http://www.ip.gov.py/ip/?cat=4,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0299,"Peru, Ministerio del Interior",Peru,https://www.gob.pe/mininter#noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0300,"Peru, Ministerio Publico",Peru,https://www.gob.pe/mpfn#noticias,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0301,"Peru, Prosecution Office",Peru,https://www.gob.pe/institucion/mpfn/noticias,prosecution,Tier 1,low,es,rss_or_page,False
+SRC-0302,"Peru, Police",Peru,https://www.gob.pe/institucion/pnp/noticias,police,Tier 1,low,es,rss_or_page,False
+SRC-0303,"Peru, Police",Peru,https://www.policia.gob.pe/?fbclid=IwAR0uD0pSCVC4wOMi4TrBBK--BQIJ4Lxh2a52bfGnuCwlm6e_-Xq6iysXRUI#paso2,police,Tier 1,low,es,rss_or_page,False
+SRC-0304,"Peru, Navy",Peru,https://www.marina.mil.pe/en/comunicacion/notas-de-prensa/,navy_coastguard,Tier 1,low,es,rss_or_page,False
+SRC-0305,"Peru, Navy",Peru,https://www.marina.mil.pe/en/noticias-navales/,navy_coastguard,Tier 1,low,es,rss_or_page,False
+SRC-0306,"Peru, Sunat",Peru,http://www.sunat.gob.pe/salaprensa/lima/index.html,customs,Tier 1,low,es,rss_or_page,False
+SRC-0307,"Peru, official News",Peru,http://www.tvperu.gob.pe/informa,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0310,Philipines,Philippines,http://customs.gov.ph/category/news/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0311,Poland,Poland,http://www.mf.gov.pl/?const=2%E2%8C%A9=en,government_other,Tier 1,low,pl,rss_or_page,False
+SRC-0312,Poland,Poland,https://www.mf.gov.pl/web/bip/krajowa-administracja-skarbowa,government_other,Tier 1,low,pl,rss_or_page,False
+SRC-0314,Poland Customs Gdansk,Poland,http://www.pomorskie.kas.gov.pl/izba-administracji-skarbowej-w-gdansku,customs,Tier 1,low,pl,rss_or_page,False
+SRC-0315,Poland Customs Olsztyn,Poland,https://www.warminsko-mazurskie.kas.gov.pl/izba-administracji-skarbowej-w-olsztynie/wiadomosci/aktualnosci,customs,Tier 1,low,pl,rss_or_page,False
+SRC-0316,Poland Customs Opole,Poland,http://www.opole.scelna.gov.pl/start,customs,Tier 1,low,pl,rss_or_page,False
+SRC-0317,Poland Customs Lublin,Poland,https://www.lubelskie.kas.gov.pl/izba-administracji-skarbowej-w-lublinie,customs,Tier 1,low,pl,rss_or_page,False
+SRC-0318,Poland Customs Podkarpackie,Poland,https://www.podkarpackie.kas.gov.pl/podkarpacki-urzad-celno-skarbowy-w-przemyslu/wiadomosci/aktualnosci,customs,Tier 1,low,pl,rss_or_page,False
+SRC-0319,Poland Police,Poland,http://www.policja.pl/,police,Tier 1,low,pl,rss_or_page,False
+SRC-0320,Poland Police,Poland,http://www.policja.pl/pol/aktualnosci,police,Tier 1,low,pl,rss_or_page,False
+SRC-0321,Poland Police,Poland,https://cbsp.policja.pl/cbs/aktualnosci,police,Tier 1,low,pl,rss_or_page,False
+SRC-0322,Poland Border Guards,Poland,https://www.strazgraniczna.pl/pl/aktualnosci,border,Tier 1,low,pl,rss_or_page,False
+SRC-0323,Poland Nadbużański Border Guard Unit,Poland,https://www.nadbuzanski.strazgraniczna.pl/nos/aktualnosci/,border,Tier 1,low,pl,rss_or_page,False
+SRC-0052,Politie (startpagina),Politie,http://politie.tacweb.nl/,police,Tier 1,low,en,rss_or_page,False
+SRC-0324,Portugal,Portugal,http://info-aduaneiro.portaldasfinancas.gov.pt/pt/noticias/Pages/noticias.aspx,government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0325,Portugal Guarda Nacional Republicana,Portugal,http://www.gnr.pt/,government_other,Tier 1,low,pt,rss_or_page,False
+SRC-0328,"Portugal, Policia",Portugal,https://www.psp.pt/Pages/noticias/noticias.aspx,police,Tier 1,low,pt,rss_or_page,False
+SRC-0329,"Portugal, Maritime Police",Portugal,https://www.amn.pt/Paginas/Homepage.aspx,police,Tier 1,low,pt,rss_or_page,False
+SRC-0330,Portugal navy,Portugal,https://www.marinha.pt/pt/media-center/Paginas/default.aspx,navy_coastguard,Tier 1,low,pt,rss_or_page,False
+SRC-0331,Qatar,Qatar,https://www.customs.gov.qa/English/Media/Pages/Seizures.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0273,Rijksdienst Caribisch Nederland,Rijksdienst Caribisch Nederland,http://www.rijksdienstcn.com/en/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0332,Romania Customs,Romania,https://www.customs.ro/noutati,customs,Tier 1,low,en,rss_or_page,False
+SRC-0333,Romania Police,Romania,https://www.politiaromana.ro/ro/stiri-si-media/stiri,police,Tier 1,low,en,rss_or_page,False
+SRC-0337,Romania Crime,Romania,https://www.diicot.ro/mass-media/comunicate-de-pres%C4%83,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0339,Romania Stop Contraband,Romania,https://stopcontrabanda.ro/media/stiri/,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0342,Russia 3,Russia,https://cpt.customs.gov.ru/presslugba/novosti,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0343,Russia,Russia,http://ptu.customs.gov.ru/press/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0344,Russia Far East,Russia,https://dvtu.customs.gov.ru/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0345,Russia Kaliningrad,Russia,https://koblt.customs.gov.ru/presslugba/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0346,"Russia, Karelia Investigative Committee",Russia,https://karelia-sledcom-ru.translate.goog/?_x_tr_sl=ru&_x_tr_tl=en&_x_tr_hl=nl,prosecution,Tier 1,low,ru,rss_or_page,False
+SRC-0347,Russia Moskou 1,Russia,https://domodedovo.customs.gov.ru/press/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0348,Russia Moskou 2,Russia,https://sh.customs.gov.ru/presslugba/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0349,Russia Moskou 3,Russia,https://ctu.customs.gov.ru/press,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0350,Russia South,Russia,https://yutu.customs.gov.ru/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0351,Russia St. Petersburg,Russia,https://sztu.customs.gov.ru/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0352,Russia Volga,Russia,http://ptu.customs.ru/,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0353,Russia North Caucasus,Russia,https://sktu.customs.gov.ru/news,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0354,"Russia, Ministry of Internal Affairs  ttps://xn--b1aew.xn--p1ai/news/type/2/",Russia,https://xn--b1aew.xn--p1ai/news/type/2/,government_other,Tier 1,low,ru,rss_or_page,False
+SRC-0356,Saudi Arabia News Agency,Saudi Arabia,http://www.spa.gov.sa/home.php?lang=en,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0357,Saudi Arabia Customs,Saudi Arabia,https://zatca.gov.sa/ar/MediaCenter/News/Pages/default.aspx,customs,Tier 1,low,en,rss_or_page,False
+SRC-0358,Saudi Arabia General Directorate of Narcotics Control,Saudi Arabia,https://www.moi.gov.sa/wps/portal/Home/sectors/narcoticscontrol/contents/!ut/p/z1/pVNdb4IwFP0r82GPprcUKD52xlGmxjADSF8MX3NdBFSI7uevmGXJPqQz3rc255x7e-4pEmiFRJUc5SZpZV0lW3WOhb0GzzQ5No2pawUPwHx_Go6MCQbbQtEZMPLdMecdADMbmEeNBXgWdj0DiR6-Rz_5Y5dxk84AnJlrgcd48DzyCQFGevlf_eFCMfgn__KAGn6IBBJZ1e7aVxRXySGrW5k1d1ldtYd6ew9_XRWnpmPtMpmjOCVWjg0AMzfTlECRkCJ9oWmR0yxxiO2ckc2pgwp6cRJlVKRbleg3Kuo6aXah0xDf7QLmPAJjJOSc-sbCwT8Bv-1eFhWKe586N1F0lMUJBVV9KFVGl1eYyUGnjm9Q10jTG6SfdEFUP1W-7feCqTiqpBXvLVpdkcddGagqHVIOVyC9oTtOnfmEWJtyPW_YYPAB1O0VoQ!!/dz/d5/L2dBISEvZ0FBIS9nQSEh/,narcotics,Tier 1,low,en,rss_or_page,False
+SRC-0359,Serbia Customs (Serbian),Serbia,http://www.carina.rs/cyr/Stranice/Vesti.aspx,customs,Tier 1,low,en,rss_or_page,False
+SRC-0360,Serbia Government,Serbia,https://www.srbija.gov.rs/vesti/239,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0361,Serbia Ministry of Interior,Serbia,https://www.mup.gov.rs/wps/portal/sr/aktuelno/saopstenja,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0362,"Singapore, Food Agency",Singapore,https://www.sfa.gov.sg/newsroom,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0363,"Singapore, Central Narcotics Bureau",Singapore,https://www.cnb.gov.sg/mediaroom/news/,narcotics,Tier 1,low,en,rss_or_page,False
+SRC-0364,"Singapore, ICA",Singapore,https://www.ica.gov.sg/pressrelease,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0365,Slovakia Policia,Slovakia,http://www.minv.sk/?tlacove-spravy-2,police,Tier 1,low,en,rss_or_page,False
+SRC-0366,Slovakia Customs,Slovakia,https://www.financnasprava.sk/sk/pre-media/tlacove-spravy,customs,Tier 1,low,en,rss_or_page,False
+SRC-0367,"Slovenia, Slovenian",Slovenia,http://www.fu.gov.si/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0368,Slovenia Police,Slovenia,https://www.policija.si/,police,Tier 1,low,en,rss_or_page,False
+SRC-0369,Slovenia Financial Administration,Slovenia,https://www.gov.si/drzavni-organi/organi-v-sestavi/financna-uprava-republike-slovenije/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0371,South Africa Police,South Africa,http://www.saps.gov.za/newsroom/ms.php,police,Tier 1,low,en,rss_or_page,False
+SRC-0372,South Africa Police,South Africa,http://www.saps.gov.za/newsroom/selnewslist.php,police,Tier 1,low,en,rss_or_page,False
+SRC-0373,"South Korea, Customs",South Korea,https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?mi=2891&bbsId=1362,customs,Tier 1,low,en,rss_or_page,False
+SRC-0377,Spain Guardia Civil,Spain,https://web.guardiacivil.es/es/destacados/noticias/,police,Tier 1,low,es,rss_or_page,False
+SRC-0378,Spain Guardia Civil (video's),Spain,http://www.guardiacivil.es/es/prensa/videos/index.html,police,Tier 1,low,es,rss_or_page,False
+SRC-0379,"Spain, Cuerpo Nacional de Policía",Spain,https://www.policia.es/_es/comunicacion_salaprensa.php,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0381,"Spain , Delegaciones del Gobierno",Spain,http://www.mpr.gob.es/Paginas/index.aspx,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0382,"Spain, Delegaciones del Gobierno",Spain,https://www.mptfp.gob.es/portal/prensa/notas_de_prensa.html,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0383,"Spain, Catalonia Police/Mossos",Spain,https://mossos.gencat.cat/ca/actualitat/,police,Tier 1,low,es,rss_or_page,False
+SRC-0384,Spain International MAOC,Spain,https://maoc.eu/category/op/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0385,Sri Lanka Customs,Sri Lanka,http://www.customs.gov.lk/detections.html,customs,Tier 1,low,en,rss_or_page,False
+SRC-0386,Sri Lanka Police,Sri Lanka,https://www.police.lk/?page_id=1945,police,Tier 1,low,en,rss_or_page,False
+SRC-0387,Suriname Police,Suriname,http://www.politie.sr/category/politieberichten/,police,Tier 1,low,en,rss_or_page,False
+SRC-0388,Sweden,Sweden,http://www.tullverket.se/sv/privat/nyheter.4.7df61c5915510cfe9e7106e7.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0389,Sweden,Sweden,http://www.tullverket.se/sv/omoss/press.4.226de36015804b8cf353e25.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0390,Switzerland,Switzerland,https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.html?lang=de,government_other,Tier 1,low,de,rss_or_page,False
+SRC-0045,Taxation and Customs Union,Taxation and Customs Union,http://ec.europa.eu/taxation_customs/index_en.htm,customs,Tier 1,low,en,rss_or_page,False
+SRC-0391,Thailand Narcotics Control Board,Thailand,"https://www.oncb.go.th/_layouts/15/FSBTSP2013/NewsBrowse.aspx?NewsList=ONCBNews1&NewsListDisplayName=ONCBNews1&Newssite=https://www.oncb.go.th/&ColumnName=Title,image,VisitedCounts,FormatDate,DateCreate&Header=%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3&DisplayScope=internet%20and%20intranet&Comment=no",narcotics,Tier 1,low,en,rss_or_page,False
+SRC-0392,Thailand Customs,Thailand,http://www.customs.go.th/list_strc_simple_with_date.php?ini_content=customs_news&ini_menu=menu_public_relations_160421_04&order_by=date&sort_type=0%E2%8C%A9=th&left_menu=menu_public_relations_160421_04_160421_01,customs,Tier 1,low,en,rss_or_page,False
+SRC-0042,Traveldocuments,Traveldocuments,http://www.traveldocs.com/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0403,Turkey,Turkey,https://narkotikpolisianne.com/,government_other,Tier 1,low,tr,rss_or_page,False
+SRC-0393,Turkey Customs 1,Turkey Customs 1,https://www.gtb.gov.tr/yakalama-haberleri,customs,Tier 1,low,en,rss_or_page,False
+SRC-0394,Turkey Customs 2,Turkey Customs 2,https://muhafaza.ticaret.gov.tr/haberler,customs,Tier 1,low,en,rss_or_page,False
+SRC-0402,Turkey Ministry of Economy,Turkey Ministry of Economy,https://www.ticaret.gov.tr/haberler,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0401,Turkey Ministry of Home Affairs,Turkey Ministry of Home Affairs,https://www.icisleri.gov.tr/haberler-yeni,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0395,Turkey Police,Turkey Police,http://www.bitlis.pol.tr/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0396,"Turkey Police, Ankara",Turkey Police,https://www.ankara.pol.tr/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0397,"Turkey Police, Mersin",Turkey Police,https://www.mersin.pol.tr/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0398,"Turkey Police, Antalya",Turkey Police,https://www.antalya.pol.tr/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0399,"Turkey Police, Hakkari",Turkey Police,https://hakkari.pol.tr/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0400,Turkey Police stations,Turkey Police stations,https:/haberler,police,Tier 1,low,en,rss_or_page,False
+SRC-0404,UAE,UAE,http://www.fca.gov.ae/En/Home/Pages/default.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0405,UAE,UAE,http://wam.ae/en/news_bulletin,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0037,"UNODC, Central America & the Caribbean",UNODC,https://www.unodc.org/ropan/en/index.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0414,"Ukraine, Customs",Ukraine,https://customs.gov.ua/news,customs,Tier 1,low,en,rss_or_page,False
+SRC-0415,"Ukraine, State Fiscal Service",Ukraine,http://sfs.gov.ua/media-tsentr/novini/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0416,"Ukraine, State Migration Service",Ukraine,https://dmsu.gov.ua/news.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0417,"Ukraine, Economic Security Bureau",Ukraine,https://esbu.gov.ua/timeline?&type=posts,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0418,"Ukraine, State Border Guard (EN )",Ukraine,https://dpsu.gov.ua/,border,Tier 1,low,en,rss_or_page,False
+SRC-0419,"Ukraine, State Border Guard (UA)",Ukraine,https://dpsu.gov.ua/ua/news/,border,Tier 1,low,en,rss_or_page,False
+SRC-0420,"Ukraine, National Police",Ukraine,https://www.npu.gov.ua/timeline?&type=posts,police,Tier 1,low,en,rss_or_page,False
+SRC-0421,"Ukraine, State Bureau Of Investigations",Ukraine,https://dbr.gov.ua/news,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0422,"Ukraine, Public Prosecutor's Office",Ukraine,https://gp.gov.ua/ua/categories/novini,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0423,"Ukraine, Security Service",Ukraine,https://ssu.gov.ua/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0424,"Ukraine, Security Service English",Ukraine,https://ssu.gov.ua/en,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0408,UK Northern Ireland Police,United Kingdom,http://www.psni.police.uk/index/news-archive/latest-news.htm,police,Tier 1,low,en,rss_or_page,False
+SRC-0409,UK Royal Navy,United Kingdom,http://www.royalnavy.mod.uk/news-and-latest-activity/news,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0410,UK Crown Prosecution Service,United Kingdom,https://www.cps.gov.uk/news,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0413,UK Customs News,United Kingdom,http://www.mynewsdesk.com/uk/hm-revenue-customs-hmrc/latest_news,customs,Tier 1,low,en,rss_or_page,False
+SRC-0430,US Coastguard,United States,https://www.news.uscg.mil/,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0431,US Customs and Border Police,United States,http://www.cbp.gov/xp/cgov/newsroom/news_releases/,customs,Tier 1,low,en,rss_or_page,False
+SRC-0434,US CIA,United States,https://www.cia.gov/news-information/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0435,US DEA Documents,United States,https://www.dea.gov/documents?field_document_document_type_value=Publication,narcotics,Tier 1,low,en,rss_or_page,False
+SRC-0436,US DEA Press Releases,United States,https://www.dea.gov/press-releases,narcotics,Tier 1,low,en,rss_or_page,False
+SRC-0437,US Homeland Security,United States,http://www.dhs.gov/news-releases/press-releases,prosecution,Tier 1,low,en,rss_or_page,False
+SRC-0438,US ICE,United States,https://www.ice.gov/newsroom,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0439,US FBI,United States,https://www.fbi.gov/news/pressrel,police,Tier 1,low,en,rss_or_page,False
+SRC-0440,US Navy,United States,https://www.military.com/daily-news,navy_coastguard,Tier 1,low,en,rss_or_page,False
+SRC-0442,US State Troopers websites,United States,http://www.statetroopersdirectory.com/#Menu,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0443,US NIST,United States,http://csrc.nist.gov/publications/PubsSPs.html#800-53,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0425,"Uruguay, Aduanas",Uruguay,https://www.aduanas.gub.uy/innovaportal/v/27214/6/innova.front/2025.html,customs,Tier 1,low,es,rss_or_page,False
+SRC-0426,"Uruguay, Ministerio de Defensa Nacional",Uruguay,https://www.gub.uy/ministerio-defensa-nacional/,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0427,"Uruguay, Junta Nacional de Drogas",Uruguay,http://www.infodrogas.gub.uy/index.php?option=com_content&view=category&layout=blog&id=14&Itemid=59,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0428,"Uruguay, Customs News",Uruguay,https://aduananews.com/aduananewstv,customs,Tier 1,low,es,rss_or_page,False
+SRC-0429,"Uruguay, Ministerio del Interior",Uruguay,https://www.minterior.gub.uy/index.php/unicom/noticias,government_other,Tier 1,low,es,rss_or_page,False
+SRC-0444,Uzbekistan Customs,Uzbekistan,https://customs.uz/ru/news/category/1,customs,Tier 1,low,en,rss_or_page,False
+SRC-0445,Uzbekistan Customs,Uzbekistan,https://bojxona.uz/uz/news/category/1,customs,Tier 1,low,en,rss_or_page,False
+SRC-0446,"Venezuela, Antidrogas",Venezuela,https://www.sunad.gob.ve/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0447,"Venezuela, La Guardia Nacional",Venezuela,http://www.guardia.mil.ve/web/la-voz-del-centinela/,police,Tier 1,low,en,rss_or_page,False
+SRC-0448,"Venezuela, Ministerio Relaciones Interiores y Justicia",Venezuela,http://www.mpprijp.gob.ve/?page_id=84,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0033,"WCO, magazines",WCO,http://www.wcoomd.org/en/media/wco-news-magazine.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0034,"WCO, news",WCO,http://www.wcoomd.org/en/media/newsroom/2021.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0035,"WCO, news IRIS",WCO,https://iris.wcoomd.org/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0036,"WCO, regional websites",WCO,http://www.wcoomd.org/en/about-us/wco-members/wco-regional-websites.aspx,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0041,Worldwide Travel Visa Requirements by Citizenship,World,http://www.visahq.com/citizens/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0450,World UNODC,World,http://www.unodc.org/unodc/en/press/index.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0451,World Wide Governments on the web,World,http://www.gksoft.com/govt/en/world.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0452,World Wide Government org's on the web,World,http://www.nationsonline.org/oneworld/,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0453,World Wide Governments on the web,World,http://www.lib.umich.edu/govdocs/frames/forfr.html,government_other,Tier 1,low,en,rss_or_page,False
+SRC-0014,ARCA / Aduana,Argentina,https://www.arca.gob.ar/,customs,Tier 1,medium,es,rss_or_page,True
+SRC-0061,"Argentina, Gendarmeria",Argentina,https://www.argentina.gob.ar/gendarmeria/noticias,police,Tier 1,medium,es,rss_or_page,False
+SRC-0062,"Argentina , Ministerio Justicia",Argentina,https://www.argentina.gob.ar/justicia/noticias,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0063,"Argentina, Prefectura Naval",Argentina,https://www.argentina.gob.ar/prefecturanaval/noticias-pna,navy_coastguard,Tier 1,medium,es,rss_or_page,False
+SRC-0064,"Argentina, Ministerio de Seguridad",Argentina,https://www.argentina.gob.ar/seguridad/noticias,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0066,Australia,Australia,https://www.abf.gov.au/sitenewsroom,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0067,Australia Federal Police,Australia,https://www.afp.gov.au/news-media/media-releases,police,Tier 1,medium,en,rss_or_page,False
+SRC-0070,Azerbaijan Customs (AZ),Azerbaijan,http://customs.gov.az/az/faydali/xeberler/,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0071,Azerbaijan Customs (EN),Azerbaijan,http://customs.gov.az/en/faydali/xeberler/,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0102,Brazil Segurança Portuária em Foco,Brazil,http://www.segurancaportuariaemfoco.com.br/,government_other,Tier 1,medium,pt,rss_or_page,False
+SRC-0104,Bulgaria (English),Bulgaria,https://customs.bg/wps/portal/agency-en/media-center/media-center,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0105,Bulgaria (Bulgarian),Bulgaria,https://customs.bg/wps/portal/agency/media-center/media-center,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0016,Canada Border Services Agency (CBSA),Canada,https://www.canada.ca/en/border-services-agency/news.html,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0113,Canada Government,Canada,https://www.canada.ca/fr/nouvelles.html,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0011,DIAN,Colombia,https://www.dian.gov.co/Prensa/Paginas/Noticias.aspx,customs,Tier 1,medium,es,rss_or_page,True
+SRC-0145,Dominica (Republic),Dominica,https://dncd.gob.do/category/Noticias/,prosecution,Tier 1,medium,en,rss_or_page,False
+SRC-0028,European Commission / DG TAXUD,European Union,https://taxation-customs.ec.europa.eu/news_en,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0047,Europol,Europol,https://www.europol.europa.eu/,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0178,Germany Zoll,Germany,https://www.zoll.de/SiteGlobals/Forms/Suche/Pressemitteilungen_Formular.html?nn=315686,customs,Tier 1,medium,de,rss_or_page,False
+SRC-0179,"Germany Zoll, publications",Germany,https://www.zoll.de/DE/Presse/Mediathek/Publikationen/Zoll-aktuell/zoll-aktuell_node.html,customs,Tier 1,medium,de,rss_or_page,False
+SRC-0186,Gibraltar Government,Gibraltar,https://www.gibraltar.gov.gi/press/press-releases,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0203,Hong Kong Customs 1,Hong Kong,http://www.customs.gov.hk/en/home/index.html,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0204,Hong Kong Customs 2,Hong Kong,http://www.customs.gov.hk/en/publication_press/press/index_current.html,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0205,Hong Kong Customs (CN),Hong Kong,https://www.customs.gov.hk/tc/publication_press/press/index_year_2022.html,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0048,Interpol,Interpol,http://www.interpol.int/,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0212,"Ireland, Customs",Ireland,https://www.revenue.ie/en/news/index.aspx,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0214,Italy,Italy,https://www.adm.gov.it/portale/agosto-2026,government_other,Tier 1,medium,it,rss_or_page,False
+SRC-0215,Italy,Italy,https://www.adm.gov.it/portale/,government_other,Tier 1,medium,it,rss_or_page,False
+SRC-0217,Italy (Notizie ed eventi > Comunicati stampa),Italy,https://www.gdf.gov.it/it/gdf-comunica/notizie-ed-eventi/comunicati-stampa,prosecution,Tier 1,medium,it,rss_or_page,False
+SRC-0006,State Revenue Committee (KGD),Kazakhstan,https://kgd.gov.kz/,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0253,"Mexica, Sala de Prensa SEMAR",Mexica,https://www.gob.mx/semar,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0250,"Mexico, Sala de prensa SAT",Mexico,https://www.gob.mx/sat/archivo/prensa?idiom=es,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0251,"Mexico, Sala de Prensa Sedena",Mexico,https://www.gob.mx/sedena/archivo/prensa?idiom=es,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0252,"Mexico, Sala de Prensa SEMAR",Mexico,https://www.gob.mx/semar/archivo/prensa?idiom=es,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0254,"Mexico, Sala de Prensa (go to documentos, communicados)",Mexico,https://www.gob.mx/semar/es#documentos,prosecution,Tier 1,medium,es,rss_or_page,False
+SRC-0255,"Mexico, Sala de Prensa SSPC",Mexico,https://www.gob.mx/sspc/archivo/prensa?idiom=es,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0278,Nigeria NDLA,Nigeria,https://ndlea.gov.ng/news/politics,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0007,DNIT / Aduanas,Paraguay,https://www.dnit.gov.py/web/portal-institucional/noticias,customs,Tier 1,medium,es,rss_or_page,True
+SRC-0012,SUNAT / Aduanas,Peru,https://www.sunat.gob.pe/salaprensa/,customs,Tier 1,medium,es,rss_or_page,True
+SRC-0308,Philipines,Philippines,http://www.pna.gov.ph/categories/national,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0309,Pilipines  ttp://www.pna.gov.p/,Pilipines  ttp://www.pna.gov.p/,http://www.pna.gov.ph/,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0313,Poland,Poland,https://www.gov.pl/web/ias-bialystok/wiadomosci,government_other,Tier 1,medium,pl,rss_or_page,False
+SRC-0334,Romania Border Police,Romania,https://www.politiadefrontiera.ro/ro/main/n-stiri-si-evenimente-1/,police,Tier 1,medium,en,rss_or_page,False
+SRC-0335,Romania Border Police,Romania,https://www.politiadefrontiera.ro/ro/media.html,police,Tier 1,medium,en,rss_or_page,False
+SRC-0336,Romania Border Police,Romania,https://www.politiadefrontiera.ro/ro/iasi/n-comunicare-200/,police,Tier 1,medium,en,rss_or_page,False
+SRC-0338,Romania Politia de Fronteira,Romania,https://www.politiadefrontiera.ro/ro/garda-de-coasta/n-comunicare-132/,prosecution,Tier 1,medium,en,rss_or_page,False
+SRC-0340,Russia 1,Russia,https://customs.gov.ru/press/federal,government_other,Tier 1,medium,ru,rss_or_page,False
+SRC-0341,Russia 2,Russia,https://customs.gov.ru/press/regional,government_other,Tier 1,medium,ru,rss_or_page,False
+SRC-0355,Russia FSB,Russia,http://www.fsb.ru/fsb/press/message.htm,government_other,Tier 1,medium,ru,rss_or_page,False
+SRC-0019,Singapore Customs,Singapore,https://www.customs.gov.sg/news/,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0370,South Africa Customs,South Africa,http://www.sars.gov.za/Media/MediaReleases/Pages/default.aspx,customs,Tier 1,medium,en,rss_or_page,False
+SRC-0374,Spain Agencia Tributaria (ES),Spain,https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0375,Spain Agencia Tributaria (EN),Spain,https://sede.agenciatributaria.gob.es/Sede/en_gb/sala-prensa/notas-prensa.html,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0376,Spain Agencia Tributaria,Spain,https://sede.agenciatributaria.gob.es/Sede/en_gb/informacion-institucional/sobre-agencia-tributaria/2026.html,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0380,"Spain, Ministerio Nacional del Interio",Spain,https://www.interior.gob.es/opencms/es/prensa/noticias/,government_other,Tier 1,medium,es,rss_or_page,False
+SRC-0003,Customs Service,Tajikistan,https://gumruk.tj/,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0029,State Customs Service,Turkmenistan,https://customs.gov.tm/en,customs,Tier 1,medium,en,rss_or_page,True
+SRC-0406,UK MCA Maritime Coastguard Agency,United Kingdom,https://www.gov.uk/government/announcements?departments%5B%5D=maritime-and-coastguard-agency,navy_coastguard,Tier 1,medium,en,rss_or_page,False
+SRC-0411,UK Government News,United Kingdom,https://www.gov.uk/search/news-and-communications,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0412,UK Government News,United Kingdom,https://www.gov.uk/government/announcements,government_other,Tier 1,medium,en,rss_or_page,False
+SRC-0441,US States Department of Justice,United States,https://www.justice.gov/justice-news,prosecution,Tier 1,medium,en,rss_or_page,False
+SRC-0009,Dirección Nacional de Aduanas,Uruguay,https://www.aduanas.gub.uy/innovaportal/v/10500/1/innova.front/noticias.html,customs,Tier 1,medium,es,rss_or_page,True
+SRC-0449,World Interpol,World,https://www.interpol.int/News-and-Events,government_other,Tier 1,medium,en,rss_or_page,False

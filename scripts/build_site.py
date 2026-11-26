@@ -1,0 +1,286 @@
+import json, pathlib
+import sys
+SRC=sys.argv[1] if len(sys.argv)>1 else '/home/claude/proto/data.json'
+OUT=sys.argv[2] if len(sys.argv)>2 else '/home/claude/proto/seizure_watch_prototype.html'
+import json as _json
+TR = _json.load(open(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'translations.json')))
+_rows = _json.loads(pathlib.Path(SRC).read_text())
+for _r in _rows:                      # valeurs Seizure Watch ramenées aux clés CEN / noms du glossaire
+    if _r.get('co') in TR['map']: _r['co'] = TR['map'][_r['co']]
+    if _r.get('c') in TR['map']: _r['c'] = TR['map'][_r['c']]
+    for _k in ('o','de'):
+        if _r.get(_k) in TR['map']: _r[_k] = TR['map'][_r[_k]]
+data = _json.dumps(_rows, ensure_ascii=False, separators=(',',':'))
+lbl_json = _json.dumps(TR['lbl'], ensure_ascii=False, separators=(',',':'))
+html = r'''<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seizure Watch Prototype</title>
+<style>
+:root{color-scheme:light;--bg:#EEF2F7;--panel:#FFFFFF;--edge:#D9E1EC;--ink:#2A2733;--muted:#5F6B7A;--blue:#2F6DB5;--navy:#1F4E8C;--tint:#EEF4FB;--tint2:#E5F1F8;--warn:#8a2b2b;--amber:#FBF1D8;--green:#EAF3E2;--now:#E8862B;--font:-apple-system,"Segoe UI",system-ui,Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1722;--panel:#162233;--edge:#243448;--ink:#E8EEF5;--muted:#9AA9BC;--tint:#1B2A3F;--tint2:#1B2A3F;--amber:#3A2F14;--green:#1F3320}}
+:root[data-theme="dark"]{--bg:#0F1722;--panel:#162233;--edge:#243448;--ink:#E8EEF5;--muted:#9AA9BC;--tint:#1B2A3F;--tint2:#1B2A3F;--amber:#3A2F14;--green:#1F3320}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:14px}
+.top{background:var(--panel);color:var(--ink);border-bottom:1px solid var(--edge);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.top .t{color:var(--navy)}
+.top .t{font-size:1.25rem;font-weight:700}.top .s{font-size:.78rem;color:var(--muted)}
+.badge{font-size:.72rem;font-weight:700;background:var(--amber);color:#7a4b00;border-radius:12px;padding:3px 9px}
+.lang{display:flex;gap:4px}.lang button{font:600 .85rem var(--font);border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;border-radius:6px;padding:5px 10px;cursor:pointer}.lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+.wrap{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;padding:14px 16px;max-width:1440px;margin:0 auto}
+.nav{display:flex;flex-direction:column;gap:8px;align-self:start;position:sticky;top:14px;min-height:calc(100vh - 28px);background:var(--blue);border-radius:12px;padding:10px}
+.nav .note{margin-top:auto}
+.brand{background:#fff;border-radius:10px;padding:12px;display:grid;gap:6px;text-align:center}.brand .org{font-size:.68rem;font-weight:700;color:var(--blue);line-height:1.3}.brand .ttl{font-size:1.1rem;font-weight:700;color:var(--navy)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.7);border-radius:8px;overflow:hidden}.lang button{flex:1;font:700 .9rem var(--font);letter-spacing:.06em;border:0;background:transparent;color:#fff;padding:9px 0;cursor:pointer}.lang button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+.nav>button{font:500 .92rem var(--font);text-align:left;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:12px 12px;cursor:pointer}
+.nav>button[aria-current="page"]{background:rgba(255,255,255,.3);font-weight:700}
+.nav .note{font-size:.7rem;color:#EAF1F9;line-height:1.45;padding:6px 2px}
+.main{display:grid;gap:12px;min-width:0}
+.page{display:grid;gap:12px;grid-template-columns:repeat(12,minmax(0,1fr))}.page[hidden]{display:none}
+.tile{background:var(--panel);border:1px solid var(--edge);border-radius:12px;padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.tile h3{margin:0;font-size:1rem;color:var(--navy)}.tile .sub{font-size:.76rem;color:var(--muted);margin-top:-4px}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.kpi{align-items:center;justify-content:center;background:var(--tint)}.kpi .v{font-size:2rem;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums}.kpi .k{font-size:.85rem;color:var(--muted);text-align:center}
+.filters{flex-direction:row;flex-wrap:wrap;gap:8px;align-items:end}.filters label{display:grid;gap:3px;font-size:.74rem;font-weight:600;color:var(--muted);flex:1 1 150px}
+select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel);border:1px solid var(--edge);border-radius:6px;padding:7px 8px;width:100%}
+.bars{display:grid;gap:5px;max-height:320px;overflow:auto}.bar{display:grid;grid-template-columns:minmax(0,38%) 1fr;gap:8px;align-items:center;font-size:.8rem}
+.bar .l{text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bar .t{display:flex;align-items:center;gap:6px}.bar .b{height:14px;background:var(--blue);border-radius:0 3px 3px 0}.bar .n{font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.e .b{background:var(--now)}
+.cols{display:flex;align-items:flex-end;gap:2px;height:160px;border-bottom:1px solid var(--edge)}.cols i{flex:1 1 0;background:var(--blue);min-height:1px;border-radius:2px 2px 0 0;opacity:.85}.cols i.now{background:var(--now)}
+.axis{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted)}
+.feed{display:grid;gap:10px}.day{font-size:.8rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.card{border:1px solid var(--edge);border-left:4px solid var(--blue);border-radius:8px;padding:10px 12px;display:grid;gap:4px;background:var(--panel)}
+.card.e{border-left-color:var(--now)}.card .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-weight:600}.card .m{font-size:.82rem;color:var(--muted);line-height:1.45}
+.chip{font-size:.7rem;font-weight:700;border-radius:10px;padding:2px 8px;background:var(--tint2);color:var(--navy)}.chip.e{background:#FDEBDD;color:#9a4b00}.chip.o{background:var(--green);color:#2A4A1F}
+.card a{color:var(--blue);font-size:.82rem}
+.clock{display:flex;align-items:baseline;justify-content:space-between}.clock .d{font-size:2rem;font-weight:700;color:var(--now)}.clock .n{font-size:.8rem;color:var(--muted)}
+.race{position:relative;height:290px}.row{position:absolute;left:0;right:0;height:30px;display:grid;grid-template-columns:minmax(0,34%) 1fr;gap:8px;align-items:center;transition:transform .5s ease}.row .l{text-align:right;font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .t{position:relative;height:16px}.row .b{position:absolute;left:0;top:0;height:100%;background:var(--blue);border-radius:0 3px 3px 0}.row .n{position:absolute;top:-1px;padding-left:6px;font-size:.8rem;font-weight:600}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.ctl button{font:600 .85rem var(--font);background:var(--blue);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}.ctl input[type=range]{flex:1 1 200px;accent-color:var(--now)}
+.chat{display:grid;gap:10px}.msgs{display:grid;gap:8px;max-height:420px;overflow:auto}.msg{padding:10px 12px;border-radius:10px;max-width:85%;line-height:1.5;font-size:.9rem}.msg.q{background:var(--tint);justify-self:end}.msg.a{background:var(--panel);border:1px solid var(--edge)}.msg table{border-collapse:collapse;font-size:.82rem;margin-top:6px}.msg td{padding:2px 8px;border-bottom:1px solid var(--edge)}
+.ask{display:flex;gap:8px}.ask button{font:600 .9rem var(--font);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+.sugg{display:flex;flex-wrap:wrap;gap:6px}.sugg button{font:.8rem var(--font);background:var(--tint);color:var(--navy);border:1px solid var(--edge);border-radius:14px;padding:4px 10px;cursor:pointer}
+.small{font-size:.78rem;color:var(--muted);line-height:1.5}
+
+/* Motion board: dark operations-room look, scoped to its page */
+#p-motion{display:block}
+.mo{background:#0b1420;color:#e8eef5;border-radius:12px;padding:16px;display:grid;gap:12px;font-family:var(--font)}
+.mo *{box-sizing:border-box}
+.mo .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px}
+.mo .kick{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#8ea0b5;font-weight:600}
+.mo h3{margin:2px 0 0;font-size:1.6rem;color:#fff;font-weight:700}
+.mo .clk{text-align:right}.mo .clk .d{font-size:2.2rem;font-weight:700;color:#ff8a3d;line-height:1;font-variant-numeric:tabular-nums}.mo .clk .n{font-size:.72rem;color:#8ea0b5;letter-spacing:.1em;text-transform:uppercase}
+.mo .grid{display:grid;gap:12px;grid-template-columns:repeat(12,minmax(0,1fr))}
+.mo .pt{background:#111d2c;border:1px solid #1f3047;border-radius:10px;padding:12px 14px;min-width:0;display:grid;gap:8px;align-content:start}
+.mo .pt h4{margin:0;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#8ea0b5;font-weight:600}
+.mo .k{grid-column:span 4;display:flex;justify-content:space-between;align-items:baseline}.mo .k .v{font-size:2.2rem;font-weight:700;font-variant-numeric:tabular-nums;color:#fff}
+.mo .mp{grid-column:span 7;grid-row:span 2}.mo .mapbox{position:relative;border-radius:6px;overflow:hidden;background:#0d1a29;aspect-ratio:2/1}.mo canvas{display:block;width:100%;height:100%}
+.mo .lg{display:flex;gap:14px;flex-wrap:wrap;color:#8ea0b5;font-size:.76rem}.mo .lg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.mo .rc{grid-column:span 5}.mo .rows{position:relative;height:200px}
+.mo .row{position:absolute;left:0;right:0;height:30px;display:grid;grid-template-columns:minmax(70px,32%) 1fr;align-items:center;gap:10px;transition:transform .55s cubic-bezier(.3,.7,.2,1),opacity .4s}
+.mo .row .l{font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right;color:#e8eef5}.mo .row .t{position:relative;height:18px}.mo .row .b{position:absolute;left:0;top:0;height:100%;border-radius:0 3px 3px 0;background:#5b9bf0;min-width:2px}.mo .row .n{position:absolute;top:0;font-size:.85rem;font-weight:700;line-height:18px;padding-left:6px;white-space:nowrap;color:#fff}
+.mo .rc.c .b{background:#3fc1b0}
+.mo .dy{grid-column:span 12}.mo .cb{position:relative;height:120px;display:flex;align-items:end;gap:3px;border-bottom:1px solid #1f3047}.mo .cb i{flex:1 1 0;min-width:0;background:#2a4668;border-radius:2px 2px 0 0;height:0}.mo .cb i.on{background:#5b9bf0}.mo .cb i.now{background:#ff8a3d}
+.mo .ax{display:flex;justify-content:space-between;color:#8ea0b5;font-size:.72rem}
+.mo .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#111d2c;border:1px solid #1f3047;border-radius:10px;padding:10px 14px}
+.mo .bar button{font:600 .9rem var(--font);color:#e8eef5;background:#1b2e45;border:1px solid #2c4666;border-radius:8px;padding:8px 14px;cursor:pointer;min-height:40px}.mo .bar #m-play{background:#ff8a3d;color:#1a0f06;border-color:#ff8a3d;min-width:92px}
+.mo .bar input[type=range]{flex:1 1 200px;min-width:0;accent-color:#ff8a3d;height:28px}
+.mo .nt{color:#8ea0b5;font-size:.76rem;line-height:1.5;margin:0}
+@media (max-width:980px){.mo .k{grid-column:span 12}.mo .mp,.mo .rc{grid-column:span 12}.mo .mp{grid-row:auto}}
+@media (max-width:980px){.s3,.s4{grid-column:span 6}.s8,.s6{grid-column:span 12}}
+@media (max-width:720px){.wrap{grid-template-columns:minmax(0,1fr)}.nav{position:static;flex-direction:row;flex-wrap:wrap;min-height:0}.nav>button{flex:1 1 auto}.brand,.lang,.nav .note{flex-basis:100%}.page>*{grid-column:span 12!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><div class="t" data-i="title">Open-Source Seizure Watch</div><div class="s" data-i="unit">World Customs Organization · Enforcement Policy Unit · CEN Programme</div></div>
+  <span class="badge" data-i="badge">Prototype · open-source news, not official WCO data</span>
+</header>
+<div class="wrap">
+  <nav class="nav" aria-label="Pages">
+    <div class="brand"><div class="org">World Customs Organization<br>Organisation mondiale des douanes</div><div class="ttl" data-i="nav_title">Seizure Watch</div></div>
+    <div class="lang"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
+    <button type="button" data-p="overview" aria-current="page" data-i="p_overview">Overview</button>
+    <button type="button" data-p="watch" data-i="p_watch">Daily watch</button>
+    <button type="button" data-p="motion" data-i="p_motion">30 days in motion</button>
+    <button type="button" data-p="ask" data-i="p_ask">Ask the data</button>
+    <div class="note" id="srcline"></div>
+  </nav>
+  <main class="main">
+    <section class="tile filters" id="filters">
+      <label><span data-i="f_period">Period</span><select id="f-per"><option value="30" data-i="o30">Last 30 days</option><option value="90" data-i="o90">Last 90 days</option><option value="365" data-i="o365">Last 12 months</option><option value="0" selected data-i="oall">All</option></select></label>
+      <label><span data-i="f_scope">Scope</span><select id="f-scope"><option value="all" data-i="s_all">All seizures</option><option value="e" data-i="s_e">E-commerce only</option></select></label>
+      <label><span data-i="f_com">Commodity</span><select id="f-com"></select></label>
+      <label><span data-i="f_ctry">Country of seizure</span><select id="f-ctry"></select></label>
+    </section>
+
+    <section class="page" id="p-overview">
+      <div class="tile s3 kpi"><span class="v" id="k1">–</span><span class="k" data-i="k_reports">Published cases</span></div>
+      <div class="tile s3 kpi"><span class="v" id="k2">–</span><span class="k" data-i="k_e">E-commerce cases</span></div>
+      <div class="tile s3 kpi"><span class="v" id="k3">–</span><span class="k" data-i="k_share">E-commerce share</span></div>
+      <div class="tile s3 kpi"><span class="v" id="k4">–</span><span class="k" data-i="k_ctry">Countries</span></div>
+      <div class="tile s12"><h3 data-i="t_weeks">Published cases per week</h3><div class="cols" id="o-weeks"></div><div class="axis"><span id="ax0"></span><span id="ax1"></span></div></div>
+      <div class="tile s6"><h3 data-i="t_com">Cases by commodity</h3><div class="bars" id="o-com"></div></div>
+      <div class="tile s6"><h3 data-i="t_ctry">Cases by country of seizure</h3><div class="bars" id="o-ctry"></div></div>
+      <div class="tile s6"><h3 data-i="t_conv">Conveyance</h3><div class="bars e" id="o-conv"></div></div>
+      <div class="tile s6"><h3 data-i="t_src">Source type</h3><div class="sub" data-i="t_src_sub">official customs and police sources versus media</div><div class="bars" id="o-src"></div></div>
+    </section>
+
+    <section class="page" id="p-watch" hidden>
+      <div class="tile s12"><h3 data-i="t_watch">Daily watch</h3><div class="sub" data-i="t_watch_sub">newest first · every card links to the original article · refreshed automatically each day</div><div class="feed" id="feed"></div></div>
+    </section>
+
+    <section class="page" id="p-motion" hidden>
+      <div class="mo">
+        <div class="hd"><div><div class="kick" data-i="mo_kick">Seizure Watch · open-source reports</div><h3 data-i="t_motion">The last 30 days, in motion</h3></div><div class="clk"><div class="d" id="m-date">–</div><div class="n" id="m-day"></div></div></div>
+        <div class="grid">
+          <div class="pt k"><h4 data-i="k_reports">Published cases</h4><span class="v" id="m-k1">0</span></div>
+          <div class="pt k"><h4 data-i="k_ctry">Countries</h4><span class="v" id="m-k3">0</span></div>
+          <div class="pt k"><h4 data-i="k_tonnes">Tonnes stated</h4><span class="v" id="m-k2">0</span></div>
+          <div class="pt mp"><h4 data-i="t_where">Where it happened</h4><div class="mapbox"><canvas id="m-map"></canvas></div><div class="lg"><span><i style="background:#ff8a3d"></i><span data-i="lg_new">new report</span></span><span><i style="background:#5b9bf0"></i><span data-i="lg_old">earlier in the period</span></span><span id="m-noloc"></span></div></div>
+          <div class="pt rc"><h4 data-i="t_race_c">What is being seized</h4><div class="rows" id="race-c"></div></div>
+          <div class="pt rc c"><h4 data-i="t_race_k">Where it is reported</h4><div class="rows" id="race-k"></div></div>
+          <div class="pt dy"><h4 data-i="t_perday">Cases per day</h4><div class="cb" id="m-cols"></div><div class="ax"><span id="m-ax0"></span><span id="m-ax1"></span></div></div>
+        </div>
+        <div class="bar"><button type="button" id="m-play" data-i="b_play">Play</button><button type="button" id="m-replay" data-i="b_replay">Replay</button><input type="range" id="m-scrub" min="0" max="3000" value="3000" aria-label="Day"><button type="button" id="m-speed">1×</button></div>
+        <p class="nt" data-i="m_note">Counts are news reports, not official seizure statistics; one seizure can be reported more than once. Tonnes are only those stated in a report.</p>
+      </div>
+    </section>
+
+    <section class="page" id="p-ask" hidden>
+      <div class="tile s12 chat"><h3 data-i="t_ask">Ask the data</h3><div class="sub" data-i="t_ask_sub">prototype: answers are computed from the cases loaded on this page; the production version would let a language model read the same table and answer in natural language</div>
+        <div class="sugg" id="sugg"></div>
+        <div class="msgs" id="msgs"></div>
+        <form class="ask" id="askf"><input id="askq" autocomplete="off" data-ph="ph_ask" placeholder="Example: how many e-commerce cases in France?"><button type="submit" data-i="b_ask">Ask</button></form>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script id="world" type="application/json">__WORLD__</script>
+<script id="geo" type="application/json">__GEO__</script>
+<script id="lbl" type="application/json">__LBL__</script>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const ALL=JSON.parse($("data").textContent).sort((a,b)=>a.d<b.d?1:-1);
+const ASOF=ALL[0].d;
+const I18N={en:{},es:{title:"Vigilancia de incautaciones en fuentes abiertas",unit:"Organización Mundial de Aduanas · Unidad de Políticas de Control · Programa CEN",badge:"Prototipo · noticias de fuentes abiertas, no son datos oficiales de la OMA",nav_title:"Vigilancia de incautaciones",p_overview:"Resumen",p_watch:"Vigilancia diaria",p_motion:"30 días en movimiento",p_ask:"Preguntar a los datos",f_period:"Período",o30:"Últimos 30 días",o90:"Últimos 90 días",o365:"Últimos 12 meses",oall:"Todo",f_scope:"Alcance",s_all:"Todas las incautaciones",s_e:"Solo e-commerce",f_com:"Mercancía",f_ctry:"País de incautación",k_reports:"Casos publicados",k_e:"Casos e-commerce",k_share:"Proporción e-commerce",k_ctry:"Países",t_weeks:"Casos publicados por semana",t_com:"Casos por mercancía",t_ctry:"Casos por país de incautación",t_conv:"Medio de transporte",t_src:"Tipo de fuente",t_src_sub:"fuentes oficiales (aduanas, policía) frente a medios",t_watch:"Vigilancia diaria",t_watch_sub:"de más reciente a más antiguo · cada tarjeta enlaza al artículo original · actualizada automáticamente cada día",t_motion:"Los últimos 30 días, en movimiento",mo_kick:"Seizure Watch · informes de fuentes abiertas",k_tonnes:"Toneladas declaradas",t_where:"Dónde ocurrió",lg_new:"nuevo caso",lg_old:"antes en el período",t_perday:"Casos por día",t_race_c:"Qué se incauta",t_race_k:"Dónde se publica",b_play:"Reproducir",b_replay:"Repetir",m_note:"Las cifras son artículos de prensa, no estadísticas oficiales; una misma incautación puede aparecer varias veces. Las toneladas son las indicadas en los artículos.",t_ask:"Preguntar a los datos",t_ask_sub:"prototipo: las respuestas se calculan a partir de los casos cargados en esta página; la versión final dejaría que un modelo de lenguaje lea la misma tabla y responda en lenguaje natural",b_ask:"Preguntar",ph_ask:"Ejemplo: ¿cuántos casos e-commerce en España?"},fr:{
+title:"Veille des saisies en sources ouvertes",unit:"Organisation mondiale des douanes · Unité des politiques de lutte contre la fraude · Programme CEN",badge:"Prototype · articles en sources ouvertes, données non officielles de l'OMD",
+nav_title:"Veille des saisies",p_overview:"Vue d'ensemble",p_watch:"Veille du jour",p_motion:"30 jours en mouvement",p_ask:"Interroger les données",
+f_period:"Période",o30:"30 derniers jours",o90:"90 derniers jours",o365:"12 derniers mois",oall:"Tout",f_scope:"Périmètre",s_all:"Toutes les saisies",s_e:"E-commerce seulement",f_com:"Marchandise",f_ctry:"Pays de saisie",
+k_reports:"Cas publiés",k_e:"Cas e-commerce",k_share:"Part e-commerce",k_ctry:"Pays",t_weeks:"Cas publiés par semaine",t_com:"Cas par marchandise",t_ctry:"Cas par pays de saisie",t_conv:"Moyen de transport",t_src:"Type de source",t_src_sub:"sources officielles (douanes, police) contre médias",
+t_watch:"Veille du jour",t_watch_sub:"du plus récent au plus ancien · chaque carte renvoie à l'article d'origine · actualisée automatiquement chaque jour",
+t_motion:"Les 30 derniers jours, en mouvement",mo_kick:"Seizure Watch · articles en sources ouvertes",k_tonnes:"Tonnes déclarées",t_where:"Où cela s'est passé",lg_new:"nouveau cas",lg_old:"plus tôt dans la période",t_perday:"Cas par jour",t_race_c:"Ce qui est saisi",t_race_k:"Où c'est publié",b_play:"Lecture",b_replay:"Rejouer",m_note:"Les chiffres sont des articles de presse, pas des statistiques officielles ; une même saisie peut être rapportée plusieurs fois. Les tonnes sont celles indiquées dans les articles.",
+t_ask:"Interroger les données",t_ask_sub:"prototype : les réponses sont calculées à partir des cas chargés sur cette page ; la version finale laisserait un modèle de langage lire la même table et répondre en langage naturel",b_ask:"Demander",ph_ask:"Exemple : combien de cas e-commerce en France ?",
+all:"All|Tous",ecom:"e-commerce",official:"official|officiel",media:"media|média",cases:"cases|cas",noData:"No data for these filters.|Aucune donnée pour ces filtres.",day:"Day|Jour",of:"of|sur"}};
+document.querySelectorAll("[data-i]").forEach(el=>{I18N.en[el.dataset.i]=el.textContent});I18N.en.ph_ask=document.getElementById("askq").placeholder;
+let LANG="en";const T=k=>(I18N[LANG]&&I18N[LANG][k])||I18N.en[k]||k;
+const W=(en,fr,es)=>LANG==="fr"?fr:LANG==="es"?(es||en):en;
+const fmt=n=>Number(n).toLocaleString(LANG==="fr"?"fr-FR":LANG==="es"?"es-ES":"en-GB");
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const cnt=(arr,f)=>{const m=new Map();for(const x of arr){const k=f(x);if(!k)continue;m.set(k,(m.get(k)||0)+1)}return[...m].sort((a,b)=>b[1]-a[1]||String(a[0]).localeCompare(String(b[0])))};
+const COM_FR={"Drugs":"Drogues","IPR":"DPI","Tobacco":"Tabac","Fauna and flora":"Faune et flore","Weapons and explosives":"Armes et explosifs","Medicine and pharmaceutical products":"Médicaments et produits pharmaceutiques","Currency":"Devises","Cultural objects":"Biens culturels","Beverages":"Boissons","Drug precursor chemicals":"Précurseurs chimiques","Other prohibitions and restrictions":"Autres prohibitions et restrictions","Tax and duty evasion":"Fraude fiscale et douanière","Radioactive and nuclear materials":"Matières radioactives et nucléaires","Pornography":"Pornographie"};
+const LBL=JSON.parse($("lbl").textContent);
+const tr=v=>{if(!v||LANG==="en")return v;return String(v).split("; ").map(x=>{const h=LBL[x];return h?(h[LANG==="fr"?0:1]||x):x}).join("; ")};
+const cl=tr;
+function i18n(){document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=T(el.dataset.i)});const q=$("askq");q.placeholder=T("ph_ask");document.documentElement.lang=LANG;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===LANG));
+$("srcline").textContent=W("Cases published in open sources (customs and police press releases, specialised media), collected and classified automatically by the monitoring engine. Data to "+ASOF+". Facts can be wrong: verify through the link. Cite as “open-source news article”.","Cas publiés en sources ouvertes (communiqués des douanes et polices, médias spécialisés), collectés et classés automatiquement par le moteur de veille. Données au "+ASOF+". Les faits peuvent être erronés : vérifier via le lien. Citer comme « open-source news article ».","Casos publicados en fuentes abiertas (comunicados de aduanas y policía, medios especializados), recopilados y clasificados automáticamente por el motor de vigilancia. Datos a "+ASOF+". Los hechos pueden ser erróneos: verificar mediante el enlace. Citar como “open-source news article”.")}
+function fillSel(el,vals,all){const cur=el.value;el.innerHTML='<option value="">'+all+'</option>'+vals.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(cl(v))+' ('+fmt(n)+')</option>').join("");el.value=vals.some(v=>v[0]===cur)?cur:""}
+function setup(){fillSel($("f-com"),cnt(ALL,e=>e.co),W("All","Toutes","Todas"));fillSel($("f-ctry"),cnt(ALL,e=>e.c),W("All","Tous","Todos"))}
+function view(){const per=+$("f-per").value,sc=$("f-scope").value,co=$("f-com").value,ct=$("f-ctry").value;const from=per?new Date(new Date(ASOF+"T00:00:00Z").getTime()-(per-1)*864e5).toISOString().slice(0,10):"";
+return ALL.filter(e=>(!from||e.d>=from)&&(sc!=="e"||e.e)&&(!co||e.co===co)&&(!ct||e.c===ct))}
+function bars(el,entries,lab){if(!entries.length){el.innerHTML='<div class="small">'+W("No data for these filters.","Aucune donnée pour ces filtres.","Sin datos para estos filtros.")+'</div>';return}const max=entries[0][1];el.innerHTML=entries.map(([l,n])=>'<div class="bar"><span class="l" title="'+esc(l)+'">'+esc(lab?lab(l):l)+'</span><span class="t"><span class="b" style="width:'+(80*n/max).toFixed(1)+'%"></span><span class="n">'+fmt(n)+'</span></span></div>').join("")}
+const wk=d=>{const t=new Date(d+"T00:00:00Z"),dow=(t.getUTCDay()+6)%7;return new Date(t.getTime()-dow*864e5).toISOString().slice(0,10)};
+function weeks(el,rows,a0,a1){const m=new Map();rows.forEach(e=>{const k=wk(e.d);m.set(k,(m.get(k)||0)+1)});const ks=[...m.keys()].sort();if(!ks.length){el.innerHTML="";return}
+const first=new Date(ks[0]+"T00:00:00Z"),last=new Date(ks[ks.length-1]+"T00:00:00Z"),all=[];for(let t=first;t<=last;t=new Date(t.getTime()+7*864e5))all.push(t.toISOString().slice(0,10));
+const max=Math.max(...m.values());el.innerHTML=all.map(k=>'<i title="'+k+': '+(m.get(k)||0)+'" style="height:'+(100*(m.get(k)||0)/max).toFixed(1)+'%"></i>').join("");$(a0).textContent=all[0];$(a1).textContent=all[all.length-1]}
+function overview(v){$("k1").textContent=fmt(v.length);const e=v.filter(x=>x.e).length;$("k2").textContent=fmt(e);$("k3").textContent=v.length?Math.round(100*e/v.length)+" %":"–";$("k4").textContent=fmt(new Set(v.map(x=>x.c).filter(Boolean)).size);
+weeks($("o-weeks"),v,"ax0","ax1");bars($("o-com"),cnt(v,x=>x.co),cl);bars($("o-ctry"),cnt(v,x=>x.c).slice(0,20),tr);bars($("o-conv"),cnt(v,x=>x.cv),tr);
+bars($("o-src"),cnt(v,x=>x.st==="customs"||x.st==="police"||x.st==="government_other"||x.st==="prosecution"?W("Official (customs, police, prosecution)","Officielle (douane, police, parquet)","Oficial (aduanas, policía, fiscalía)"):x.st==="international"?W("International organisation","Organisation internationale","Organización internacional"):W("Media and other","Médias et autres","Medios y otros")))}
+function feed(v){const rows=v.slice(0,120);let last="",h="";rows.forEach(e=>{if(e.d!==last){last=e.d;h+='<div class="day">'+e.d+'</div>'}
+const off=e.st&&["customs","police","prosecution","government_other"].includes(e.st);
+h+='<div class="card'+(e.e?" e":"")+'"><div class="h"><span>'+esc(cl(e.co))+(e.c1?' · <span style="font-weight:400">'+esc(tr(e.c1))+'</span>':"")+'</span><span class="chip">'+esc(e.c||"?")+'</span>'+(e.e?'<span class="chip e">e-commerce</span>':"")+(off?'<span class="chip o">'+W("official source","source officielle","fuente oficial")+'</span>':"")+'</div>'
++'<div class="m">'+esc(e.mo||"")+(e.q?' · '+fmt(e.q)+' '+esc(e.u||""):"")+(e.cv?' · '+esc(tr(e.cv)):"")+(e.cc?' · '+esc(tr(e.cc)):"")+((e.o||e.de)?' · '+esc([tr(e.o),tr(e.de)].filter(Boolean).join(" → ")):"")+'</div>'
++(e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.src||e.url)+'</a>':'')+'</div>'});
+$("feed").innerHTML=h||'<div class="small">'+W("No data for these filters.","Aucune donnée pour ces filtres.","Sin datos para estos filtros.")+'</div>'}
+/* motion : horloge sur 30 jours, carte canvas, classements animés */
+const N=30,DAYS=[];for(let i=N-1;i>=0;i--)DAYS.push(new Date(new Date(ASOF+"T00:00:00Z").getTime()-i*864e5).toISOString().slice(0,10));
+const GEO=JSON.parse($("geo").textContent);
+const MEV=ALL.filter(e=>e.d>=DAYS[0]).map(e=>({d:e.d,di:DAYS.indexOf(e.d),it:e.c1||e.co,co:e.co,c:e.c,kg:e.u==="kg"?(e.q||0):0})).filter(e=>e.di>=0).sort((a,b)=>a.di-b.di);
+const perDay=new Array(N).fill(0);MEV.forEach(e=>perDay[e.di]++);const seen=new Array(N).fill(0);MEV.forEach(e=>{e.t=e.di+(seen[e.di]++ +.5)/perDay[e.di]});
+const jit=(i,k)=>{const x=Math.sin(i*12.9898+k*78.233)*43758.5453;return x-Math.floor(x)-.5};
+MEV.forEach((e,i)=>{const g=e.c&&GEO[e.c];e.ll=g?[g[1]+jit(i,1)*3.2,g[0]+jit(i,2)*2.4]:null});
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],MONF=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],MONS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
+const dlab=d=>{const p=d.split("-");return +p[2]+" "+(LANG==="fr"?MONF:LANG==="es"?MONS:MON)[+p[1]-1]+" "+p[0]};
+const cv=$("m-map"),ctx=cv.getContext("2d");let MW=0,MH=0,proj,bg,mapReady=false;
+function setupMap(){if(!window.d3||!window.topojson)return;const box=cv.parentNode,dpr=Math.min(window.devicePixelRatio||1,2);MW=Math.max(200,box.clientWidth);MH=Math.max(100,box.clientHeight);if(!MW||!MH)return;cv.width=MW*dpr;cv.height=MH*dpr;
+proj=d3.geoEqualEarth().fitExtent([[4,4],[MW-4,MH-4]],{type:"Sphere"});bg=document.createElement("canvas");bg.width=cv.width;bg.height=cv.height;const b=bg.getContext("2d");b.scale(dpr,dpr);const path=d3.geoPath(proj,b);
+try{const world=JSON.parse($("world").textContent);b.beginPath();path(topojson.feature(world,world.objects.land));b.fillStyle="#1a2a3d";b.fill();b.lineWidth=.6;b.strokeStyle="#243b55";b.stroke()}catch(err){}
+ctx.setTransform(dpr,0,0,dpr,0,0);MEV.forEach(e=>{e.xy=e.ll?proj(e.ll):null});mapReady=true}
+let cursor=0,tR=N,kgSum=0;const items=new Map(),ctry=new Map();
+function resetState(){cursor=0;kgSum=0;items.clear();ctry.clear()}
+function advance(t){if(cursor>0&&MEV[cursor-1].t>t)resetState();while(cursor<MEV.length&&MEV[cursor].t<=t){const e=MEV[cursor++];kgSum+=e.kg||0;items.set(e.it,(items.get(e.it)||0)+1);if(e.c)ctry.set(e.c,(ctry.get(e.c)||0)+1)}}
+function drawMap(t){if(!mapReady)return;ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);ctx.drawImage(bg,0,0);ctx.restore();
+ctx.fillStyle="#5b9bf0";ctx.globalAlpha=.38;ctx.beginPath();for(let i=0;i<cursor;i++){const p=MEV[i].xy;if(p&&t-MEV[i].t>.5){ctx.moveTo(p[0]+2,p[1]);ctx.arc(p[0],p[1],2,0,6.283)}}ctx.fill();ctx.globalAlpha=1;
+for(let i=cursor-1;i>=0;i--){const e=MEV[i],age=t-e.t;if(age>.5)break;const p=e.xy;if(!p)continue;const k=age/.5;ctx.beginPath();ctx.arc(p[0],p[1],2+14*k,0,6.283);ctx.strokeStyle="#ff8a3d";ctx.globalAlpha=(1-k)*.9;ctx.lineWidth=1.5;ctx.stroke();ctx.beginPath();ctx.arc(p[0],p[1],2.6,0,6.283);ctx.fillStyle="#ff8a3d";ctx.globalAlpha=1-k*.4;ctx.fill()}ctx.globalAlpha=1}
+const RH=30,TOP=6;const races={c:{host:$("race-c"),els:new Map()},k:{host:$("race-k"),els:new Map()}};
+function clearRaces(){Object.values(races).forEach(R=>{R.host.innerHTML="";R.els.clear()})}
+function race(R,map){const top=[...map.entries()].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1)).slice(0,TOP),max=top.length?top[0][1]:1,keep=new Set(top.map(x=>x[0]));
+top.forEach(([k,v],i)=>{let el=R.els.get(k);if(!el){el=document.createElement("div");el.className="row";el.innerHTML='<span class="l"></span><span class="t"><span class="b"></span><span class="n"></span></span>';el.querySelector(".l").textContent=tr(k);el.style.transform="translateY("+TOP*RH+"px)";el.style.opacity=0;R.host.appendChild(el);R.els.set(k,el);el._b=el.querySelector(".b");el._n=el.querySelector(".n");void el.offsetWidth}
+el.style.opacity=1;el.style.transform="translateY("+(i*RH+2)+"px)";const w=78*v/max;el._b.style.width=w+"%";el._n.style.left=w+"%";el._n.textContent=fmt(v)});
+R.els.forEach((el,k)=>{if(!keep.has(k)){el.style.opacity=0;el.style.transform="translateY("+TOP*RH+"px)"}})}
+$("m-cols").innerHTML=DAYS.map(()=>'<i></i>').join("");const mb=[...$("m-cols").children];const maxDay=Math.max(1,...perDay);
+function drawCols(t){const di=Math.min(N-1,Math.floor(t));for(let i=0;i<N;i++){let h=0;if(i<di)h=perDay[i];else if(i===di)h=perDay[i]*(t-di);mb[i].style.height=(92*h/maxDay)+"%";mb[i].className=i===di&&t<N?"now":(i<di||t>=N?"on":"")}}
+let lastSlow=-1,playing=false,raf=0,last=0,speed=1;const speeds=[0.5,1,2,4];
+function frame(t){t=Math.max(0,Math.min(N,t));tR=t;advance(t);const di=Math.min(N-1,Math.floor(t));
+$("m-date").textContent=dlab(DAYS[di]);$("m-day").textContent=W("Day ","Jour ","Día ")+(di+1)+W(" of "," sur "," de ")+N;
+$("m-k1").textContent=fmt(cursor);$("m-k3").textContent=fmt(ctry.size);$("m-k2").textContent=fmt(Math.round(kgSum/1000));
+drawMap(t);drawCols(t);const now=performance.now();if(now-lastSlow>120||!playing){race(races.c,items);race(races.k,ctry);lastSlow=now}$("m-scrub").value=Math.round(t/N*3000)}
+function tick(ts){if(!playing)return;const dt=Math.min(.1,(ts-last)/1000);last=ts;const t=tR+dt*(N/36)*speed;frame(t);if(t>=N){pause();return}raf=requestAnimationFrame(tick)}
+function play(){if(tR>=N){tR=0;clearRaces()}playing=true;$("m-play").textContent=W("Pause","Pause","Pausa");last=performance.now();cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)}
+function pause(){playing=false;cancelAnimationFrame(raf);$("m-play").textContent=tR>=N?T("b_play"):W("Resume","Reprendre","Continuar")}
+$("m-play").addEventListener("click",()=>playing?pause():play());$("m-replay").addEventListener("click",()=>{tR=0;clearRaces();frame(0);play()});
+$("m-speed").addEventListener("click",()=>{speed=speeds[(speeds.indexOf(speed)+1)%speeds.length];$("m-speed").textContent=speed+"×"});
+$("m-scrub").addEventListener("input",e=>{pause();clearRaces();frame(+e.target.value/3000*N)});
+$("m-ax0").textContent=dlab(DAYS[0]).replace(/ \d{4}$/,"");$("m-ax1").textContent=dlab(DAYS[N-1]).replace(/ \d{4}$/,"");
+$("m-noloc").textContent=fmt(MEV.filter(e=>!e.ll).length)+" "+W("reports with no stated country are counted but not drawn","cas sans pays indiqué sont comptés mais non tracés","casos sin país indicado se cuentan pero no se dibujan");
+let motionStarted=false;
+function motionEnter(){if(!mapReady)setupMap();$("m-ax0").textContent=dlab(DAYS[0]).replace(/ \d{4}$/,"");$("m-ax1").textContent=dlab(DAYS[N-1]).replace(/ \d{4}$/,"");if(!motionStarted){motionStarted=true;tR=N;frame(N);$("m-play").textContent=T("b_play");setTimeout(()=>{if(tR>=N){tR=0;clearRaces();frame(0);play()}},600)}else frame(tR)}
+window.addEventListener("resize",()=>{if(page==="motion"){mapReady=false;setupMap();frame(tR)}});
+/* ask */
+const SUGG=[["How many e-commerce cases in France?","Combien de cas e-commerce en France ?"],["Top commodities in the last 30 days","Principales marchandises des 30 derniers jours"],["Which countries report the most drug seizures?","Quels pays publient le plus de saisies de drogues ?"],["What share of cases comes from official sources?","Quelle part des cas vient de sources officielles ?"],["Latest tobacco cases","Derniers cas de tabac"]];
+function sugg(){$("sugg").innerHTML=SUGG.map(s=>'<button type="button">'+esc(W(s[0],s[1]))+'</button>').join("");$("sugg").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{$("askq").value=b.textContent;ask()}))}
+const norm=s=>s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+function answer(q){const n=norm(q);let rows=ALL.slice();const parts=[];
+if(/30 (days|jours|derniers)|last month|dernier mois/.test(n)){rows=rows.filter(e=>e.d>=DAYS[0]);parts.push(W("last 30 days","30 derniers jours"))}
+if(/e-?commerce|colis|parcel|postal/.test(n)){rows=rows.filter(e=>e.e);parts.push("e-commerce")}
+const coms=cnt(ALL,e=>e.co).map(x=>x[0]);const w1=c=>{const w=norm(c).split(" ")[0];return w.length>3&&n.includes(w)};const hit=coms.find(c=>w1(c)||(COM_FR[c]&&w1(COM_FR[c])))||( /drug|drogue/.test(n)?"Drugs":/tobacco|tabac|cigarette/.test(n)?"Tobacco":/counterfeit|contrefa|ipr|dpi/.test(n)?"IPR":null);
+if(hit){rows=rows.filter(e=>e.co===hit);parts.push(cl(hit))}
+const ctrs=cnt(ALL,e=>e.c).map(x=>x[0]);const FRC={"france":"France","espagne":"Spain","allemagne":"Germany","belgique":"Belgium","italie":"Italy","royaume-uni":"United Kingdom","etats-unis":"United States","irlande":"Ireland","pays-bas":"Netherlands"};
+let ct=ctrs.find(c=>n.includes(norm(c))||(LBL[c]&&LBL[c].some(x=>x&&n.includes(norm(x)))));if(!ct){const k=Object.keys(FRC).find(k=>n.includes(k));if(k)ct=FRC[k]}
+if(ct){rows=rows.filter(e=>e.c===ct);parts.push(ct)}
+const scope=parts.length?" ("+parts.join(", ")+")":"";
+if(/official|officiel/.test(n)){const off=rows.filter(e=>["customs","police","prosecution","government_other"].includes(e.st)).length;return W(`${fmt(off)} of ${fmt(rows.length)} cases${scope} come from an official source (customs, police or prosecution), that is ${rows.length?Math.round(100*off/rows.length):0} %.`,`${fmt(off)} cas sur ${fmt(rows.length)}${scope} proviennent d'une source officielle (douane, police ou parquet), soit ${rows.length?Math.round(100*off/rows.length):0} %.`)}
+if(/latest|last cases|derniers cas|recent/.test(n)){const r=rows.slice(0,5);return W(`The ${r.length} most recent cases${scope}:`,`Les ${r.length} cas les plus récents${scope} :`)+"<table>"+r.map(e=>`<tr><td>${e.d}</td><td>${esc(tr(e.c)||"")}</td><td>${esc(cl(e.co))}</td><td><a href="${esc(e.url||"#")}" target="_blank" rel="noopener">${esc(e.src||"link")}</a></td></tr>`).join("")+"</table>"}
+if(/which countr|quels pays|where|ou /.test(n)||(/top|principal|most|plus/.test(n)&&/countr|pays/.test(n))){const t=cnt(rows,e=>e.c).slice(0,8);return W(`Countries with the most published cases${scope}:`,`Pays avec le plus de cas publiés${scope} :`,`Países con más casos publicados${scope}:`)+"<table>"+t.map(x=>`<tr><td>${esc(tr(x[0]))}</td><td>${fmt(x[1])}</td></tr>`).join("")+"</table>"}
+if(/top|principal|most|plus|which commod|quelles marchandises|what is seized|ce qui est saisi/.test(n)){const t=cnt(rows,e=>e.co).slice(0,8);return W(`Main commodities${scope}:`,`Principales marchandises${scope} :`)+"<table>"+t.map(x=>`<tr><td>${esc(cl(x[0]))}</td><td>${fmt(x[1])}</td></tr>`).join("")+"</table>"}
+const e=rows.filter(x=>x.e).length;return W(`${fmt(rows.length)} published cases${scope}, of which ${fmt(e)} flagged e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), in ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} countries. Data to ${ASOF}.`,`${fmt(rows.length)} cas publiés${scope}, dont ${fmt(e)} marqués e-commerce (${rows.length?Math.round(100*e/rows.length):0} %), dans ${fmt(new Set(rows.map(x=>x.c).filter(Boolean)).size)} pays. Données au ${ASOF}.`)}
+function ask(){const q=$("askq").value.trim();if(!q)return;const m=$("msgs");m.insertAdjacentHTML("beforeend",'<div class="msg q">'+esc(q)+'</div>');m.insertAdjacentHTML("beforeend",'<div class="msg a">'+answer(q)+'</div>');m.scrollTop=m.scrollHeight;$("askq").value=""}
+$("askf").addEventListener("submit",e=>{e.preventDefault();ask()});
+/* nav & render */
+let page="overview";
+function render(){const v=view();if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
+document.querySelectorAll(".nav>button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".nav>button").forEach(x=>x.toggleAttribute("aria-current",false));b.setAttribute("aria-current","page");document.querySelectorAll(".page").forEach(s=>s.hidden=s.id!=="p-"+page);$("filters").style.display=page==="overview"||page==="watch"?"":"none";render();window.scrollTo({top:0})}));
+["f-per","f-scope","f-com","f-ctry"].forEach(i=>$(i).addEventListener("change",render));
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{LANG=b.dataset.l;i18n();setup();sugg();clearRaces();render()}));
+i18n();setup();sugg();render();
+})();
+</script>
+</body>
+</html>'''
+world = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'land-110m.json')).read_text()
+geo = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'geo.json')).read_text()
+pathlib.Path(OUT).write_text(html.replace('__DATA__', data.replace('</', '<\\/')).replace('__WORLD__', world).replace('__LBL__', lbl_json.replace('</', '<\\/')).replace('__GEO__', geo))
+print('ok')

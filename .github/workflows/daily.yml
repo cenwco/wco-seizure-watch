@@ -1,0 +1,33 @@
+name: Daily seizure watch
+on:
+  schedule:
+    - cron: "15 4 * * *"   # chaque jour 04:15 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r scripts/requirements.txt
+      # Étape 1 : collecte des sources du registre (à activer quand collect.py est en place)
+      # - run: python scripts/collect.py sources/sources.yaml data/raw
+      # Étape 2 : extraction par règles (à activer quand extract_rules.py est en place)
+      # - run: python scripts/extract_rules.py data/raw data/processed
+      # Étape provisoire : reprise du fichier public de Seizure Watch
+      - run: python scripts/fetch_seizure_watch.py data/processed/events_latest.json
+      - run: python scripts/build_site.py data/processed/events_latest.json site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

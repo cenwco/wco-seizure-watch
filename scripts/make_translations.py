@@ -1,0 +1,42 @@
+"""Construit translations.json pour le site à partir du glossaire WCO_Dashboard_Translations_Template.xlsx
+et d'une feuille de correspondance Seizure Watch (catégories, produits, transports, dissimulations).
+Sortie : {"map": {valeur Seizure Watch: clé CEN}, "lbl": {libellé EN: [FR, ES]}}"""
+import sys, json, pandas as pd
+
+GLOSSARY = sys.argv[1]
+SW_SHEET = sys.argv[2]          # DimSeizureWatch.xlsx (feuille à coller dans le glossaire)
+OUT = sys.argv[3]
+
+x = pd.ExcelFile(GLOSSARY)
+lbl = {}
+
+def add(en, fr, es):
+    en, fr, es = str(en).strip(), str(fr).strip(), str(es).strip()
+    if en and en != "nan":
+        lbl[en] = [fr or en, es or en]
+
+# Dimensions CEN : EN -> FR / ES
+for sh in ["DimCommodity", "DimItrCommodityL1", "DimCommodityL1", "DimConveyance", "DimConcealment",
+           "DimLocationType", "DimDetection", "DimDirection", "DimUnit"]:
+    if sh in x.sheet_names:
+        d = pd.read_excel(x, sh, keep_default_na=False)
+        for _, r in d.iterrows():
+            add(r["EN"], r["FR"], r["ES"])
+
+# Pays : Name_EN -> Name_FR / Name_ES
+c = pd.read_excel(x, "DimCountry", keep_default_na=False)
+for _, r in c.iterrows():
+    add(r["Name_EN"], r["Name_FR"], r["Name_ES"])
+
+# Feuille Seizure Watch : valeur SW -> clé CEN (optionnelle) + libellés
+sw = pd.read_excel(SW_SHEET, keep_default_na=False)
+mapping = {}
+for _, r in sw.iterrows():
+    key, cen = str(r["Key"]).strip(), str(r["CEN_Key"]).strip()
+    if cen:
+        mapping[key] = cen            # la valeur SW est remplacée par la clé CEN dans les données
+    if str(r["EN"]).strip():
+        add(r["EN"], r["FR"], r["ES"])  # sinon elle garde son libellé propre, traduit ici
+
+json.dump({"map": mapping, "lbl": lbl}, open(OUT, "w"), ensure_ascii=False)
+print(f"{len(mapping)} mapped values, {len(lbl)} labels -> {OUT}")
