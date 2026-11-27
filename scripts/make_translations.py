@@ -1,7 +1,7 @@
 """Construit translations.json pour le site à partir du glossaire WCO_Dashboard_Translations_Template.xlsx
 et d'une feuille de correspondance Seizure Watch (catégories, produits, transports, dissimulations).
 Sortie : {"map": {valeur Seizure Watch: clé CEN}, "lbl": {libellé EN: [FR, ES]}}"""
-import sys, json, pandas as pd
+import sys, json, pathlib, pandas as pd
 
 GLOSSARY = sys.argv[1]
 SW_SHEET = sys.argv[2]          # DimSeizureWatch.xlsx (feuille à coller dans le glossaire)
@@ -37,6 +37,14 @@ for _, r in sw.iterrows():
         mapping[key] = cen            # la valeur SW est remplacée par la clé CEN dans les données
     if str(r["EN"]).strip():
         add(r["EN"], r["FR"], r["ES"])  # sinon elle garde son libellé propre, traduit ici
+
+# Classification CEN des drogues appliquée aux données Seizure Watch : libellés des catégories et des produits
+drugs = pathlib.Path(SW_SHEET).parent / "DimSeizureWatchDrugs.xlsx"
+if drugs.exists():
+    for _, r in pd.read_excel(drugs, sheet_name="CEN_categories", keep_default_na=False).iterrows():
+        add(r["Label_EN"], r["Label_FR"], r["Label_ES"])
+    for _, r in pd.read_excel(drugs, sheet_name="Mapping", keep_default_na=False).iterrows():
+        add(r["Label_EN"], r["Label_FR"], r["Label_ES"])
 
 json.dump({"map": mapping, "lbl": lbl}, open(OUT, "w"), ensure_ascii=False)
 print(f"{len(mapping)} mapped values, {len(lbl)} labels -> {OUT}")
