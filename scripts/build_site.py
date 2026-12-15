@@ -467,7 +467,9 @@ feed(ALL.filter(e=>(e.es||0)>=1&&caseHit(e,toks)),"n-cases",8)}
 ["n-type","n-nat","n-lang"].forEach(i=>$(i).addEventListener("change",()=>{if(page==="watch2")watch2()}));
 $("n-more").addEventListener("click",()=>document.querySelector('.nav>button[data-p="ecom"]').click());
 function help(){document.querySelectorAll("[data-help]").forEach(d=>d.hidden=d.dataset.help!==LANG)}
-function render(){writeState();const v=view();if(page==="help")help();else if(page==="watch2")watch2();else if(page==="ecom")ecom();else if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
+// Compteur : une vue par couple page/langue, seulement quand l'un des deux change (pas à chaque filtre)
+let LASTHIT="";function gcHit(){const path="/"+page+"/"+LANG;if(path===LASTHIT)return;LASTHIT=path;if(window.goatcounter&&goatcounter.count)goatcounter.count({path:path,title:document.title,event:false})}
+function render(){writeState();const v=view();gcHit();if(page==="help")help();else if(page==="watch2")watch2();else if(page==="ecom")ecom();else if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
 document.querySelectorAll(".nav>button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".nav>button").forEach(x=>x.toggleAttribute("aria-current",false));b.setAttribute("aria-current","page");document.querySelectorAll(".page").forEach(s=>s.hidden=s.id!=="p-"+page);$("filters").style.display=page==="overview"||page==="watch"||page==="ecom"?"":"none";$("f-scope").closest("label").style.display=page==="ecom"?"none":"";render();window.scrollTo({top:0})}));
 ["f-per","f-scope","f-com","f-ctry"].forEach(i=>$(i).addEventListener("change",render));
 $("q").addEventListener("input",()=>{clearTimeout(window.__q);window.__q=setTimeout(render,250)});$("qform").addEventListener("submit",e=>{e.preventDefault();render()});$("q-clear").addEventListener("click",()=>{$("q").value="";render()});
@@ -478,7 +480,7 @@ const st=readState();i18n();setup();sugg();$("f-com").value=st.com;$("f-ctry").v
 })();
 </script>
 <!-- Visit counter (GoatCounter): no cookie, no IP stored; counts page, language and country only. Skipped on file:// previews. -->
-<script>if(location.protocol!=="file:"){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://wcoseizurewatch.goatcounter.com/count");document.body.appendChild(g)}</script>
+<script>if(location.protocol!=="file:"){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://wcoseizurewatch.goatcounter.com/count");g.setAttribute("data-goatcounter-settings",JSON.stringify({no_onload:true}));g.onload=function(){LASTHIT="";gcHit()};document.body.appendChild(g)}</script>
 </body>
 </html>'''
 world = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'land-110m.json')).read_text()
