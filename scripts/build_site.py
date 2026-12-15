@@ -193,7 +193,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
       <div class="tile s12 help" lang="en" data-help="en">
         <h3>How to use this site</h3>
         <h4>What it is</h4>
-        <p>A public watch of seizures and e-commerce enforcement news, built from open sources only: Customs and police press releases, international organisations and news media. Facts are extracted automatically by rules, without human validation. The site is rebuilt every night. It is a demonstration product of the WCO CEN Programme and carries no official WCO figures.</p>
+        <p>A public watch of seizures and e-commerce enforcement news, built from open sources only: Customs and police press releases, international organisations and news media. Facts are extracted automatically by rules, without human validation. The site is rebuilt every night. It is a demonstration product of the World Customs Organization (WCO) and carries no official WCO figures.</p>
         <h4>The pages</h4>
         <ul>
           <li><b>E-commerce watch</b>: the home page. Highlights chosen by the editors, then the latest news on e-commerce enforcement (operations, regulation, reports, trends, seizure cases) and the latest e-commerce seizure cases. Filter by type, source and language.</li>
@@ -204,7 +204,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Ask the data</b>: questions in plain words about the cases loaded in the page.</li>
         </ul>
         <h4>The e-commerce score</h4>
-        <p>Each case receives 0 to 3 points, one per signal found in the text available: postal or express mode (the rule of the Illicit Trade Report), an online platform or marketplace named, explicit e-commerce wording, a sale through a social network or messaging app. One signal means <b>possible</b>; two or more means <b>confirmed</b>. The reasons are printed on each card. The score works on headlines and short summaries, so it is cautious: many genuine e-commerce cases only reach one signal.</p>
+        <p>Each case receives 0 to 3 points, one per signal found in the text available: postal or express mode, an online platform or marketplace named, explicit e-commerce wording, a sale through a social network or messaging app. One signal means <b>possible</b>; two or more means <b>confirmed</b>. The reasons are printed on each card. The score works on headlines and short summaries, so it is cautious: many genuine e-commerce cases only reach one signal.</p>
         <h4>Searching, sharing, downloading</h4>
         <ul>
           <li><b>Search</b>: the field at the top works on every page. Several words must all be present. Accents and capitals do not matter. It covers titles, countries, commodities, products, sources, conveyance, concealment, origin and destination.</li>
@@ -213,7 +213,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Reset filters</b> clears every filter and the search.</li>
         </ul>
         <h4>Classification</h4>
-        <p>Commodities follow the CEN nomenclature. Drugs follow the CEN DrugsData sheet: category (Cannabis, Cocaine, Opioids and Opiates, Psychotropic substances, New Psychoactive Substances, Khat) and, when known, level 1 (Captagon, Fentanyl, MDMA...). Countries follow the WCO list.</p>
+        <p>Commodities and drugs follow the WCO classification used for seizure data: for drugs, a category (Cannabis, Cocaine, Opioids and Opiates, Psychotropic substances, New Psychoactive Substances, Khat) and, when known, level 1 (Captagon, Fentanyl, MDMA...). Countries follow the WCO list.</p>
         <h4>Limits</h4>
         <ul>
           <li>Counts are news reports, not seizure statistics: one seizure can be reported several times, and large seizures are over-represented in the press.</li>
@@ -222,12 +222,12 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li>Cite as "open source news article", never as WCO data.</li>
         </ul>
         <h4>Contact</h4>
-        <p>Remarks, missing sources and corrections: through the Enforcement e-CENcomm platform, CEN Programme, Enforcement Policy Unit.</p>
+        <p>Remarks, missing sources and corrections: WCO Enforcement Policy Unit, CEN Programme (WCO Members: through the Enforcement e-CENcomm platform).</p>
       </div>
       <div class="tile s12 help" lang="fr" data-help="fr" hidden>
         <h3>Comment utiliser ce site</h3>
         <h4>Ce que c'est</h4>
-        <p>Une veille publique des saisies et de l'actualité de la lutte contre la fraude e-commerce, construite uniquement à partir de sources ouvertes : communiqués des douanes et des polices, organisations internationales, médias. Les faits sont extraits automatiquement par des règles, sans validation humaine. Le site est reconstruit chaque nuit. C'est un produit de démonstration du Programme CEN de l'OMD ; il ne contient aucun chiffre officiel de l'OMD.</p>
+        <p>Une veille publique des saisies et de l'actualité de la lutte contre la fraude e-commerce, construite uniquement à partir de sources ouvertes : communiqués des douanes et des polices, organisations internationales, médias. Les faits sont extraits automatiquement par des règles, sans validation humaine. Le site est reconstruit chaque nuit. C'est un produit de démonstration de l'Organisation mondiale des douanes (OMD) ; il ne contient aucun chiffre officiel de l'OMD.</p>
         <h4>Les pages</h4>
         <ul>
           <li><b>Veille e-commerce</b> : la page d'accueil. Les éléments à la une choisis par les éditeurs, puis les dernières actualités de la lutte contre la fraude e-commerce (opérations, réglementation, rapports, tendances, cas de saisie) et les derniers cas de saisie e-commerce. Filtres par type, source et langue.</li>
@@ -238,7 +238,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Interroger les données</b> : des questions en langage courant sur les cas chargés dans la page.</li>
         </ul>
         <h4>Le score e-commerce</h4>
-        <p>Chaque cas reçoit 0 à 3 points, un par signal trouvé dans le texte disponible : mode postal ou express (règle du Rapport sur le commerce illicite), plateforme ou marketplace en ligne nommée, vocabulaire e-commerce explicite, vente via un réseau social ou une messagerie. Un signal signifie <b>possible</b> ; deux ou plus, <b>confirmé</b>. Les raisons sont écrites sur chaque carte. Le score travaille sur des titres et de courts résumés, il est donc prudent : beaucoup de vrais cas e-commerce n'atteignent qu'un signal.</p>
+        <p>Chaque cas reçoit 0 à 3 points, un par signal trouvé dans le texte disponible : mode postal ou express, plateforme ou marketplace en ligne nommée, vocabulaire e-commerce explicite, vente via un réseau social ou une messagerie. Un signal signifie <b>possible</b> ; deux ou plus, <b>confirmé</b>. Les raisons sont écrites sur chaque carte. Le score travaille sur des titres et de courts résumés, il est donc prudent : beaucoup de vrais cas e-commerce n'atteignent qu'un signal.</p>
         <h4>Chercher, partager, télécharger</h4>
         <ul>
           <li><b>Recherche</b> : le champ en haut agit sur toutes les pages. Plusieurs mots doivent tous être présents. Accents et majuscules sont ignorés. Elle couvre titres, pays, marchandises, produits, sources, transport, dissimulation, origine et destination.</li>
@@ -247,7 +247,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Réinitialiser les filtres</b> efface tous les filtres et la recherche.</li>
         </ul>
         <h4>Classification</h4>
-        <p>Les marchandises suivent la nomenclature CEN. Les drogues suivent la feuille DrugsData du CEN : catégorie (Cannabis, Cocaïne, Opioïdes et opiacés, Substances psychotropes, Nouvelles substances psychoactives, Khat) et, quand il est connu, le niveau 1 (Captagon, Fentanyl, MDMA...). Les pays suivent la liste de l'OMD.</p>
+        <p>Les marchandises et les drogues suivent la classification de l'OMD utilisée pour les données de saisies : pour les drogues, une catégorie (Cannabis, Cocaïne, Opioïdes et opiacés, Substances psychotropes, Nouvelles substances psychoactives, Khat) et, quand il est connu, le niveau 1 (Captagon, Fentanyl, MDMA...). Les pays suivent la liste de l'OMD.</p>
         <h4>Limites</h4>
         <ul>
           <li>Les chiffres sont des articles de presse, pas des statistiques de saisies : une même saisie peut être rapportée plusieurs fois, et les grosses saisies sont surreprésentées dans la presse.</li>
@@ -256,12 +256,12 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li>Citer comme « open source news article », jamais comme donnée de l'OMD.</li>
         </ul>
         <h4>Contact</h4>
-        <p>Remarques, sources manquantes et corrections : via la plateforme Enforcement e-CENcomm, Programme CEN, Unité des politiques de lutte contre la fraude.</p>
+        <p>Remarques, sources manquantes et corrections : Unité des politiques de lutte contre la fraude de l'OMD, Programme CEN (Membres de l'OMD : via la plateforme Enforcement e-CENcomm).</p>
       </div>
       <div class="tile s12 help" lang="es" data-help="es" hidden>
         <h3>Cómo usar este sitio</h3>
         <h4>Qué es</h4>
-        <p>Una vigilancia pública de incautaciones y de noticias sobre el control del e-commerce, construida únicamente a partir de fuentes abiertas: comunicados de aduanas y policía, organizaciones internacionales y medios. Los hechos se extraen automáticamente mediante reglas, sin validación humana. El sitio se reconstruye cada noche. Es un producto de demostración del Programa CEN de la OMA; no contiene cifras oficiales de la OMA.</p>
+        <p>Una vigilancia pública de incautaciones y de noticias sobre el control del e-commerce, construida únicamente a partir de fuentes abiertas: comunicados de aduanas y policía, organizaciones internacionales y medios. Los hechos se extraen automáticamente mediante reglas, sin validación humana. El sitio se reconstruye cada noche. Es un producto de demostración de la Organización Mundial de Aduanas (OMA); no contiene cifras oficiales de la OMA.</p>
         <h4>Las páginas</h4>
         <ul>
           <li><b>Vigilancia e-commerce</b>: la página de inicio. Destacados elegidos por los editores, luego las últimas noticias sobre el control del e-commerce (operaciones, regulación, informes, tendencias, casos de incautación) y los últimos casos e-commerce. Filtros por tipo, fuente e idioma.</li>
@@ -272,7 +272,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Preguntar a los datos</b>: preguntas en lenguaje corriente sobre los casos cargados en la página.</li>
         </ul>
         <h4>La puntuación e-commerce</h4>
-        <p>Cada caso recibe de 0 a 3 puntos, uno por señal encontrada en el texto disponible: modo postal o exprés (regla del Informe sobre comercio ilícito), plataforma o marketplace en línea mencionado, vocabulario e-commerce explícito, venta a través de una red social o mensajería. Una señal significa <b>posible</b>; dos o más, <b>confirmado</b>. Las razones figuran en cada tarjeta. La puntuación trabaja con títulos y resúmenes breves, por lo que es prudente: muchos casos e-commerce reales solo alcanzan una señal.</p>
+        <p>Cada caso recibe de 0 a 3 puntos, uno por señal encontrada en el texto disponible: modo postal o exprés, plataforma o marketplace en línea mencionado, vocabulario e-commerce explícito, venta a través de una red social o mensajería. Una señal significa <b>posible</b>; dos o más, <b>confirmado</b>. Las razones figuran en cada tarjeta. La puntuación trabaja con títulos y resúmenes breves, por lo que es prudente: muchos casos e-commerce reales solo alcanzan una señal.</p>
         <h4>Buscar, compartir, descargar</h4>
         <ul>
           <li><b>Búsqueda</b>: el campo superior actúa en todas las páginas. Varias palabras deben estar todas presentes. Acentos y mayúsculas no importan. Cubre títulos, países, mercancías, productos, fuentes, transporte, ocultación, origen y destino.</li>
@@ -281,7 +281,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li><b>Restablecer filtros</b> borra todos los filtros y la búsqueda.</li>
         </ul>
         <h4>Clasificación</h4>
-        <p>Las mercancías siguen la nomenclatura CEN. Las drogas siguen la hoja DrugsData del CEN: categoría (Cannabis, Cocaína, Opioides y opiáceos, Sustancias psicotrópicas, Nuevas sustancias psicoactivas, Khat) y, cuando se conoce, el nivel 1 (Captagón, Fentanilo, MDMA...). Los países siguen la lista de la OMA.</p>
+        <p>Las mercancías y las drogas siguen la clasificación de la OMA utilizada para los datos de incautaciones: para las drogas, una categoría (Cannabis, Cocaína, Opioides y opiáceos, Sustancias psicotrópicas, Nuevas sustancias psicoactivas, Khat) y, cuando se conoce, el nivel 1 (Captagón, Fentanilo, MDMA...). Los países siguen la lista de la OMA.</p>
         <h4>Límites</h4>
         <ul>
           <li>Las cifras son artículos de prensa, no estadísticas de incautaciones: una misma incautación puede aparecer varias veces, y las grandes incautaciones están sobrerrepresentadas en la prensa.</li>
@@ -290,7 +290,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
           <li>Citar como "open source news article", nunca como dato de la OMA.</li>
         </ul>
         <h4>Contacto</h4>
-        <p>Observaciones, fuentes que faltan y correcciones: a través de la plataforma Enforcement e-CENcomm, Programa CEN, Unidad de Políticas de Control.</p>
+        <p>Observaciones, fuentes que faltan y correcciones: Unidad de Políticas de Control de la OMA, Programa CEN (Miembros de la OMA: a través de la plataforma Enforcement e-CENcomm).</p>
       </div>
     </section>
 
@@ -477,6 +477,8 @@ document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",
 const st=readState();i18n();setup();sugg();$("f-com").value=st.com;$("f-ctry").value=st.ctry;const nb=document.querySelector('.nav>button[data-p="'+st.page+'"]');if(nb&&st.page!=="watch2")nb.click();else{document.querySelectorAll(".page").forEach(x=>x.hidden=x.id!=="p-watch2");$("filters").style.display="none";render()}
 })();
 </script>
+<!-- Visit counter (GoatCounter): no cookie, no IP stored; counts page, language and country only. Skipped on file:// previews. -->
+<script>if(location.protocol!=="file:"){var g=document.createElement("script");g.async=true;g.src="https://gc.zgo.at/count.js";g.setAttribute("data-goatcounter","https://wcoseizurewatch.goatcounter.com/count");document.body.appendChild(g)}</script>
 </body>
 </html>'''
 world = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'land-110m.json')).read_text()
