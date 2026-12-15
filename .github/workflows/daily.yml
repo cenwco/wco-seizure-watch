@@ -26,7 +26,16 @@ jobs:
       # - run: python scripts/extract_rules.py data/raw data/processed
       # Étape provisoire : reprise du fichier public de Seizure Watch
       - run: python scripts/fetch_seizure_watch.py data/processed/events_latest.json
-      - run: python scripts/build_site.py data/processed/events_latest.json site/index.html
+      # Actualités e-commerce : requêtes Google News et flux institutionnels (un flux en panne est ignoré)
+      - run: python scripts/collect_news.py data/processed/news_latest.json
+      - run: python scripts/build_site.py data/processed/events_latest.json site/index.html data/processed/news_latest.json sources/curated.yaml
+      # L'archive des actualités est conservée dans le dépôt (un commit par nuit, qui ne relance pas le workflow)
+      - name: Keep the news archive
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/processed/news_latest.json data/processed/news_archive.jsonl
+          git diff --cached --quiet || (git commit -m "data: nightly news update" && git push)
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
   deploy:

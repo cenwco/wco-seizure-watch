@@ -1,0 +1,11 @@
+# À la une : éléments choisis à la main pour la page E-commerce watch (3 à 5 au plus).
+# Un élément = un lien, un titre, une phrase de contexte, une date. Les éléments sont affichés
+# dans l'ordre du fichier ; retirer une ligne suffit pour la faire disparaître au prochain passage.
+# Les titres et phrases sont dans la langue d'origine de l'article ; le site ne les traduit pas.
+version: 1
+items:
+  - date: 2026-12-10
+    title: "Example: EU to end the EUR 150 duty exemption for low-value parcels"
+    url: https://example.org/replace-me
+    note: "Placeholder entry, to be replaced by the editor. Shows how a highlighted item looks."
+    type: Regulation

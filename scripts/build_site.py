@@ -11,6 +11,12 @@ for _r in _rows:                      # valeurs Seizure Watch ramenées aux clé
     for _k in ('o','de'):
         if _r.get(_k) in TR['map']: _r[_k] = TR['map'][_r[_k]]
 data = _json.dumps(_rows, ensure_ascii=False, separators=(',',':'))
+import yaml as _yaml
+_news_path = pathlib.Path(sys.argv[3]) if len(sys.argv) > 3 else pathlib.Path(SRC).parent / 'news_latest.json'
+_news = _json.loads(_news_path.read_text()) if _news_path.exists() else []
+_cur_path = pathlib.Path(sys.argv[4]) if len(sys.argv) > 4 else pathlib.Path(__file__).resolve().parents[1] / 'sources' / 'curated.yaml'
+_cur = _yaml.safe_load(open(_cur_path)).get('items', []) if _cur_path.exists() else []
+news_json = _json.dumps({'news': _news, 'curated': [{k: (v.isoformat() if hasattr(v, 'isoformat') else v) for k, v in c.items()} for c in _cur]}, ensure_ascii=False, separators=(',',':'))
 lbl_json = _json.dumps({"lbl": TR["lbl"], "sig": TR.get("sig", {})}, ensure_ascii=False, separators=(',',':'))
 html = r'''<!doctype html>
 <html lang="en">
@@ -60,6 +66,8 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 .ask{display:flex;gap:8px}.ask button{font:600 .9rem var(--font);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
 .sugg{display:flex;flex-wrap:wrap;gap:6px}.sugg button{font:.8rem var(--font);background:var(--tint);color:var(--navy);border:1px solid var(--edge);border-radius:14px;padding:4px 10px;cursor:pointer}
 .small{font-size:.78rem;color:var(--muted);line-height:1.5}
+.ecb{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}.ecb h3{margin:0}.mini{display:grid;gap:3px;font-size:.74rem;font-weight:600;color:var(--muted);min-width:260px}.nf{display:flex;gap:8px;border:0;padding:0}.nf .mini{min-width:150px}.hl{background:var(--tint)}.ncard{border:1px solid var(--edge);border-radius:8px;padding:10px 12px;display:grid;gap:4px;background:var(--panel)}.ncard .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}.ncard .t{font-weight:600;color:var(--navy);text-decoration:none}.ncard .t:hover{text-decoration:underline}.ncard .m{font-size:.82rem;color:var(--muted);line-height:1.45}.chip.k{background:var(--tint2);color:var(--navy)}.chip.off{background:var(--green);color:#2A4A1F}.chip.int{background:#EDE7F6;color:#4A2B7A}.chip.n{background:#EEE;color:#555}.compact .card{padding:8px 10px}.compact .card .m{display:none}
+.go{font:600 .85rem var(--font);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
 
 /* Motion board: dark operations-room look, scoped to its page */
 #p-motion:not([hidden]){display:block}
@@ -99,7 +107,9 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
   <nav class="nav" aria-label="Pages">
     <div class="brand"><img src="assets/wco_logo.svg" alt="World Customs Organization / Organisation mondiale des douanes" class="logo"><div class="ttl" data-i="nav_title">Seizure Watch</div></div>
     <div class="lang"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="fr" aria-pressed="false">FR</button><button type="button" data-l="es" aria-pressed="false">ES</button></div>
-    <button type="button" data-p="overview" aria-current="page" data-i="p_overview">Overview</button>
+    <button type="button" data-p="watch2" aria-current="page" data-i="p_watch2">E-commerce watch</button>
+    <button type="button" data-p="ecom" data-i="p_ecom">E-commerce seizures</button>
+    <button type="button" data-p="overview" data-i="p_overview">All seizures</button>
     <button type="button" data-p="watch" data-i="p_watch">Daily watch</button>
     <button type="button" data-p="motion" data-i="p_motion">30 days in motion</button>
     <button type="button" data-p="ask" data-i="p_ask">Ask the data</button>
@@ -111,6 +121,32 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
       <label><span data-i="f_scope">Scope</span><select id="f-scope"><option value="all" data-i="s_all">All seizures</option><option value="p" data-i="s_p">E-commerce, possible included (1 signal or more)</option><option value="e" data-i="s_e">E-commerce confirmed (2 signals or more)</option></select></label>
       <label><span data-i="f_com">Commodity</span><select id="f-com"></select></label>
       <label><span data-i="f_ctry">Country of seizure</span><select id="f-ctry"></select></label>
+    </section>
+
+    <section class="page" id="p-watch2">
+      <div class="tile s12 ecb"><div><h3 data-i="t_w2">E-commerce watch</h3><div class="sub" data-i="t_w2_sub">what the open web says about e-commerce enforcement: reports, regulation, operations, trends and seizure cases, collected every night</div></div>
+        <div class="filters nf"><label class="mini"><span data-i="f_ntype">Type</span><select id="n-type"><option value="" data-i="all_m">All</option><option value="Operation" data-i="nt_op">Operation</option><option value="Regulation" data-i="nt_reg">Regulation</option><option value="Report" data-i="nt_rep">Report</option><option value="Seizure" data-i="nt_sz">Seizure</option><option value="Trend" data-i="nt_tr">Trend</option></select></label>
+        <label class="mini"><span data-i="f_nnat">Source</span><select id="n-nat"><option value="" data-i="all_f">All</option><option value="official" data-i="nn_off">Official</option><option value="international" data-i="nn_int">International organisation</option><option value="media" data-i="nn_med">Media</option></select></label>
+        <label class="mini"><span data-i="f_nlang">Language</span><select id="n-lang"><option value="" data-i="all_f">All</option><option value="en">EN</option><option value="fr">FR</option><option value="es">ES</option></select></label></div></div>
+      <div class="tile s12 hl" id="n-curated-tile"><h3 data-i="t_curated">Highlights</h3><div class="sub" data-i="t_curated_sub">selected by the editors</div><div class="feed" id="n-curated"></div></div>
+      <div class="tile s8"><h3 data-i="t_news">Latest news</h3><div class="sub" id="n-count"></div><div class="feed" id="n-feed"></div></div>
+      <div class="tile s4"><h3 data-i="t_elatest">Latest e-commerce cases</h3><div class="sub" data-i="t_elatest_sub">from the seizure watch, one signal or more</div><div class="feed compact" id="n-cases"></div><button type="button" class="go" id="n-more" data-i="b_more" style="margin-top:8px">See all e-commerce seizures</button></div>
+    </section>
+
+    <section class="page" id="p-ecom">
+      <div class="tile s12 ecb"><div><h3 data-i="t_ecom">E-commerce related seizures published in open sources</h3><div class="sub" data-i="t_ecom_sub">cases carrying at least one e-commerce signal: postal or express mode, online platform or marketplace, explicit e-commerce wording, sale through a social network</div></div>
+        <label class="mini"><span data-i="f_min">Confidence</span><select id="f-min"><option value="1" data-i="m1">1 signal or more (possible included)</option><option value="2" data-i="m2">2 signals or more (confirmed)</option></select></label></div>
+      <div class="tile s3 kpi"><span class="v" id="e-k1">–</span><span class="k" data-i="ek_cases">E-commerce cases</span></div>
+      <div class="tile s3 kpi"><span class="v" id="e-k2">–</span><span class="k" data-i="ek_conf">Confirmed (2 signals or more)</span></div>
+      <div class="tile s3 kpi"><span class="v" id="e-k3">–</span><span class="k" data-i="ek_share">Share of all published seizures</span></div>
+      <div class="tile s3 kpi"><span class="v" id="e-k4">–</span><span class="k" data-i="k_ctry">Countries</span></div>
+      <div class="tile s12"><h3 data-i="t_eweeks">E-commerce cases per week</h3><div class="cols" id="e-weeks"></div><div class="axis"><span id="e-ax0"></span><span id="e-ax1"></span></div></div>
+      <div class="tile s6"><h3 data-i="t_com">Cases by commodity</h3><div class="bars" id="e-com"></div></div>
+      <div class="tile s6"><h3 data-i="t_ctry">Cases by country of seizure</h3><div class="bars" id="e-ctry"></div></div>
+      <div class="tile s4"><h3 data-i="t_sig">Signals found</h3><div class="sub" data-i="t_sig_sub">a case can carry several</div><div class="bars e" id="e-sig"></div></div>
+      <div class="tile s4"><h3 data-i="t_conv">Conveyance</h3><div class="bars" id="e-conv"></div></div>
+      <div class="tile s4"><h3 data-i="t_chan">Named channels</h3><div class="sub" data-i="t_chan_sub">platforms, marketplaces and apps named in the reports</div><div class="bars e" id="e-chan"></div></div>
+      <div class="tile s12"><div class="ecb"><h3 data-i="t_elatest">Latest e-commerce cases</h3><button type="button" class="go" id="e-motion" data-i="b_emotion">See the last 30 days in motion</button></div><div class="feed" id="e-feed"></div></div>
     </section>
 
     <section class="page" id="p-overview">
@@ -160,15 +196,16 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 <script id="world" type="application/json">__WORLD__</script>
 <script id="geo" type="application/json">__GEO__</script>
 <script id="lbl" type="application/json">__LBL__</script>
+<script id="news" type="application/json">__NEWS__</script>
 <script id="data" type="application/json">__DATA__</script>
 <script>
 (()=>{
 const $=id=>document.getElementById(id);
 const ALL=JSON.parse($("data").textContent).sort((a,b)=>a.d<b.d?1:-1);
 const ASOF=ALL[0].d;
-const I18N={en:{},es:{title:"Vigilancia de incautaciones en fuentes abiertas",unit:"Organización Mundial de Aduanas · Unidad de Políticas de Control · Programa CEN",badge:"Prototipo · noticias de fuentes abiertas, no son datos oficiales de la OMA",nav_title:"Vigilancia de incautaciones",p_overview:"Resumen",p_watch:"Vigilancia diaria",p_motion:"30 días en movimiento",p_ask:"Preguntar a los datos",f_period:"Período",o30:"Últimos 30 días",o90:"Últimos 90 días",o365:"Últimos 12 meses",oall:"Todo",f_scope:"Alcance",s_all:"Todas las incautaciones",s_p:"E-commerce, posibles incluidos (1 señal o más)",s_e:"E-commerce confirmado (2 señales o más)",f_com:"Mercancía",f_ctry:"País de incautación",k_reports:"Casos publicados",k_e:"Casos e-commerce (1 señal o más)",k_share:"Proporción e-commerce",k_ctry:"Países",t_weeks:"Casos publicados por semana",t_com:"Casos por mercancía",t_ctry:"Casos por país de incautación",t_conv:"Medio de transporte",t_src:"Tipo de fuente",t_src_sub:"fuentes oficiales (aduanas, policía) frente a medios",t_watch:"Vigilancia diaria",t_watch_sub:"de más reciente a más antiguo · cada tarjeta enlaza al artículo original · actualizada automáticamente cada día",t_motion:"Los últimos 30 días, en movimiento",mo_kick:"Seizure Watch · informes de fuentes abiertas",k_tonnes:"Toneladas declaradas",t_where:"Dónde ocurrió",lg_new:"nuevo caso",lg_old:"antes en el período",t_perday:"Casos por día",t_race_c:"Qué se incauta",t_race_k:"Dónde se publica",b_play:"Reproducir",b_replay:"Repetir",m_note:"Las cifras son artículos de prensa, no estadísticas oficiales; una misma incautación puede aparecer varias veces. Las toneladas son las indicadas en los artículos.",t_ask:"Preguntar a los datos",t_ask_sub:"prototipo: las respuestas se calculan a partir de los casos cargados en esta página; la versión final dejaría que un modelo de lenguaje lea la misma tabla y responda en lenguaje natural",b_ask:"Preguntar",ph_ask:"Ejemplo: ¿cuántos casos e-commerce en España?"},fr:{
+const I18N={en:{},es:{title:"Vigilancia de incautaciones en fuentes abiertas",unit:"Organización Mundial de Aduanas · Unidad de Políticas de Control · Programa CEN",badge:"Prototipo · noticias de fuentes abiertas, no son datos oficiales de la OMA",nav_title:"Vigilancia de incautaciones",p_watch2:"Vigilancia e-commerce",t_w2:"Vigilancia e-commerce",t_w2_sub:"lo que dice la web abierta sobre el control del e-commerce: informes, regulación, operaciones, tendencias y casos de incautación, recopilados cada noche",f_ntype:"Tipo",all_m:"Todos",all_f:"Todas",nt_op:"Operación",nt_reg:"Regulación",nt_rep:"Informe",nt_sz:"Incautación",nt_tr:"Tendencia",f_nnat:"Fuente",nn_off:"Oficial",nn_int:"Organización internacional",nn_med:"Medios",f_nlang:"Idioma",t_curated:"Destacados",t_curated_sub:"selección de los editores",t_news:"Últimas noticias",t_elatest_sub:"de la vigilancia de incautaciones, una señal o más",b_more:"Ver todas las incautaciones e-commerce",p_ecom:"Incautaciones e-commerce",p_overview:"Todas las incautaciones",t_ecom:"Incautaciones relacionadas con el e-commerce publicadas en fuentes abiertas",t_ecom_sub:"casos con al menos una señal e-commerce: modo postal o exprés, plataforma o marketplace en línea, vocabulario e-commerce explícito, venta a través de una red social",f_min:"Confianza",m1:"1 señal o más (posibles incluidos)",m2:"2 señales o más (confirmados)",ek_cases:"Casos e-commerce",ek_conf:"Confirmados (2 señales o más)",ek_share:"Proporción de todas las incautaciones publicadas",t_eweeks:"Casos e-commerce por semana",t_sig:"Señales encontradas",t_sig_sub:"un caso puede tener varias",t_chan:"Canales mencionados",t_chan_sub:"plataformas, marketplaces y aplicaciones citadas en los artículos",t_elatest:"Últimos casos e-commerce",b_emotion:"Ver los últimos 30 días en movimiento",p_watch:"Vigilancia diaria",p_motion:"30 días en movimiento",p_ask:"Preguntar a los datos",f_period:"Período",o30:"Últimos 30 días",o90:"Últimos 90 días",o365:"Últimos 12 meses",oall:"Todo",f_scope:"Alcance",s_all:"Todas las incautaciones",s_p:"E-commerce, posibles incluidos (1 señal o más)",s_e:"E-commerce confirmado (2 señales o más)",f_com:"Mercancía",f_ctry:"País de incautación",k_reports:"Casos publicados",k_e:"Casos e-commerce (1 señal o más)",k_share:"Proporción e-commerce",k_ctry:"Países",t_weeks:"Casos publicados por semana",t_com:"Casos por mercancía",t_ctry:"Casos por país de incautación",t_conv:"Medio de transporte",t_src:"Tipo de fuente",t_src_sub:"fuentes oficiales (aduanas, policía) frente a medios",t_watch:"Vigilancia diaria",t_watch_sub:"de más reciente a más antiguo · cada tarjeta enlaza al artículo original · actualizada automáticamente cada día",t_motion:"Los últimos 30 días, en movimiento",mo_kick:"Seizure Watch · informes de fuentes abiertas",k_tonnes:"Toneladas declaradas",t_where:"Dónde ocurrió",lg_new:"nuevo caso",lg_old:"antes en el período",t_perday:"Casos por día",t_race_c:"Qué se incauta",t_race_k:"Dónde se publica",b_play:"Reproducir",b_replay:"Repetir",m_note:"Las cifras son artículos de prensa, no estadísticas oficiales; una misma incautación puede aparecer varias veces. Las toneladas son las indicadas en los artículos.",t_ask:"Preguntar a los datos",t_ask_sub:"prototipo: las respuestas se calculan a partir de los casos cargados en esta página; la versión final dejaría que un modelo de lenguaje lea la misma tabla y responda en lenguaje natural",b_ask:"Preguntar",ph_ask:"Ejemplo: ¿cuántos casos e-commerce en España?"},fr:{
 title:"Veille des saisies en sources ouvertes",unit:"Organisation mondiale des douanes · Unité des politiques de lutte contre la fraude · Programme CEN",badge:"Prototype · articles en sources ouvertes, données non officielles de l'OMD",
-nav_title:"Veille des saisies",p_overview:"Vue d'ensemble",p_watch:"Veille du jour",p_motion:"30 jours en mouvement",p_ask:"Interroger les données",
+nav_title:"Veille des saisies",p_watch2:"Veille e-commerce",t_w2:"Veille e-commerce",t_w2_sub:"ce que le web ouvert dit de la lutte contre la fraude e-commerce : rapports, réglementation, opérations, tendances et cas de saisie, collectés chaque nuit",f_ntype:"Type",all_m:"Tous",all_f:"Toutes",nt_op:"Opération",nt_reg:"Réglementation",nt_rep:"Rapport",nt_sz:"Saisie",nt_tr:"Tendance",f_nnat:"Source",nn_off:"Officielle",nn_int:"Organisation internationale",nn_med:"Médias",f_nlang:"Langue",t_curated:"À la une",t_curated_sub:"sélection des éditeurs",t_news:"Dernières actualités",t_elatest_sub:"issus de la veille des saisies, un signal ou plus",b_more:"Voir toutes les saisies e-commerce",p_ecom:"Saisies e-commerce",p_overview:"Toutes les saisies",t_ecom:"Saisies liées au e-commerce publiées en sources ouvertes",t_ecom_sub:"cas portant au moins un signal e-commerce : mode postal ou express, plateforme ou marketplace en ligne, vocabulaire e-commerce explicite, vente via un réseau social",f_min:"Confiance",m1:"1 signal ou plus (possibles compris)",m2:"2 signaux ou plus (confirmés)",ek_cases:"Cas e-commerce",ek_conf:"Confirmés (2 signaux ou plus)",ek_share:"Part de toutes les saisies publiées",t_eweeks:"Cas e-commerce par semaine",t_sig:"Signaux trouvés",t_sig_sub:"un cas peut en porter plusieurs",t_chan:"Canaux nommés",t_chan_sub:"plateformes, marketplaces et applications citées dans les articles",t_elatest:"Derniers cas e-commerce",b_emotion:"Voir les 30 derniers jours en mouvement",p_watch:"Veille du jour",p_motion:"30 jours en mouvement",p_ask:"Interroger les données",
 f_period:"Période",o30:"30 derniers jours",o90:"90 derniers jours",o365:"12 derniers mois",oall:"Tout",f_scope:"Périmètre",s_all:"Toutes les saisies",s_p:"E-commerce, possibles compris (1 signal ou plus)",s_e:"E-commerce confirmé (2 signaux ou plus)",f_com:"Marchandise",f_ctry:"Pays de saisie",
 k_reports:"Cas publiés",k_e:"Cas e-commerce (1 signal ou plus)",k_share:"Part e-commerce",k_ctry:"Pays",t_weeks:"Cas publiés par semaine",t_com:"Cas par marchandise",t_ctry:"Cas par pays de saisie",t_conv:"Moyen de transport",t_src:"Type de source",t_src_sub:"sources officielles (douanes, police) contre médias",
 t_watch:"Veille du jour",t_watch_sub:"du plus récent au plus ancien · chaque carte renvoie à l'article d'origine · actualisée automatiquement chaque jour",
@@ -193,7 +230,7 @@ $("srcline").textContent=W("Cases published in open sources (Customs and police 
 function fillSel(el,vals,all){const cur=el.value;el.innerHTML='<option value="">'+all+'</option>'+vals.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(cl(v))+' ('+fmt(n)+')</option>').join("");el.value=vals.some(v=>v[0]===cur)?cur:""}
 function setup(){fillSel($("f-com"),cnt(ALL,e=>e.co),W("All","Toutes","Todas"));fillSel($("f-ctry"),cnt(ALL,e=>e.c),W("All","Tous","Todos"))}
 function view(){const per=+$("f-per").value,sc=$("f-scope").value,co=$("f-com").value,ct=$("f-ctry").value;const from=per?new Date(new Date(ASOF+"T00:00:00Z").getTime()-(per-1)*864e5).toISOString().slice(0,10):"";
-return ALL.filter(e=>(!from||e.d>=from)&&(sc==="all"||(sc==="e"?(e.es||0)>=2:(e.es||0)>=1))&&(!co||e.co===co)&&(!ct||e.c===ct))}
+return ALL.filter(e=>(!from||e.d>=from)&&(page==="ecom"||sc==="all"||(sc==="e"?(e.es||0)>=2:(e.es||0)>=1))&&(!co||e.co===co)&&(!ct||e.c===ct))}
 function bars(el,entries,lab){if(!entries.length){el.innerHTML='<div class="small">'+W("No data for these filters.","Aucune donnée pour ces filtres.","Sin datos para estos filtros.")+'</div>';return}const max=entries[0][1];el.innerHTML=entries.map(([l,n])=>'<div class="bar"><span class="l" title="'+esc(l)+'">'+esc(lab?lab(l):l)+'</span><span class="t"><span class="b" style="width:'+(80*n/max).toFixed(1)+'%"></span><span class="n">'+fmt(n)+'</span></span></div>').join("")}
 const wk=d=>{const t=new Date(d+"T00:00:00Z"),dow=(t.getUTCDay()+6)%7;return new Date(t.getTime()-dow*864e5).toISOString().slice(0,10)};
 function weeks(el,rows,a0,a1){const m=new Map();rows.forEach(e=>{const k=wk(e.d);m.set(k,(m.get(k)||0)+1)});const ks=[...m.keys()].sort();if(!ks.length){el.innerHTML="";return}
@@ -202,19 +239,24 @@ const max=Math.max(...m.values());el.innerHTML=all.map(k=>'<i title="'+k+': '+(m
 function overview(v){$("k1").textContent=fmt(v.length);const e=v.filter(x=>(x.es||0)>=1).length;$("k2").textContent=fmt(e);$("k3").textContent=v.length?Math.round(100*e/v.length)+(LANG==="en"?"%":" %"):"–";$("k4").textContent=fmt(new Set(v.map(x=>x.c).filter(Boolean)).size);
 weeks($("o-weeks"),v,"ax0","ax1");bars($("o-com"),cnt(v,x=>x.co),cl);bars($("o-ctry"),cnt(v,x=>x.c).slice(0,20),tr);bars($("o-conv"),cnt(v,x=>x.cv),tr);
 bars($("o-src"),cnt(v,x=>x.st==="customs"||x.st==="police"||x.st==="government_other"||x.st==="prosecution"?W("Official (Customs, police, prosecution)","Officielle (douane, police, parquet)","Oficial (Aduanas, policía, fiscalía)"):x.st==="international"?W("International organisation","Organisation internationale","Organización internacional"):W("Media and other","Médias et autres","Medios y otros")))}
-function feed(v){const rows=v.slice(0,120);let last="",h="";rows.forEach(e=>{if(e.d!==last){last=e.d;h+='<div class="day">'+dfull(e.d)+'</div>'}
+function feed(v,target,limit){const rows=v.slice(0,limit||120);let last="",h="";rows.forEach(e=>{if(e.d!==last){last=e.d;h+='<div class="day">'+dfull(e.d)+'</div>'}
 const off=e.st&&["customs","police","prosecution","government_other"].includes(e.st);
 h+='<div class="card'+((e.es||0)>=2?" e":(e.es||0)===1?" p":"")+'"><div class="h"><span>'+esc(cl(e.co))+(e.c1?' · <span style="font-weight:400">'+esc(tr(e.c1))+(e.c3&&e.c3!==e.c1?' · '+esc(tr(e.c3)):"")+'</span>':"")+'</span><span class="chip">'+esc(e.c||"?")+'</span>'+((e.es||0)>=2?'<span class="chip e">e-commerce · '+e.es+'/3</span>':(e.es||0)===1?'<span class="chip p">'+W("e-commerce, possible","e-commerce, possible","e-commerce, posible")+' · 1/3</span>':"")+(off?'<span class="chip o">'+W("official source","source officielle","fuente oficial")+'</span>':"")+'</div>'
 +'<div class="m">'+esc(e.mo||"")+(e.q?' · '+fmt(e.q)+' '+esc(e.u||""):"")+(e.cv?' · '+esc(tr(e.cv)):"")+(e.cc?' · '+esc(tr(e.cc)):"")+((e.o||e.de)?' · '+esc([tr(e.o),tr(e.de)].filter(Boolean).join(" → ")):"")+'</div>'
 +((e.es||0)>=1?'<div class="m rs">'+esc(reasons(e))+'</div>':"")+(e.url?'<a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">'+esc(e.src||e.url)+'</a>':'')+'</div>'});
-$("feed").innerHTML=h||'<div class="small">'+W("No data for these filters.","Aucune donnée pour ces filtres.","Sin datos para estos filtros.")+'</div>'}
+$(target||"feed").innerHTML=h||'<div class="small">'+W("No data for these filters.","Aucune donnée pour ces filtres.","Sin datos para estos filtros.")+'</div>'}
 /* motion : horloge sur 30 jours, carte canvas, classements animés */
 const N=30,DAYS=[];for(let i=N-1;i>=0;i--)DAYS.push(new Date(new Date(ASOF+"T00:00:00Z").getTime()-i*864e5).toISOString().slice(0,10));
 const GEO=JSON.parse($("geo").textContent);
-const MEV=ALL.filter(e=>e.d>=DAYS[0]).map(e=>({d:e.d,di:DAYS.indexOf(e.d),it:e.c1||e.co,co:e.co,c:e.c,kg:e.u==="kg"?(e.q||0):0})).filter(e=>e.di>=0).sort((a,b)=>a.di-b.di);
-const perDay=new Array(N).fill(0);MEV.forEach(e=>perDay[e.di]++);const seen=new Array(N).fill(0);MEV.forEach(e=>{e.t=e.di+(seen[e.di]++ +.5)/perDay[e.di]});
+let MEV=[],perDay=[],mb=[],maxDay=1,motionScope="";
+function buildMotion(){const sc=$("f-scope").value;motionScope=sc;
+MEV=ALL.filter(e=>e.d>=DAYS[0]&&(sc==="all"||(sc==="e"?(e.es||0)>=2:(e.es||0)>=1))).map(e=>({d:e.d,di:DAYS.indexOf(e.d),it:e.c1||e.co,co:e.co,c:e.c,kg:e.u==="kg"?(e.q||0):0})).filter(e=>e.di>=0).sort((a,b)=>a.di-b.di);
+perDay=new Array(N).fill(0);MEV.forEach(e=>perDay[e.di]++);const seen=new Array(N).fill(0);MEV.forEach(e=>{e.t=e.di+(seen[e.di]++ +.5)/perDay[e.di]});
 const jit=(i,k)=>{const x=Math.sin(i*12.9898+k*78.233)*43758.5453;return x-Math.floor(x)-.5};
-MEV.forEach((e,i)=>{const g=e.c&&GEO[e.c];e.ll=g?[g[1]+jit(i,1)*3.2,g[0]+jit(i,2)*2.4]:null});
+MEV.forEach((e,i)=>{const g=e.c&&GEO[e.c];e.ll=g?[g[1]+jit(i,1)*3.2,g[0]+jit(i,2)*2.4]:null;e.xy=(e.ll&&proj)?proj(e.ll):null});
+$("m-cols").innerHTML=DAYS.map(()=>'<i></i>').join("");mb=[...$("m-cols").children];maxDay=Math.max(1,...perDay);
+document.querySelector("#p-motion .kick").textContent=T("mo_kick")+(sc==="all"?"":" · "+(sc==="e"?W("e-commerce, confirmed","e-commerce, confirmés","e-commerce, confirmados"):W("e-commerce, possible included","e-commerce, possibles compris","e-commerce, posibles incluidos")));
+resetState();clearRaces();}
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],MONF=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],MONS=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 const dlab=d=>{const p=d.split("-");return +p[2]+" "+(LANG==="fr"?MONF:LANG==="es"?MONS:MON)[+p[1]-1]+" "+p[0]};
 const cv=$("m-map"),ctx=cv.getContext("2d");let MW=0,MH=0,proj,bg,mapReady=false;
@@ -234,7 +276,6 @@ function race(R,map){const top=[...map.entries()].sort((a,b)=>b[1]-a[1]||(a[0]<b
 top.forEach(([k,v],i)=>{let el=R.els.get(k);if(!el){el=document.createElement("div");el.className="row";el.innerHTML='<span class="l"></span><span class="t"><span class="b"></span><span class="n"></span></span>';el.querySelector(".l").textContent=tr(k);el.style.transform="translateY("+TOP*RH+"px)";el.style.opacity=0;R.host.appendChild(el);R.els.set(k,el);el._b=el.querySelector(".b");el._n=el.querySelector(".n");void el.offsetWidth}
 el.style.opacity=1;el.style.transform="translateY("+(i*RH+2)+"px)";const w=78*v/max;el._b.style.width=w+"%";el._n.style.left=w+"%";el._n.textContent=fmt(v)});
 R.els.forEach((el,k)=>{if(!keep.has(k)){el.style.opacity=0;el.style.transform="translateY("+TOP*RH+"px)"}})}
-$("m-cols").innerHTML=DAYS.map(()=>'<i></i>').join("");const mb=[...$("m-cols").children];const maxDay=Math.max(1,...perDay);
 function drawCols(t){const di=Math.min(N-1,Math.floor(t));for(let i=0;i<N;i++){let h=0;if(i<di)h=perDay[i];else if(i===di)h=perDay[i]*(t-di);mb[i].style.height=(92*h/maxDay)+"%";mb[i].className=i===di&&t<N?"now":(i<di||t>=N?"on":"")}}
 let lastSlow=-1,playing=false,raf=0,last=0,speed=1;const speeds=[0.5,1,2,4];
 function frame(t){t=Math.max(0,Math.min(N,t));tR=t;advance(t);const di=Math.min(N-1,Math.floor(t));
@@ -248,9 +289,8 @@ $("m-play").addEventListener("click",()=>playing?pause():play());$("m-replay").a
 $("m-speed").addEventListener("click",()=>{speed=speeds[(speeds.indexOf(speed)+1)%speeds.length];$("m-speed").textContent=speed+"×"});
 $("m-scrub").addEventListener("input",e=>{pause();clearRaces();frame(+e.target.value/3000*N)});
 $("m-ax0").textContent=dlab(DAYS[0]).replace(/ \d{4}$/,"");$("m-ax1").textContent=dlab(DAYS[N-1]).replace(/ \d{4}$/,"");
-$("m-noloc").textContent=fmt(MEV.filter(e=>!e.ll).length)+" "+W("reports with no stated country are counted but not drawn","cas sans pays indiqué sont comptés mais non tracés","casos sin país indicado se cuentan pero no se dibujan");
 let motionStarted=false;
-function motionEnter(){if(!mapReady)setupMap();$("m-ax0").textContent=dlab(DAYS[0]).replace(/ \d{4}$/,"");$("m-ax1").textContent=dlab(DAYS[N-1]).replace(/ \d{4}$/,"");if(!motionStarted){motionStarted=true;tR=N;frame(N);$("m-play").textContent=T("b_play");setTimeout(()=>{if(tR>=N){tR=0;clearRaces();frame(0);play()}},600)}else frame(tR)}
+function motionEnter(){if(!mapReady)setupMap();if(motionScope!==$("f-scope").value||!MEV.length){buildMotion();motionStarted=false}$("m-ax0").textContent=dlab(DAYS[0]).replace(/ \d{4}$/,"");$("m-ax1").textContent=dlab(DAYS[N-1]).replace(/ \d{4}$/,"");if(!motionStarted){motionStarted=true;tR=N;frame(N);$("m-play").textContent=T("b_play");setTimeout(()=>{if(tR>=N){tR=0;clearRaces();frame(0);play()}},600)}else frame(tR)}
 window.addEventListener("resize",()=>{if(page==="motion"){mapReady=false;setupMap();frame(tR)}});
 /* ask */
 const SUGG=[["How many e-commerce cases in France?","Combien de cas e-commerce en France ?"],["Top commodities in the last 30 days","Principales marchandises des 30 derniers jours"],["Which countries report the most drug seizures?","Quels pays publient le plus de saisies de drogues ?"],["What share of cases comes from official sources?","Quelle part des cas vient de sources officielles ?"],["Latest tobacco cases","Derniers cas de tabac"]];
@@ -273,17 +313,37 @@ const e=rows.filter(x=>(x.es||0)>=1).length;return W(`${fmt(rows.length)} publis
 function ask(){const q=$("askq").value.trim();if(!q)return;const m=$("msgs");m.insertAdjacentHTML("beforeend",'<div class="msg q">'+esc(q)+'</div>');m.insertAdjacentHTML("beforeend",'<div class="msg a">'+answer(q)+'</div>');m.scrollTop=m.scrollHeight;$("askq").value=""}
 $("askf").addEventListener("submit",e=>{e.preventDefault();ask()});
 /* nav & render */
-let page="overview";
-function render(){const v=view();if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
-document.querySelectorAll(".nav>button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".nav>button").forEach(x=>x.toggleAttribute("aria-current",false));b.setAttribute("aria-current","page");document.querySelectorAll(".page").forEach(s=>s.hidden=s.id!=="p-"+page);$("filters").style.display=page==="overview"||page==="watch"?"":"none";render();window.scrollTo({top:0})}));
+let page="watch2";
+const CHAN=[["amazon","Amazon"],["ebay","eBay"],["temu","Temu"],["shein","Shein"],["aliexpress","AliExpress"],["alibaba","Alibaba"],["taobao","Taobao"],["etsy","Etsy"],["vinted","Vinted"],["mercado","Mercado Libre"],["lazada","Lazada"],["shopee","Shopee"],["flipkart","Flipkart"],["jumia","Jumia"],["ozon","Ozon"],["wildberries","Wildberries"],["allegro","Allegro"],["telegram","Telegram"],["whatsapp","WhatsApp"],["instagram","Instagram"],["snapchat","Snapchat"],["tiktok","TikTok"],["facebook","Facebook"],["dark ?web|darknet|dark ?net","Dark web"],["marketplace|market ?place","Marketplace"],["online (shop|store|platform|seller|vendor|retailer|pharmacy)|e-?shop|webshop|boutique en ligne|tienda (en línea|online)","Online shop"]].map(([r,n])=>[new RegExp("\\b("+r+")\\b","i"),n]);
+function ecom(){const min=+$("f-min").value,all=view(),v=all.filter(e=>(e.es||0)>=min);
+$("e-k1").textContent=fmt(v.length);$("e-k2").textContent=fmt(all.filter(e=>(e.es||0)>=2).length);$("e-k3").textContent=all.length?Math.round(1000*v.length/all.length)/10+(LANG==="en"?"%":" %"):"–";$("e-k4").textContent=fmt(new Set(v.map(e=>e.c).filter(Boolean)).size);
+weeks($("e-weeks"),v,"e-ax0","e-ax1");bars($("e-com"),cnt(v,x=>x.co),cl);bars($("e-ctry"),cnt(v,x=>x.c).slice(0,15),tr);
+bars($("e-sig"),cnt(v.flatMap(x=>x.er||[]),k=>tr(SIG[k]||k)));bars($("e-conv"),cnt(v,x=>x.cv),tr);
+bars($("e-chan"),cnt(v.flatMap(x=>{const t=(x.mo||"")+" "+(x.cc||"");return CHAN.filter(([re])=>re.test(t)).map(([,n])=>n)}),k=>k).slice(0,12));
+feed(v,"e-feed",40)}
+$("f-min").addEventListener("change",()=>{if(page==="ecom")ecom()});
+$("e-motion").addEventListener("click",()=>{$("f-scope").value="p";document.querySelector('.nav>button[data-p="motion"]').click()});
+const NEWS=JSON.parse($("news").textContent);const NTYPE={Operation:["Operation","Opération","Operación"],Regulation:["Regulation","Réglementation","Regulación"],Report:["Report","Rapport","Informe"],Seizure:["Seizure","Saisie","Incautación"],Trend:["Trend","Tendance","Tendencia"]};
+const ntyp=k=>{const a=NTYPE[k]||[k,k,k];return LANG==="fr"?a[1]:LANG==="es"?a[2]:a[0]};
+const ncard=a=>'<div class="ncard"><div class="h"><a class="t" href="'+esc(a.u||"#")+'" target="_blank" rel="noopener noreferrer">'+esc(a.t)+'</a></div><div class="h"><span class="chip k">'+esc(ntyp(a.k))+'</span>'+(a.nat==="official"?'<span class="chip off">'+W("official source","source officielle","fuente oficial")+'</span>':a.nat==="international"?'<span class="chip int">'+W("international organisation","organisation internationale","organización internacional")+'</span>':"")+(a.lang?'<span class="chip n">'+a.lang.toUpperCase()+'</span>':"")+((a.es||0)>=2?'<span class="chip e">e-commerce · '+a.es+'/3</span>':"")+'<span class="m">'+(a.d?dfull(a.d):"")+(a.s?' · '+esc(a.s):"")+(a.n>1?' · '+a.n+' '+W("reports","reprises","repeticiones"):"")+'</span></div>'+(a.sm?'<div class="m">'+esc(a.sm)+'</div>':"")+(a.note?'<div class="m">'+esc(a.note)+'</div>':"")+'</div>';
+function watch2(){const ty=$("n-type").value,na=$("n-nat").value,la=$("n-lang").value;
+const cur=NEWS.curated||[];$("n-curated-tile").style.display=cur.length?"":"none";$("n-curated").innerHTML=cur.map(c=>ncard({t:c.title,u:c.url,d:c.date,k:c.type||"Trend",note:c.note,s:c.source})).join("");
+const rows=(NEWS.news||[]).filter(a=>(!ty||a.k===ty)&&(!na||a.nat===na)&&(!la||a.lang===la));
+$("n-count").textContent=rows.length?fmt(rows.length)+" "+W("articles in the last 30 days","articles sur les 30 derniers jours","artículos en los últimos 30 días"):W("No article collected yet: the first nightly run fills this page.","Aucun article collecté pour l'instant : le premier passage nocturne remplit cette page.","Aún no hay artículos: la primera ejecución nocturna llena esta página.");
+$("n-feed").innerHTML=rows.slice(0,80).map(ncard).join("");
+feed(ALL.filter(e=>(e.es||0)>=1),"n-cases",8)}
+["n-type","n-nat","n-lang"].forEach(i=>$(i).addEventListener("change",()=>{if(page==="watch2")watch2()}));
+$("n-more").addEventListener("click",()=>document.querySelector('.nav>button[data-p="ecom"]').click());
+function render(){const v=view();if(page==="watch2")watch2();else if(page==="ecom")ecom();else if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
+document.querySelectorAll(".nav>button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".nav>button").forEach(x=>x.toggleAttribute("aria-current",false));b.setAttribute("aria-current","page");document.querySelectorAll(".page").forEach(s=>s.hidden=s.id!=="p-"+page);$("filters").style.display=page==="overview"||page==="watch"||page==="ecom"?"":"none";$("f-scope").closest("label").style.display=page==="ecom"?"none":"";render();window.scrollTo({top:0})}));
 ["f-per","f-scope","f-com","f-ctry"].forEach(i=>$(i).addEventListener("change",render));
-document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{LANG=b.dataset.l;i18n();setup();sugg();clearRaces();render()}));
-i18n();setup();sugg();render();
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{LANG=b.dataset.l;i18n();setup();sugg();clearRaces();if(MEV.length)buildMotion();render()}));
+i18n();setup();sugg();document.querySelectorAll(".page").forEach(x=>x.hidden=x.id!=="p-watch2");$("filters").style.display="none";render();
 })();
 </script>
 </body>
 </html>'''
 world = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'land-110m.json')).read_text()
 geo = pathlib.Path(str(pathlib.Path(__file__).resolve().parents[1]/'site'/'data'/'geo.json')).read_text()
-pathlib.Path(OUT).write_text(html.replace('__DATA__', data.replace('</', '<\\/')).replace('__WORLD__', world).replace('__LBL__', lbl_json.replace('</', '<\\/')).replace('__GEO__', geo))
+pathlib.Path(OUT).write_text(html.replace('__DATA__', data.replace('</', '<\\/')).replace('__WORLD__', world).replace('__LBL__', lbl_json.replace('</', '<\\/')).replace('__NEWS__', news_json.replace('</', '<\\/')).replace('__GEO__', geo))
 print('ok')

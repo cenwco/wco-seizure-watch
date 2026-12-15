@@ -18,6 +18,7 @@ Mis à jour chaque jour par une action GitHub, sans intervention humaine et sans
 
 ## Chaîne quotidienne
 
+0. `scripts/collect_news.py` lit `sources/DimNewsQueries.xlsx` (requêtes Google News) et `sources/news_feeds.yaml` (flux institutionnels), classe chaque article (type, nature de la source, score e-commerce) et écrit `data/processed/news_latest.json` (30 jours) et `news_archive.jsonl` (historique). `sources/curated.yaml` porte les éléments "À la une" choisis à la main.
 1. `scripts/collect.py` lit `sources/sources.yaml`, télécharge les pages presse et flux, écrit les articles nouveaux dans `data/raw/`.
 2. `scripts/extract_rules.py` applique les lexiques (Seizure Watch) à chaque article et écrit `data/processed/events_<date>.json`.
 3. `scripts/build_site.py <events.json> site/index.html` reconstruit la page.

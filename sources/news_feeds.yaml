@@ -1,0 +1,44 @@
+# Flux RSS institutionnels relevés chaque nuit en plus des requêtes Google News.
+# Un flux injoignable est ignoré (journalisé), il n'arrête pas la collecte.
+version: 1
+feeds:
+  - name: WCO news
+    url: https://www.wcoomd.org/en/media/newsroom.aspx?rss=true
+    type: international
+    lang: en
+  - name: Europol newsroom
+    url: https://www.europol.europa.eu/rss.xml
+    type: international
+    lang: en
+  - name: INTERPOL news
+    url: https://www.interpol.int/en/News-and-Events/News?rss=1
+    type: international
+    lang: en
+  - name: EUIPO news
+    url: https://www.euipo.europa.eu/en/news/rss
+    type: international
+    lang: en
+  - name: OLAF news
+    url: https://anti-fraud.ec.europa.eu/news_en?format=rss
+    type: international
+    lang: en
+  - name: US CBP newsroom
+    url: https://www.cbp.gov/rss/newsroom
+    type: customs
+    lang: en
+  - name: UK HMRC news
+    url: https://www.gov.uk/government/organisations/hm-revenue-customs.atom
+    type: customs
+    lang: en
+  - name: Douane française
+    url: https://www.douane.gouv.fr/rss.xml
+    type: customs
+    lang: fr
+  - name: Australian Border Force
+    url: https://www.abf.gov.au/newsroom-subsite/rss
+    type: customs
+    lang: en
+  - name: UNODC press
+    url: https://www.unodc.org/unodc/en/press/rss.xml
+    type: international
+    lang: en
