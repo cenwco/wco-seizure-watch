@@ -46,5 +46,15 @@ if drugs.exists():
     for _, r in pd.read_excel(drugs, sheet_name="Mapping", keep_default_na=False).iterrows():
         add(r["Label_EN"], r["Label_FR"], r["Label_ES"])
 
-json.dump({"map": mapping, "lbl": lbl}, open(OUT, "w"), ensure_ascii=False)
+# Signaux e-commerce : nom technique du signal -> raison affichée (EN), et sa traduction
+sig = {}
+signals = pathlib.Path(SW_SHEET).parent / "DimEcommerceSignals.xlsx"
+if signals.exists():
+    for _, r in pd.read_excel(signals, keep_default_na=False).iterrows():
+        key = "postal_express" if r["Signal"] == "coded_postal" else r["Signal"]
+        if key not in sig:
+            sig[key] = r["Reason_EN"]
+            add(r["Reason_EN"], r["Reason_FR"], r["Reason_ES"])
+
+json.dump({"map": mapping, "lbl": lbl, "sig": sig}, open(OUT, "w"), ensure_ascii=False)
 print(f"{len(mapping)} mapped values, {len(lbl)} labels -> {OUT}")

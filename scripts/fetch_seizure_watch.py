@@ -17,8 +17,7 @@ MAPPING = ROOT / "sources" / "DimSeizureWatchDrugs.xlsx"
 
 # Sources officielles reconnues au nom de domaine du média : douanes, police, parquet, organisations internationales
 OFFICIAL = re.compile(r"customs|douane|aduana|police|polizei|policia|gendarmerie|\.gov|\.gob\.|revenue|hmrc|cbp\.|afp\.gov|guardia|carabinieri|finanz|zoll|interpol|europol|unodc|olaf", re.I)
-# Règle e-commerce de l'ITR (postal ou express), approchée par mots-clés dans le texte disponible
-ECOM = re.compile(r"\b(parcel|postal|post office|mail|courier|express|package|colis|paquete|encomienda|paquet|e-?commerce|online)\b", re.I)
+SIGNALS = ROOT / "sources" / "DimEcommerceSignals.xlsx"
 
 
 def s(v):
@@ -61,9 +60,35 @@ def load_subtypes():
     tmp = tempfile.NamedTemporaryFile(suffix=".db", delete=False)
     tmp.write(r.content); tmp.close()
     con = sqlite3.connect(tmp.name)
-    a = pd.read_sql("select event_id, drug_type from articles where relevant=1 and event_id is not null and drug_type is not null", con)
+    a = pd.read_sql("select event_id, drug_type, concealment_detail from articles where relevant=1 and event_id is not null", con)
     con.close()
-    return a.groupby("event_id")["drug_type"].agg(lambda x: x.mode().iloc[0]).to_dict()
+    sub = a.dropna(subset=["drug_type"]).groupby("event_id")["drug_type"].agg(lambda x: x.mode().iloc[0]).to_dict()
+    detail = a.dropna(subset=["concealment_detail"]).groupby("event_id")["concealment_detail"].agg(lambda x: "; ".join(set(x))).to_dict()
+    return sub, detail
+
+
+def load_signals():
+    """Signaux e-commerce (feuille DimEcommerceSignals) : un motif par signal, un point chacun.
+    Le score d'un cas est le nombre de signaux distincts trouvés, plafonné à 3 ; les raisons sont gardées
+    pour être affichées et relues (validation hebdomadaire)."""
+    d = pd.read_excel(SIGNALS, keep_default_na=False)
+    return [(r["Signal"], re.compile(r["Pattern"], re.I), int(r["Points"])) for _, r in d.iterrows()]
+
+
+PARCEL_WORDS = re.compile(r"parcel|mail|post|colis|paquet|package|encomienda|correo", re.I)
+
+def ecommerce_score(txt, transport, detail, signals):
+    """Score 0 à 3 et liste des signaux. Le codage Post/express du moteur ne vaut que si le détail de
+    dissimulation nomme un colis ou le courrier : le mot "courier" seul désigne souvent une mule, pas la
+    poste. Ce signal et le signal postal dans le texte comptent pour un seul (même information)."""
+    found = set()
+    for name, pat, pts in signals:
+        if name == "coded_postal":
+            if pat.search(transport or "") and PARCEL_WORDS.search(detail or ""):
+                found.add("postal_express")
+        elif pat.search(txt):
+            found.add(name)
+    return min(3, len(found)), sorted(found)
 
 
 def load_mapping():
@@ -87,17 +112,21 @@ def classify(drug, sub, mapping):
 def main(out):
     d = pd.read_csv(io.StringIO(requests.get(RAW + "docs/events.csv", timeout=60).text))
     d = d[d["Date"].notna()]
-    subtypes = load_subtypes()
+    subtypes, details = load_subtypes()
     mapping = load_mapping()
-    rows, n_sub = [], 0
+    signals = load_signals()
+    rows, n_sub, n_ecom = [], 0, {0: 0, 1: 0, 2: 0, 3: 0}
     for _, r in d.iterrows():
         txt = " ".join(str(x) for x in [r["Headline"], r["Headline (English)"], r["Modus operandi"], r["Concealment"], r["Transport type"]] if pd.notna(x))
         out_ = s(r["Outlets"]) or ""
         cat, dtype = s(r["Category"]), s(r["Drug type"])
+        score, reasons = ecommerce_score(txt, s(r["Transport type"]), details.get(r["Event ID"]), signals)
+        n_ecom[score] += 1
         row = {"d": r["Date"], "c": s(r["Seizure country"]), "co": cat, "c1": dtype,
                "cv": s(r["Transport type"]), "cc": s(r["Concealment"]),
                "q": None if pd.isna(r["Total quantity (kg)"]) else float(r["Total quantity (kg)"]), "u": "kg",
-               "e": 1 if ECOM.search(txt) else 0, "o": s(r["Origin"]), "de": s(r["Destination"]),
+               # e : cas e-commerce (score 2 ou plus) ; es : score 0 à 3 ; er : signaux trouvés
+               "e": 1 if score >= 2 else 0, "es": score, "er": reasons or None, "o": s(r["Origin"]), "de": s(r["Destination"]),
                "url": s(r["Link"]), "src": out_.split(",")[0] if out_ else None,
                "st": "customs" if OFFICIAL.search(out_) else "media",
                "mo": (s(r["Headline (English)"]) or s(r["Headline"]) or "")[:160]}
@@ -113,6 +142,7 @@ def main(out):
         rows.append({k: v for k, v in row.items() if v not in (None, "", 0) or k == "e"})
     json.dump(rows, open(out, "w"), ensure_ascii=False, separators=(",", ":"))
     print(f"{len(rows)} events written to {out}; synthetic-drug subtype found for {n_sub} events")
+    print("e-commerce score distribution:", n_ecom)
 
 
 if __name__ == "__main__":
