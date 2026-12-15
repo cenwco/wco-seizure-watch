@@ -49,6 +49,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 .small{font-size:.78rem;color:var(--muted);line-height:1.5}
 .ecb{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}.ecb h3{margin:0}.mini{display:grid;gap:3px;font-size:.74rem;font-weight:600;color:var(--muted);min-width:260px}.nf{display:flex;gap:8px;border:0;padding:0}.nf .mini{min-width:150px}.hl{background:var(--tint)}.ncard{border:1px solid var(--edge);border-radius:8px;padding:10px 12px;display:grid;gap:4px;background:var(--panel)}.ncard .h{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}.ncard .t{font-weight:600;color:var(--navy);text-decoration:none}.ncard .t:hover{text-decoration:underline}.ncard .m{font-size:.82rem;color:var(--muted);line-height:1.45}.chip.k{background:var(--tint2);color:var(--navy)}.chip.off{background:var(--green);color:#2A4A1F}.chip.int{background:#EDE7F6;color:#4A2B7A}.chip.n{background:#EEE;color:#555}.compact .card{padding:8px 10px}.compact .card .m{display:none}
 .reset{font:600 .82rem var(--font);color:var(--navy);background:transparent;border:1px solid var(--edge);border-radius:6px;padding:8px 12px;cursor:pointer;align-self:end;white-space:nowrap}.reset:hover{background:var(--tint)}
+.help{max-width:900px;line-height:1.55}.help[hidden]{display:none}.help h4{margin:14px 0 4px;font-size:.95rem;color:var(--navy)}.help p,.help ul{margin:0 0 6px;font-size:.9rem}.help ul{padding-left:20px}.help li{margin:3px 0}
 .go{font:600 .85rem var(--font);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
 
 /* Motion board: dark operations-room look, scoped to its page */
@@ -96,6 +97,7 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
     <button type="button" data-p="watch" data-i="p_watch">Daily watch</button>
     <button type="button" data-p="motion" data-i="p_motion">30 days in motion</button>
     <button type="button" data-p="ask" data-i="p_ask">Ask the data</button>
+    <button type="button" data-p="help" data-i="p_help">How to use</button>
     <div class="note" id="srcline"></div>
   </nav>
   <main class="main">
@@ -167,6 +169,111 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
       </div>
     </section>
 
+    <section class="page" id="p-help" hidden>
+      <div class="tile s12 help" lang="en" data-help="en">
+        <h3>How to use this site</h3>
+        <h4>What it is</h4>
+        <p>A public watch of seizures and e-commerce enforcement news, built from open sources only: Customs and police press releases, international organisations and news media. Facts are extracted automatically by rules, without human validation. The site is rebuilt every night. It is a demonstration product of the WCO CEN Programme and carries no official WCO figures.</p>
+        <h4>The pages</h4>
+        <ul>
+          <li><b>E-commerce watch</b>: the home page. Highlights chosen by the editors, then the latest news on e-commerce enforcement (operations, regulation, reports, trends, seizure cases) and the latest e-commerce seizure cases. Filter by type, source and language.</li>
+          <li><b>E-commerce seizures</b>: the seizure cases carrying at least one e-commerce signal, with counters, trends by week, commodity, country, conveyance, named channels, and the latest cases.</li>
+          <li><b>All seizures</b>: every published seizure case, whatever the commodity, for context. The share of e-commerce is read against this whole.</li>
+          <li><b>Daily watch</b>: all cases, newest first, one card each with the link to the original article.</li>
+          <li><b>30 days in motion</b>: an animated replay of the last 30 days. Press Play.</li>
+          <li><b>Ask the data</b>: questions in plain words about the cases loaded in the page.</li>
+        </ul>
+        <h4>The e-commerce score</h4>
+        <p>Each case receives 0 to 3 points, one per signal found in the text available: postal or express mode (the rule of the Illicit Trade Report), an online platform or marketplace named, explicit e-commerce wording, a sale through a social network or messaging app. One signal means <b>possible</b>; two or more means <b>confirmed</b>. The reasons are printed on each card. The score works on headlines and short summaries, so it is cautious: many genuine e-commerce cases only reach one signal.</p>
+        <h4>Searching, sharing, downloading</h4>
+        <ul>
+          <li><b>Search</b>: the field at the top works on every page. Several words must all be present. Accents and capitals do not matter. It covers titles, countries, commodities, products, sources, conveyance, concealment, origin and destination.</li>
+          <li><b>Share a view</b>: the page address follows your choices (page, language, filters, search). Copy it from the browser and send it: the recipient opens exactly the same view.</li>
+          <li><b>Download</b>: "Download selection" produces a spreadsheet of the cases or news currently displayed, with their links.</li>
+          <li><b>Reset filters</b> clears every filter and the search.</li>
+        </ul>
+        <h4>Classification</h4>
+        <p>Commodities follow the CEN nomenclature. Drugs follow the CEN DrugsData sheet: category (Cannabis, Cocaine, Opioids and Opiates, Psychotropic substances, New Psychoactive Substances, Khat) and, when known, level 1 (Captagon, Fentanyl, MDMA...). Countries follow the WCO list.</p>
+        <h4>Limits</h4>
+        <ul>
+          <li>Counts are news reports, not seizure statistics: one seizure can be reported several times, and large seizures are over-represented in the press.</li>
+          <li>Around one case in five has no stated country; quantities are those printed in the reports.</li>
+          <li>Every fact can be wrong. Verify through the link before any use.</li>
+          <li>Cite as "open source news article", never as WCO data.</li>
+        </ul>
+        <h4>Contact</h4>
+        <p>Remarks, missing sources and corrections: through the Enforcement e-CENcomm platform, CEN Programme, Enforcement Policy Unit.</p>
+      </div>
+      <div class="tile s12 help" lang="fr" data-help="fr" hidden>
+        <h3>Comment utiliser ce site</h3>
+        <h4>Ce que c'est</h4>
+        <p>Une veille publique des saisies et de l'actualité de la lutte contre la fraude e-commerce, construite uniquement à partir de sources ouvertes : communiqués des douanes et des polices, organisations internationales, médias. Les faits sont extraits automatiquement par des règles, sans validation humaine. Le site est reconstruit chaque nuit. C'est un produit de démonstration du Programme CEN de l'OMD ; il ne contient aucun chiffre officiel de l'OMD.</p>
+        <h4>Les pages</h4>
+        <ul>
+          <li><b>Veille e-commerce</b> : la page d'accueil. Les éléments à la une choisis par les éditeurs, puis les dernières actualités de la lutte contre la fraude e-commerce (opérations, réglementation, rapports, tendances, cas de saisie) et les derniers cas de saisie e-commerce. Filtres par type, source et langue.</li>
+          <li><b>Saisies e-commerce</b> : les cas portant au moins un signal e-commerce, avec compteurs, évolution par semaine, marchandise, pays, transport, canaux nommés, et les derniers cas.</li>
+          <li><b>Toutes les saisies</b> : tous les cas publiés, quelle que soit la marchandise, pour le contexte. La part du e-commerce se lit par rapport à cet ensemble.</li>
+          <li><b>Veille du jour</b> : tous les cas, du plus récent au plus ancien, une carte par cas avec le lien vers l'article d'origine.</li>
+          <li><b>30 jours en mouvement</b> : un rejeu animé des 30 derniers jours. Appuyer sur Lecture.</li>
+          <li><b>Interroger les données</b> : des questions en langage courant sur les cas chargés dans la page.</li>
+        </ul>
+        <h4>Le score e-commerce</h4>
+        <p>Chaque cas reçoit 0 à 3 points, un par signal trouvé dans le texte disponible : mode postal ou express (règle du Rapport sur le commerce illicite), plateforme ou marketplace en ligne nommée, vocabulaire e-commerce explicite, vente via un réseau social ou une messagerie. Un signal signifie <b>possible</b> ; deux ou plus, <b>confirmé</b>. Les raisons sont écrites sur chaque carte. Le score travaille sur des titres et de courts résumés, il est donc prudent : beaucoup de vrais cas e-commerce n'atteignent qu'un signal.</p>
+        <h4>Chercher, partager, télécharger</h4>
+        <ul>
+          <li><b>Recherche</b> : le champ en haut agit sur toutes les pages. Plusieurs mots doivent tous être présents. Accents et majuscules sont ignorés. Elle couvre titres, pays, marchandises, produits, sources, transport, dissimulation, origine et destination.</li>
+          <li><b>Partager une vue</b> : l'adresse de la page suit vos choix (page, langue, filtres, recherche). Copiez-la depuis le navigateur et envoyez-la : le destinataire ouvre exactement la même vue.</li>
+          <li><b>Télécharger</b> : "Télécharger la sélection" produit un tableur des cas ou des actualités affichés, avec leurs liens.</li>
+          <li><b>Réinitialiser les filtres</b> efface tous les filtres et la recherche.</li>
+        </ul>
+        <h4>Classification</h4>
+        <p>Les marchandises suivent la nomenclature CEN. Les drogues suivent la feuille DrugsData du CEN : catégorie (Cannabis, Cocaïne, Opioïdes et opiacés, Substances psychotropes, Nouvelles substances psychoactives, Khat) et, quand il est connu, le niveau 1 (Captagon, Fentanyl, MDMA...). Les pays suivent la liste de l'OMD.</p>
+        <h4>Limites</h4>
+        <ul>
+          <li>Les chiffres sont des articles de presse, pas des statistiques de saisies : une même saisie peut être rapportée plusieurs fois, et les grosses saisies sont surreprésentées dans la presse.</li>
+          <li>Environ un cas sur cinq n'a pas de pays indiqué ; les quantités sont celles imprimées dans les articles.</li>
+          <li>Tout fait peut être erroné. Vérifier via le lien avant tout usage.</li>
+          <li>Citer comme « open source news article », jamais comme donnée de l'OMD.</li>
+        </ul>
+        <h4>Contact</h4>
+        <p>Remarques, sources manquantes et corrections : via la plateforme Enforcement e-CENcomm, Programme CEN, Unité des politiques de lutte contre la fraude.</p>
+      </div>
+      <div class="tile s12 help" lang="es" data-help="es" hidden>
+        <h3>Cómo usar este sitio</h3>
+        <h4>Qué es</h4>
+        <p>Una vigilancia pública de incautaciones y de noticias sobre el control del e-commerce, construida únicamente a partir de fuentes abiertas: comunicados de aduanas y policía, organizaciones internacionales y medios. Los hechos se extraen automáticamente mediante reglas, sin validación humana. El sitio se reconstruye cada noche. Es un producto de demostración del Programa CEN de la OMA; no contiene cifras oficiales de la OMA.</p>
+        <h4>Las páginas</h4>
+        <ul>
+          <li><b>Vigilancia e-commerce</b>: la página de inicio. Destacados elegidos por los editores, luego las últimas noticias sobre el control del e-commerce (operaciones, regulación, informes, tendencias, casos de incautación) y los últimos casos e-commerce. Filtros por tipo, fuente e idioma.</li>
+          <li><b>Incautaciones e-commerce</b>: los casos con al menos una señal e-commerce, con contadores, evolución por semana, mercancía, país, transporte, canales mencionados y últimos casos.</li>
+          <li><b>Todas las incautaciones</b>: todos los casos publicados, sea cual sea la mercancía, como contexto. La proporción de e-commerce se lee respecto a este conjunto.</li>
+          <li><b>Vigilancia diaria</b>: todos los casos, del más reciente al más antiguo, una tarjeta por caso con el enlace al artículo original.</li>
+          <li><b>30 días en movimiento</b>: una repetición animada de los últimos 30 días. Pulse Reproducir.</li>
+          <li><b>Preguntar a los datos</b>: preguntas en lenguaje corriente sobre los casos cargados en la página.</li>
+        </ul>
+        <h4>La puntuación e-commerce</h4>
+        <p>Cada caso recibe de 0 a 3 puntos, uno por señal encontrada en el texto disponible: modo postal o exprés (regla del Informe sobre comercio ilícito), plataforma o marketplace en línea mencionado, vocabulario e-commerce explícito, venta a través de una red social o mensajería. Una señal significa <b>posible</b>; dos o más, <b>confirmado</b>. Las razones figuran en cada tarjeta. La puntuación trabaja con títulos y resúmenes breves, por lo que es prudente: muchos casos e-commerce reales solo alcanzan una señal.</p>
+        <h4>Buscar, compartir, descargar</h4>
+        <ul>
+          <li><b>Búsqueda</b>: el campo superior actúa en todas las páginas. Varias palabras deben estar todas presentes. Acentos y mayúsculas no importan. Cubre títulos, países, mercancías, productos, fuentes, transporte, ocultación, origen y destino.</li>
+          <li><b>Compartir una vista</b>: la dirección de la página sigue sus elecciones (página, idioma, filtros, búsqueda). Cópiela del navegador y envíela: el destinatario abre exactamente la misma vista.</li>
+          <li><b>Descargar</b>: "Descargar la selección" produce una hoja de cálculo con los casos o noticias mostrados, con sus enlaces.</li>
+          <li><b>Restablecer filtros</b> borra todos los filtros y la búsqueda.</li>
+        </ul>
+        <h4>Clasificación</h4>
+        <p>Las mercancías siguen la nomenclatura CEN. Las drogas siguen la hoja DrugsData del CEN: categoría (Cannabis, Cocaína, Opioides y opiáceos, Sustancias psicotrópicas, Nuevas sustancias psicoactivas, Khat) y, cuando se conoce, el nivel 1 (Captagón, Fentanilo, MDMA...). Los países siguen la lista de la OMA.</p>
+        <h4>Límites</h4>
+        <ul>
+          <li>Las cifras son artículos de prensa, no estadísticas de incautaciones: una misma incautación puede aparecer varias veces, y las grandes incautaciones están sobrerrepresentadas en la prensa.</li>
+          <li>Alrededor de uno de cada cinco casos no indica país; las cantidades son las publicadas en los artículos.</li>
+          <li>Cualquier hecho puede ser erróneo. Verificar mediante el enlace antes de cualquier uso.</li>
+          <li>Citar como "open source news article", nunca como dato de la OMA.</li>
+        </ul>
+        <h4>Contacto</h4>
+        <p>Observaciones, fuentes que faltan y correcciones: a través de la plataforma Enforcement e-CENcomm, Programa CEN, Unidad de Políticas de Control.</p>
+      </div>
+    </section>
+
     <section class="page" id="p-ask" hidden>
       <div class="tile s12 chat"><h3 data-i="t_ask">Ask the data</h3><div class="sub" data-i="t_ask_sub">prototype: answers are computed from the cases loaded on this page; the production version would let a language model read the same table and answer in natural language</div>
         <div class="sugg" id="sugg"></div>
@@ -189,9 +296,9 @@ select,input{font:400 .88rem var(--font);color:var(--ink);background:var(--panel
 const $=id=>document.getElementById(id);
 const ALL=JSON.parse($("data").textContent).sort((a,b)=>a.d<b.d?1:-1);
 const ASOF=ALL[0].d;
-const I18N={en:{},es:{title:"Vigilancia de incautaciones en fuentes abiertas",unit:"Organización Mundial de Aduanas · Unidad de Políticas de Control · Programa CEN",badge:"Prototipo · noticias de fuentes abiertas, no son datos oficiales de la OMA",nav_title:"Vigilancia de incautaciones",p_watch2:"Vigilancia e-commerce",t_w2:"Vigilancia e-commerce",t_w2_sub:"lo que dice la web abierta sobre el control del e-commerce: informes, regulación, operaciones, tendencias y casos de incautación, recopilados cada noche",f_ntype:"Tipo",all_m:"Todos",all_f:"Todas",nt_op:"Operación",nt_reg:"Regulación",nt_rep:"Informe",nt_sz:"Incautación",nt_tr:"Tendencia",f_nnat:"Fuente",nn_off:"Oficial",nn_int:"Organización internacional",nn_med:"Medios",f_nlang:"Idioma",t_curated:"Destacados",t_curated_sub:"selección de los editores",t_news:"Últimas noticias",t_elatest_sub:"de la vigilancia de incautaciones, una señal o más",b_more:"Ver todas las incautaciones e-commerce",b_reset:"Restablecer filtros",b_export:"Descargar la selección",ph_q:"Buscar en casos y noticias: país, mercancía, plataforma, palabra clave…",p_ecom:"Incautaciones e-commerce",p_overview:"Todas las incautaciones",t_ecom:"Incautaciones relacionadas con el e-commerce publicadas en fuentes abiertas",t_ecom_sub:"casos con al menos una señal e-commerce: modo postal o exprés, plataforma o marketplace en línea, vocabulario e-commerce explícito, venta a través de una red social",f_min:"Confianza",m1:"1 señal o más (posibles incluidos)",m2:"2 señales o más (confirmados)",ek_cases:"Casos e-commerce",ek_conf:"Confirmados (2 señales o más)",ek_share:"Proporción de todas las incautaciones publicadas",t_eweeks:"Casos e-commerce por semana",t_sig:"Señales encontradas",t_sig_sub:"un caso puede tener varias",t_chan:"Canales mencionados",t_chan_sub:"plataformas, marketplaces y aplicaciones citadas en los artículos",t_elatest:"Últimos casos e-commerce",b_emotion:"Ver los últimos 30 días en movimiento",p_watch:"Vigilancia diaria",p_motion:"30 días en movimiento",p_ask:"Preguntar a los datos",f_period:"Período",o30:"Últimos 30 días",o90:"Últimos 90 días",o365:"Últimos 12 meses",oall:"Todo",f_scope:"Alcance",s_all:"Todas las incautaciones",s_p:"E-commerce, posibles incluidos (1 señal o más)",s_e:"E-commerce confirmado (2 señales o más)",f_com:"Mercancía",f_ctry:"País de incautación",k_reports:"Casos publicados",k_e:"Casos e-commerce (1 señal o más)",k_share:"Proporción e-commerce",k_ctry:"Países",t_weeks:"Casos publicados por semana",t_com:"Casos por mercancía",t_ctry:"Casos por país de incautación",t_conv:"Medio de transporte",t_src:"Tipo de fuente",t_src_sub:"fuentes oficiales (aduanas, policía) frente a medios",t_watch:"Vigilancia diaria",t_watch_sub:"de más reciente a más antiguo · cada tarjeta enlaza al artículo original · actualizada automáticamente cada día",t_motion:"Los últimos 30 días, en movimiento",mo_kick:"Seizure Watch · informes de fuentes abiertas",k_tonnes:"Toneladas declaradas",t_where:"Dónde ocurrió",lg_new:"nuevo caso",lg_old:"antes en el período",t_perday:"Casos por día",t_race_c:"Qué se incauta",t_race_k:"Dónde se publica",b_play:"Reproducir",b_replay:"Repetir",m_note:"Las cifras son artículos de prensa, no estadísticas oficiales; una misma incautación puede aparecer varias veces. Las toneladas son las indicadas en los artículos.",t_ask:"Preguntar a los datos",t_ask_sub:"prototipo: las respuestas se calculan a partir de los casos cargados en esta página; la versión final dejaría que un modelo de lenguaje lea la misma tabla y responda en lenguaje natural",b_ask:"Preguntar",ph_ask:"Ejemplo: ¿cuántos casos e-commerce en España?"},fr:{
+const I18N={en:{},es:{title:"Vigilancia de incautaciones en fuentes abiertas",unit:"Organización Mundial de Aduanas · Unidad de Políticas de Control · Programa CEN",badge:"Prototipo · noticias de fuentes abiertas, no son datos oficiales de la OMA",nav_title:"Vigilancia de incautaciones",p_help:"Cómo usar el sitio",p_watch2:"Vigilancia e-commerce",t_w2:"Vigilancia e-commerce",t_w2_sub:"lo que dice la web abierta sobre el control del e-commerce: informes, regulación, operaciones, tendencias y casos de incautación, recopilados cada noche",f_ntype:"Tipo",all_m:"Todos",all_f:"Todas",nt_op:"Operación",nt_reg:"Regulación",nt_rep:"Informe",nt_sz:"Incautación",nt_tr:"Tendencia",f_nnat:"Fuente",nn_off:"Oficial",nn_int:"Organización internacional",nn_med:"Medios",f_nlang:"Idioma",t_curated:"Destacados",t_curated_sub:"selección de los editores",t_news:"Últimas noticias",t_elatest_sub:"de la vigilancia de incautaciones, una señal o más",b_more:"Ver todas las incautaciones e-commerce",b_reset:"Restablecer filtros",b_export:"Descargar la selección",ph_q:"Buscar en casos y noticias: país, mercancía, plataforma, palabra clave…",p_ecom:"Incautaciones e-commerce",p_overview:"Todas las incautaciones",t_ecom:"Incautaciones relacionadas con el e-commerce publicadas en fuentes abiertas",t_ecom_sub:"casos con al menos una señal e-commerce: modo postal o exprés, plataforma o marketplace en línea, vocabulario e-commerce explícito, venta a través de una red social",f_min:"Confianza",m1:"1 señal o más (posibles incluidos)",m2:"2 señales o más (confirmados)",ek_cases:"Casos e-commerce",ek_conf:"Confirmados (2 señales o más)",ek_share:"Proporción de todas las incautaciones publicadas",t_eweeks:"Casos e-commerce por semana",t_sig:"Señales encontradas",t_sig_sub:"un caso puede tener varias",t_chan:"Canales mencionados",t_chan_sub:"plataformas, marketplaces y aplicaciones citadas en los artículos",t_elatest:"Últimos casos e-commerce",b_emotion:"Ver los últimos 30 días en movimiento",p_watch:"Vigilancia diaria",p_motion:"30 días en movimiento",p_ask:"Preguntar a los datos",f_period:"Período",o30:"Últimos 30 días",o90:"Últimos 90 días",o365:"Últimos 12 meses",oall:"Todo",f_scope:"Alcance",s_all:"Todas las incautaciones",s_p:"E-commerce, posibles incluidos (1 señal o más)",s_e:"E-commerce confirmado (2 señales o más)",f_com:"Mercancía",f_ctry:"País de incautación",k_reports:"Casos publicados",k_e:"Casos e-commerce (1 señal o más)",k_share:"Proporción e-commerce",k_ctry:"Países",t_weeks:"Casos publicados por semana",t_com:"Casos por mercancía",t_ctry:"Casos por país de incautación",t_conv:"Medio de transporte",t_src:"Tipo de fuente",t_src_sub:"fuentes oficiales (aduanas, policía) frente a medios",t_watch:"Vigilancia diaria",t_watch_sub:"de más reciente a más antiguo · cada tarjeta enlaza al artículo original · actualizada automáticamente cada día",t_motion:"Los últimos 30 días, en movimiento",mo_kick:"Seizure Watch · informes de fuentes abiertas",k_tonnes:"Toneladas declaradas",t_where:"Dónde ocurrió",lg_new:"nuevo caso",lg_old:"antes en el período",t_perday:"Casos por día",t_race_c:"Qué se incauta",t_race_k:"Dónde se publica",b_play:"Reproducir",b_replay:"Repetir",m_note:"Las cifras son artículos de prensa, no estadísticas oficiales; una misma incautación puede aparecer varias veces. Las toneladas son las indicadas en los artículos.",t_ask:"Preguntar a los datos",t_ask_sub:"prototipo: las respuestas se calculan a partir de los casos cargados en esta página; la versión final dejaría que un modelo de lenguaje lea la misma tabla y responda en lenguaje natural",b_ask:"Preguntar",ph_ask:"Ejemplo: ¿cuántos casos e-commerce en España?"},fr:{
 title:"Veille des saisies en sources ouvertes",unit:"Organisation mondiale des douanes · Unité des politiques de lutte contre la fraude · Programme CEN",badge:"Prototype · articles en sources ouvertes, données non officielles de l'OMD",
-nav_title:"Veille des saisies",p_watch2:"Veille e-commerce",t_w2:"Veille e-commerce",t_w2_sub:"ce que le web ouvert dit de la lutte contre la fraude e-commerce : rapports, réglementation, opérations, tendances et cas de saisie, collectés chaque nuit",f_ntype:"Type",all_m:"Tous",all_f:"Toutes",nt_op:"Opération",nt_reg:"Réglementation",nt_rep:"Rapport",nt_sz:"Saisie",nt_tr:"Tendance",f_nnat:"Source",nn_off:"Officielle",nn_int:"Organisation internationale",nn_med:"Médias",f_nlang:"Langue",t_curated:"À la une",t_curated_sub:"sélection des éditeurs",t_news:"Dernières actualités",t_elatest_sub:"issus de la veille des saisies, un signal ou plus",b_more:"Voir toutes les saisies e-commerce",b_reset:"Réinitialiser les filtres",b_export:"Télécharger la sélection",ph_q:"Rechercher dans les cas et les actualités : pays, marchandise, plateforme, mot-clé…",p_ecom:"Saisies e-commerce",p_overview:"Toutes les saisies",t_ecom:"Saisies liées au e-commerce publiées en sources ouvertes",t_ecom_sub:"cas portant au moins un signal e-commerce : mode postal ou express, plateforme ou marketplace en ligne, vocabulaire e-commerce explicite, vente via un réseau social",f_min:"Confiance",m1:"1 signal ou plus (possibles compris)",m2:"2 signaux ou plus (confirmés)",ek_cases:"Cas e-commerce",ek_conf:"Confirmés (2 signaux ou plus)",ek_share:"Part de toutes les saisies publiées",t_eweeks:"Cas e-commerce par semaine",t_sig:"Signaux trouvés",t_sig_sub:"un cas peut en porter plusieurs",t_chan:"Canaux nommés",t_chan_sub:"plateformes, marketplaces et applications citées dans les articles",t_elatest:"Derniers cas e-commerce",b_emotion:"Voir les 30 derniers jours en mouvement",p_watch:"Veille du jour",p_motion:"30 jours en mouvement",p_ask:"Interroger les données",
+nav_title:"Veille des saisies",p_help:"Mode d'emploi",p_watch2:"Veille e-commerce",t_w2:"Veille e-commerce",t_w2_sub:"ce que le web ouvert dit de la lutte contre la fraude e-commerce : rapports, réglementation, opérations, tendances et cas de saisie, collectés chaque nuit",f_ntype:"Type",all_m:"Tous",all_f:"Toutes",nt_op:"Opération",nt_reg:"Réglementation",nt_rep:"Rapport",nt_sz:"Saisie",nt_tr:"Tendance",f_nnat:"Source",nn_off:"Officielle",nn_int:"Organisation internationale",nn_med:"Médias",f_nlang:"Langue",t_curated:"À la une",t_curated_sub:"sélection des éditeurs",t_news:"Dernières actualités",t_elatest_sub:"issus de la veille des saisies, un signal ou plus",b_more:"Voir toutes les saisies e-commerce",b_reset:"Réinitialiser les filtres",b_export:"Télécharger la sélection",ph_q:"Rechercher dans les cas et les actualités : pays, marchandise, plateforme, mot-clé…",p_ecom:"Saisies e-commerce",p_overview:"Toutes les saisies",t_ecom:"Saisies liées au e-commerce publiées en sources ouvertes",t_ecom_sub:"cas portant au moins un signal e-commerce : mode postal ou express, plateforme ou marketplace en ligne, vocabulaire e-commerce explicite, vente via un réseau social",f_min:"Confiance",m1:"1 signal ou plus (possibles compris)",m2:"2 signaux ou plus (confirmés)",ek_cases:"Cas e-commerce",ek_conf:"Confirmés (2 signaux ou plus)",ek_share:"Part de toutes les saisies publiées",t_eweeks:"Cas e-commerce par semaine",t_sig:"Signaux trouvés",t_sig_sub:"un cas peut en porter plusieurs",t_chan:"Canaux nommés",t_chan_sub:"plateformes, marketplaces et applications citées dans les articles",t_elatest:"Derniers cas e-commerce",b_emotion:"Voir les 30 derniers jours en mouvement",p_watch:"Veille du jour",p_motion:"30 jours en mouvement",p_ask:"Interroger les données",
 f_period:"Période",o30:"30 derniers jours",o90:"90 derniers jours",o365:"12 derniers mois",oall:"Tout",f_scope:"Périmètre",s_all:"Toutes les saisies",s_p:"E-commerce, possibles compris (1 signal ou plus)",s_e:"E-commerce confirmé (2 signaux ou plus)",f_com:"Marchandise",f_ctry:"Pays de saisie",
 k_reports:"Cas publiés",k_e:"Cas e-commerce (1 signal ou plus)",k_share:"Part e-commerce",k_ctry:"Pays",t_weeks:"Cas publiés par semaine",t_com:"Cas par marchandise",t_ctry:"Cas par pays de saisie",t_conv:"Moyen de transport",t_src:"Type de source",t_src_sub:"sources officielles (douanes, police) contre médias",
 t_watch:"Veille du jour",t_watch_sub:"du plus récent au plus ancien · chaque carte renvoie à l'article d'origine · actualisée automatiquement chaque jour",
@@ -340,7 +447,8 @@ $("n-feed").innerHTML=rows.slice(0,80).map(ncard).join("");
 feed(ALL.filter(e=>(e.es||0)>=1&&caseHit(e,toks)),"n-cases",8)}
 ["n-type","n-nat","n-lang"].forEach(i=>$(i).addEventListener("change",()=>{if(page==="watch2")watch2()}));
 $("n-more").addEventListener("click",()=>document.querySelector('.nav>button[data-p="ecom"]').click());
-function render(){writeState();const v=view();if(page==="watch2")watch2();else if(page==="ecom")ecom();else if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
+function help(){document.querySelectorAll("[data-help]").forEach(d=>d.hidden=d.dataset.help!==LANG)}
+function render(){writeState();const v=view();if(page==="help")help();else if(page==="watch2")watch2();else if(page==="ecom")ecom();else if(page==="overview")overview(v);else if(page==="watch")feed(v);else if(page==="motion")motionEnter();}
 document.querySelectorAll(".nav>button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".nav>button").forEach(x=>x.toggleAttribute("aria-current",false));b.setAttribute("aria-current","page");document.querySelectorAll(".page").forEach(s=>s.hidden=s.id!=="p-"+page);$("filters").style.display=page==="overview"||page==="watch"||page==="ecom"?"":"none";$("f-scope").closest("label").style.display=page==="ecom"?"none":"";render();window.scrollTo({top:0})}));
 ["f-per","f-scope","f-com","f-ctry"].forEach(i=>$(i).addEventListener("change",render));
 $("q").addEventListener("input",()=>{clearTimeout(window.__q);window.__q=setTimeout(render,250)});$("qform").addEventListener("submit",e=>{e.preventDefault();render()});$("q-clear").addEventListener("click",()=>{$("q").value="";render()});
