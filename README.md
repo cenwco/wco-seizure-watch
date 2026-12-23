@@ -1,4 +1,4 @@
-# WCO Seizure Watch
+# Seizure Watch
 
 Site public de veille des saisies en sources ouvertes, lié depuis la plateforme Enforcement e-CENcomm.
 Mis à jour chaque jour par une action GitHub, sans intervention humaine et sans API payante.
@@ -26,7 +26,7 @@ Mis à jour chaque jour par une action GitHub, sans intervention humaine et sans
 
 ## Règles
 
-- Les données sont des articles de presse et communiqués publics : bandeau « not official WCO data » obligatoire.
+- Les données sont des articles de presse et communiqués publics : bandeau « not official statistics » obligatoire.
 - Aucune donnée CEN n'entre dans ce dépôt.
 - Citer les cas comme « open-source news article ».
 - Adapté de l'outil Seizure Watch de G. Retief (github.com/glretief-ux/Seizure-watch-), avec son accord.
