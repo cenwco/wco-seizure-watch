@@ -44,11 +44,11 @@ SEIZE = re.compile(
     r"जब्त|बरामद|तस्करी|"                                                                                  # hi
     r"bắt giữ|thu giữ|buôn lậu", re.I)
 NOT_SEIZE = re.compile(r"epilep|seizure\s+disorder|febrile\s+seizure|seize[sd]?\s+the\s+(?:day|moment|opportunity|chance|initiative|control)|"
-                       r"seized\s+power|seizes?\s+control|\bcoup\b|cardiac|stroke", re.I)
+                       r"seized\s+power|seizes?\s+control|\bcoup\b|cardiac|stroke|seiz\w*\s+(?:of\s+)?(?:lands?|property|properties|assets|homes?|bank\s+accounts?|crypto)|asset\s+seizure|foreclos", re.I)
 
 # ---------------------------------------------------------------- 2. pays
 ALIASES = {  # formes courantes qui ne figurent pas telles quelles dans la liste officielle
-    "United States": r"\bu\.?s\.?a?\b|united\s+states|\bamerican?\b|estados\s+unidos|[eé]tats-?unis|\bcbp\b|\bdea\b|\bhsi\b|\bice\b\s+(?:agents?|officers?)|border\s+patrol|homeland\s+security|texas|california|florida|arizona|new\s+york|puerto\s+rico",
+    "United States": r"\bu\.?s\.?a?\b|united\s+states|\bamerican?\b|estados\s+unidos|[eé]tats-?unis|\bcbp\b|\bdea\b|\bhsi\b|\bice\b\s+(?:agents?|officers?)|border\s+patrol|homeland\s+security|texas|california|florida|arizona|new\s+york|puerto\s+rico|alabama|alaska|arkansas|colorado|connecticut|delaware|\\bgeorgia\\s+(?:state|bureau|sheriff)|hawaii|idaho|illinois|indiana\\b|\\biowa\\b|kansas|kentucky|louisiana|\\bmaine\\b|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new\\s+hampshire|new\\s+jersey|new\\s+mexico|north\\s+carolina|north\\s+dakota|\\bohio\\b|oklahoma|oregon|pennsylvania|rhode\\s+island|south\\s+carolina|south\\s+dakota|tennessee|\\butah\\b|vermont|virginia|washington\\s+state|west\\s+virginia|wisconsin|wyoming|sheriff'?s?\\s+office|state\\s+troopers?|\\bu\\.?s\\.?\\s+(?:customs|border|attorney|marshals)|homeland\\s+security\\s+investigations|\\bnypd\\b|\\blapd\\b",
     "United Kingdom": r"\bu\.?k\.?\b|united\s+kingdom|\bbritain|\bbritish\b|\bengland|\bscotland|\bwales\b|northern\s+ireland|\bhmrc\b|\bnca\b|border\s+force|royaume-?uni|reino\s+unido|heathrow|dover|felixstowe",
     "India": r"\bindia|\bindian\b|\bdri\b|\bncb\b|\bcbic\b|\bbsf\b|mumbai|delhi|chennai|kolkata|hyderabad|bengaluru|bangalore|nhava\s+sheva|gujarat|kerala|assam|manipur|mizoram",
     "Nigeria": r"\bnigeria|\bndlea\b|\blagos\b|\btin\s+can\b|\bapapa\b|\bkano\b|\babuja\b",
@@ -72,7 +72,7 @@ ALIASES = {  # formes courantes qui ne figurent pas telles quelles dans la liste
     "Viet Nam": r"\bviet\s*nam|vietnam|\bvietnamese|hải\s+quan|hà\s+nội|hanoi|ho\s+chi\s+minh|hải\s+phòng|haiphong|đà\s+nẵng",
     "Philippines": r"philippin|\bpdea\b|\bpnp\b|\bmanila|\bcebu\b|\bdavao\b|\bmindanao|\bluzon\b|\bncr\b|\bboc\b",
     "Thailand": r"\bthailand|\bthai\b|bangkok|chiang\s+rai|chiang\s+mai|\bonc?b\b|phuket",
-    "Malaysia": r"\bmalaysia|\bmalaysian|kuala\s+lumpur|\bklia\b|\bjohor|\bsabah|\bsarawak|\bpenang|\bselangor|port\s+klang",
+    "Malaysia": r"\bmalaysia|\bmalaysian|kuala\s+lumpur|\bklia\b|\bjohor|\bsarawak|\bpenang|\bselangor|port\s+klang",
     "Indonesia": r"\bindonesia|\bbea\s+cukai|\bbnn\b|jakarta|\bbali\b|surabaya|\bmedan\b|\bbatam\b|\briau\b",
     "Singapore": r"\bsingapore|\bsingapura|\bcnb\b",
     "Pakistan": r"\bpakistan|\bpakistani|\banf\b|karachi|lahore|peshawar|islamabad|balochistan|baluchistan|quetta|gwadar|\bkhyber|torkham|chaman",
@@ -110,7 +110,7 @@ ALIASES = {  # formes courantes qui ne figurent pas telles quelles dans la liste
     "Angola": r"\bangola|luanda",
     "Zambia": r"\bzambia|lusaka",
     "Zimbabwe": r"\bzimbabwe|harare",
-    "Australia": r"\baustralia|\baustralian|\babf\b|\bafp\b|sydney|melbourne|brisbane|\bperth\b|adelaide|queensland|new\s+south\s+wales|\bnsw\b|victoria\s+police",
+    "Australia": r"\baustralia|\baustralian|\babf\b|australian\s+federal\s+police|sydney|melbourne|brisbane|\bperth\b|adelaide|queensland|new\s+south\s+wales|\bnsw\b|victoria\s+police",
     "New Zealand": r"new\s+zealand|\bkiwi\b|auckland|wellington|christchurch",
     "Canada": r"\bcanada|\bcanadian|\bcbsa\b|\brcmp\b|\bgrc\b|toronto|vancouver|montr[eé]al|ontario|qu[eé]bec|alberta|british\s+columbia|\bb\.c\.\b",
     "Argentina": r"\bargentin|\bafip\b|\barca\b|gendarmer[ií]a|buenos\s+aires|rosario|\bmisiones\b|\bsalta\b|\bjujuy",
@@ -168,6 +168,45 @@ ALIASES = {  # formes courantes qui ne figurent pas telles quelles dans la liste
     "Fiji": r"\bfiji\b",
     "Papua New Guinea": r"papua\s+new\s+guinea|\bpng\b|port\s+moresby",
 }
+
+# Noms de pays dans les écritures non latines des éditions collectées (arabe, hindi, russe, turc, chinois,
+# vietnamien) : complètent le glossaire, qui ne couvre que EN / FR / ES.
+EXTRA_NAMES = {
+    "Egypt": r"مصر|المصري|الشرقية|الجيزة|القاهرة|الإسكندرية|الاسكندرية|أسوان|اسوان|المنيا|سوهاج|قنا\\b|الدقهلية|الغربية|المنوفية|البحيرة|كفر الشيخ|دمياط|بورسعيد|الإسماعيلية|الاسماعيلية|السويس|مطروح|الفيوم|بني سويف|أسيوط|اسيوط|الأقصر|الاقصر|ميناء سفاجا|نويبع|مكافحة المخدرات المصرية", "Saudi Arabia": r"السعودي|Suudi|Ả Rập Xê Út|沙特|جدة|الرياض|الدمام|جازان|نجران|تبوك|الطائف|المدينة المنورة|مكة المكرمة|حائل|القصيم|عسير|ميناء جدة|منفذ الحديثة|منفذ البطحاء|الزكاة والضريبة والجمارك|هيئة الزكاة", "United Arab Emirates": r"الإمارات|الامارات|دبي|BAE\b|Dubai|Dubai|अमीरात|दुबई|阿联酋|迪拜|ОАЭ|Дуба[йя]",
+    "Kuwait": r"الكويت|Kuveyt|科威特", "Qatar": r"قطر|Katar|卡塔尔", "Oman": r"سلطنة عمان|Umman|阿曼", "Bahrain": r"البحرين|Bahreyn|巴林", "Jordan": r"الأردن|الاردن|Ürdün|约旦",
+    "Lebanon": r"لبنان|Lübnan|黎巴嫩|Ливан", "Syria": r"سوريا|سورية|Suriye|叙利亚|Сири[яи]", "Iraq": r"العراق|Irak\b|伊拉克|Ирак", "Yemen": r"اليمن|Yemen|也门|Йемен",
+    "Libya": r"ليبيا|Libya|利比亚|Ливи", "Tunisia": r"تونس|Tunus|突尼斯|Тунис", "Algeria": r"الجزائر|Cezayir|阿尔及利亚|Алжир", "Morocco": r"المغرب|Fas\b|摩洛哥|Марокко",
+    "Sudan": r"السودان|Sudan|苏丹|Судан", "Somalia": r"الصومال|Somali|索马里", "Mauritania": r"موريتانيا", "Palestine": r"فلسطين|غزة|Filistin|巴勒斯坦",
+    "France": r"فرنسا|Fransa|फ्रांस|法国|Франци|Pháp\b", "Spain": r"إسبانيا|اسبانيا|İspanya|स्पेन|西班牙|Испани|Tây Ban Nha", "Italy": r"إيطاليا|ايطاليا|İtalya|इटली|意大利|Итали|Ý\b",
+    "Germany": r"ألمانيا|المانيا|Almanya|जर्मनी|德国|Германи|Đức\b", "Belgium": r"بلجيكا|Belçika|बेल्जियम|比利时|Бельги|Bỉ\b", "Netherlands": r"هولندا|Hollanda|नीदरलैंड|荷兰|Нидерланд|Голланди|Hà Lan",
+    "United Kingdom": r"بريطانيا|المملكة المتحدة|İngiltere|Birleşik Krallık|ब्रिटेन|英国|Великобритани|Британи|Anh\b", "United States": r"أمريكا|الولايات المتحدة|ABD\b|Amerika|अमेरिका|美国|США|Америк|Mỹ\b|Hoa Kỳ",
+    "Türkiye": r"تركيا|तुर्की|土耳其|Турци|Thổ Nhĩ Kỳ", "Greece": r"اليونان|Yunanistan|希腊|Греци", "Bulgaria": r"بلغاريا|Bulgaristan|保加利亚|Болгари", "Georgia": r"Gürcistan|格鲁吉亚|Грузи",
+    "Russian Federation": r"روسيا|Rusya|रूस|俄罗斯|Nga\b", "Ukraine": r"أوكرانيا|Ukrayna|यूक्रेन|乌克兰|Украин", "Kazakhstan": r"Казахстан|казахстан|Kazakistan|哈萨克斯坦|Астан|Алмат", "Uzbekistan": r"Узбекистан|Özbekistan|乌兹别克斯坦|Ташкент",
+    "Kyrgyzstan": r"Кыргызстан|Киргизи|Kırgızistan|吉尔吉斯斯坦|Бишкек", "Tajikistan": r"Таджикистан|Tacikistan|塔吉克斯坦|Душанбе", "Belarus": r"Беларус|Белорусси|Belarus|白俄罗斯|Минск", "Moldova": r"Молдов|Moldova|摩尔多瓦",
+    "Azerbaijan": r"Азербайджан|Azerbaycan|阿塞拜疆|Баку", "Armenia": r"Армени|Ermenistan|亚美尼亚|Ереван", "Iran": r"إيران|ايران|İran|ईरान|伊朗|Иран", "Afghanistan": r"أفغانستان|افغانستان|Afganistan|अफगानिस्तान|阿富汗|Афганистан",
+    "Pakistan": r"باكستان|पाकिस्तान|巴基斯坦|Пакистан", "India": r"الهند|Hindistan|भारत|印度|Инди[яи]|Ấn Độ", "Bangladesh": r"بنغلاديش|बांग्लादेश|孟加拉", "Nepal": r"नेपाल|尼泊尔|Непал", "Sri Lanka": r"سريلانكا|श्रीलंका|斯里兰卡|Шри-Ланк",
+    "Myanmar": r"म्यांमार|缅甸|Мьянм|Myanmar", "China": r"الصين|Çin\b|चीन|Кита[йя]|Trung Quốc", "Hong Kong, China": r"هونغ كونغ|香港|Гонконг|Hồng Kông", "Macau, China": r"澳门|Макао|Ma Cao", "Taiwan": r"台湾|臺灣|Тайван|Đài Loan",
+    "Japan": r"اليابان|Japonya|जापान|日本|Япони|Nhật Bản", "Korea (Republic of)": r"كوريا الجنوبية|Güney Kore|दक्षिण कोरिया|韩国|Коре[яи]|Hàn Quốc", "Viet Nam": r"فيتنام|越南|Вьетнам|Việt Nam|Vietnam",
+    "Thailand": r"تايلاند|Tayland|थाईलैंड|泰国|Таиланд|Thái Lan", "Malaysia": r"ماليزيا|Malezya|मलेशिया|马来西亚|Малайзи|Malaysia", "Singapore": r"سنغافورة|Singapur|सिंगापुर|新加坡|Сингапур|Singapore", "Indonesia": r"إندونيسيا|Endonezya|इंडोनेशिया|印尼|印度尼西亚|Индонези",
+    "Philippines": r"الفلبين|Filipinler|फिलीपींस|菲律宾|Филиппин|Philippines", "Cambodia": r"كمبوديا|Kamboçya|कंबोडिया|柬埔寨|Камбодж|Campuchia", "Lao PDR": r"لاوس|Laos|लाओस|老挝|Лаос|Lào\b", "Mongolia": r"蒙古|Монголи",
+    "Australia": r"أستراليا|استراليا|Avustralya|ऑस्ट्रेलिया|澳大利亚|Австрали|Úc\b", "New Zealand": r"نيوزيلندا|新西兰|Новая Зеланди", "Canada": r"كندا|Kanada|कनाडा|加拿大|Канад",
+    "Mexico": r"المكسيك|Meksika|मेक्सिको|墨西哥|Мексик", "Brazil": r"البرازيل|Brezilya|ब्राजील|巴西|Бразили", "Colombia": r"كولومبيا|Kolombiya|कोलंबिया|哥伦比亚|Колумби", "Peru": r"بيرو|秘鲁|Перу", "Ecuador": r"الإكوادور|Ekvador|厄瓜多尔|Эквадор",
+    "Argentina": r"الأرجنتين|Arjantin|阿根廷|Аргентин", "Chile": r"تشيلي|Şili|智利|Чили", "Venezuela": r"فنزويلا|委内瑞拉|Венесуэл", "Bolivia": r"بوليفيا|玻利维亚|Боливи", "Panama": r"بنما|巴拿马|Панам", "Dominican Republic": r"الدومينيكان|多米尼加",
+    "Nigeria": r"نيجيريا|Nijerya|नाइजीरिया|尼日利亚|Нигери", "Kenya": r"كينيا|肯尼亚|Кени", "South Africa": r"جنوب أفريقيا|جنوب افريقيا|Güney Afrika|दक्षिण अफ्रीका|南非|ЮАР|Южная Африк", "Ethiopia": r"إثيوبيا|اثيوبيا|Etiyopya|埃塞俄比亚|Эфиопи",
+    "Ghana": r"غانا|加纳|Ган[аы]\b", "Senegal": r"السنغال|塞内加尔|Сенегал", "Tanzania": r"تنزانيا|坦桑尼亚|Танзани", "Uganda": r"أوغندا|乌干达|Уганд", "Mozambique": r"موزمبيق|莫桑比克|Мозамбик", "Cameroon": r"الكاميرون|喀麦隆|Камерун",
+    "Poland": r"بولندا|Polonya|波兰|Польш", "Czechia": r"التشيك|Çekya|捷克|Чехи", "Romania": r"رومانيا|Romanya|罗马尼亚|Румыни", "Serbia": r"صربيا|Sırbistan|塞尔维亚|Серби", "Hungary": r"المجر|Macaristan|匈牙利|Венгри",
+    "Austria": r"النمسا|Avusturya|奥地利|Австри", "Switzerland": r"سويسرا|İsviçre|瑞士|Швейцари", "Sweden": r"السويد|İsveç|瑞典|Швеци", "Norway": r"النرويج|Norveç|挪威|Норвеги", "Denmark": r"الدنمارك|Danimarka|丹麦|Дани[яи]\b",
+    "Finland": r"فنلندا|Finlandiya|芬兰|Финлянди", "Ireland": r"أيرلندا|İrlanda|爱尔兰|Ирланди", "Portugal": r"البرتغال|Portekiz|葡萄牙|Португали", "Albania": r"ألبانيا|Arnavutluk|阿尔巴尼亚|Албани", "Croatia": r"كرواتيا|Hırvatistan|克罗地亚|Хорвати",
+    "Israel": r"إسرائيل|اسرائيل|İsrail|以色列|Израил", "Maldives": r"المالديف|मालदीव|马尔代夫|Мальдив",
+}
+for _k, _rx in EXTRA_NAMES.items():
+    ALIASES[_k] = (ALIASES[_k] + "|" + _rx) if _k in ALIASES else _rx
+
+# Repli par domaine national du média ; .gov et .mil = États-Unis. Pas de repli pour .com, .net, .org, .info.
+TLD_COUNTRY = {"ae": "United Arab Emirates", "af": "Afghanistan", "al": "Albania", "am": "Armenia", "ao": "Angola", "ar": "Argentina", "at": "Austria", "au": "Australia", "az": "Azerbaijan", "ba": "Bosnia and Herzegovina", "bd": "Bangladesh", "be": "Belgium", "bg": "Bulgaria", "bh": "Bahrain", "bo": "Bolivia", "br": "Brazil", "by": "Belarus", "ca": "Canada", "ch": "Switzerland", "cl": "Chile", "cm": "Cameroon", "cn": "China", "co": "Colombia", "cr": "Costa Rica", "cu": "Cuba", "cy": "Cyprus", "cz": "Czechia", "de": "Germany", "dk": "Denmark", "do": "Dominican Republic", "dz": "Algeria", "ec": "Ecuador", "ee": "Estonia", "eg": "Egypt", "es": "Spain", "et": "Ethiopia", "fi": "Finland", "fr": "France", "ge": "Georgia", "gh": "Ghana", "gr": "Greece", "gt": "Guatemala", "hk": "Hong Kong, China", "hn": "Honduras", "hr": "Croatia", "hu": "Hungary", "id": "Indonesia", "ie": "Ireland", "il": "Israel", "in": "India", "iq": "Iraq", "ir": "Iran", "is": "Iceland", "it": "Italy", "jm": "Jamaica", "jo": "Jordan", "jp": "Japan", "ke": "Kenya", "kg": "Kyrgyzstan", "kh": "Cambodia", "kr": "Korea (Republic of)", "kw": "Kuwait", "kz": "Kazakhstan", "lb": "Lebanon", "lk": "Sri Lanka", "lt": "Lithuania", "lv": "Latvia", "ly": "Libya", "ma": "Morocco", "md": "Moldova", "mk": "North Macedonia", "mm": "Myanmar", "mn": "Mongolia", "mo": "Macau, China", "mt": "Malta", "mu": "Mauritius", "mv": "Maldives", "mx": "Mexico", "my": "Malaysia", "mz": "Mozambique", "ng": "Nigeria", "ni": "Nicaragua", "nl": "Netherlands", "no": "Norway", "np": "Nepal", "nz": "New Zealand", "om": "Oman", "pa": "Panama", "pe": "Peru", "ph": "Philippines", "pk": "Pakistan", "pl": "Poland", "pt": "Portugal", "py": "Paraguay", "qa": "Qatar", "ro": "Romania", "rs": "Serbia", "ru": "Russian Federation", "sa": "Saudi Arabia", "sd": "Sudan", "se": "Sweden", "sg": "Singapore", "si": "Slovenia", "sk": "Slovakia", "sn": "Senegal", "sv": "El Salvador", "sy": "Syria", "th": "Thailand", "tj": "Tajikistan", "tn": "Tunisia", "tr": "Türkiye", "tt": "Trinidad and Tobago", "tw": "Taiwan", "tz": "Tanzania", "ua": "Ukraine", "ug": "Uganda", "uk": "United Kingdom", "uy": "Uruguay", "uz": "Uzbekistan", "ve": "Venezuela", "vn": "Viet Nam", "ye": "Yemen", "za": "South Africa", "zm": "Zambia", "zw": "Zimbabwe", "gov": "United States", "mil": "United States"}
+# Repli par édition Google News, seulement pour les langues parlées dans un seul pays de la liste
+EDITION_COUNTRY = {"IN:hi": "India", "VN:vi": "Viet Nam", "TR:tr": "Türkiye", "CN:zh-Hans": "China", "HK:zh-Hant": "Hong Kong, China", "BR:pt-419": "Brazil", "PT:pt-150": "Portugal", "NL:nl": "Netherlands", "SK:sk": "Slovakia", "SE:sv": "Sweden", "DK:da": "Denmark", "NO:no": "Norway", "JP:ja": "Japan", "KR:ko": "Korea (Republic of)", "TH:th": "Thailand", "ID:id": "Indonesia", "PL:pl": "Poland", "CZ:cs": "Czechia", "HU:hu": "Hungary", "RO:ro": "Romania", "GR:el": "Greece", "IL:he": "Israel", "FI:fi": "Finland", "UA:uk": "Ukraine", "BG:bg": "Bulgaria", "RS:sr": "Serbia", "IT:it": "Italy"}
+
 AGENCY_WORDS = re.compile(r"customs|douane|aduana|alf[aâ]ndega|zoll|gümrük|海关|جمارك|таможн|police|polic[ií]a|polizei|gendarmerie|border|frontera|fronti[eè]re", re.I)
 
 
@@ -221,11 +260,14 @@ TRANSPORT = [  # ordre = priorité ; libellés = clés déjà traduites dans le 
 TRANSPORT = [(k, re.compile(p, re.I)) for k, p in TRANSPORT]
 
 NUM = r"(\d{1,3}(?:[ ,.\u202f]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?)"
-QTY = re.compile(NUM + r"\s*(kilogram(?:me)?s?|kilos?|quilos?|\bkg\b|kgs\b|tonnes?|toneladas?|\btons?\b|\bt\b|grams?|gramm?[eo]s?|\bgr\b|\bg\b|pounds?|\blbs?\b|libras?|million\s+cigarettes|cigarettes|sticks|tablets?|pills|comprim[eé]s|pastillas|pilules|pieces?|pi[eè]ces|unidades|units?|litres?|liters?|litros?)", re.I)
+ARABIC_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+QTY = re.compile(NUM + r"\s*(kilogram(?:me)?s?|kilos?|quilos?|\bkg\b|kgs\b|tonnes?|toneladas?|\btons?\b|\bt\b|grams?|gramm?[eo]s?|\bgr\b|\bg\b|pounds?|\blbs?\b|libras?|million\s+cigarettes|cigarettes|sticks|tablets?|pills|comprim[eé]s|pastillas|pilules|pieces?|pi[eè]ces|unidades|units?|litres?|liters?|litros?|كيلو\s?جرام|كيلوجرام|كيلوغرام|كيلو|كجم|كغم|كلغ|طن|جرام|غرام|किलोग्राम|किलो|क्विंटल|टन|ग्राम|кг|килограмм\w*|кило|тонн\w*|грамм\w*|公斤|千克|公吨|吨|克|キロ|トン|tấn|kilôgam)", re.I)
 TO_KG = {"kg": 1, "kgs": 1, "kilo": 1, "kilos": 1, "kilogram": 1, "kilograms": 1, "kilogramme": 1, "kilogrammes": 1, "quilo": 1, "quilos": 1,
          "t": 1000, "ton": 1000, "tons": 1000, "tonne": 1000, "tonnes": 1000, "tonelada": 1000, "toneladas": 1000,
          "g": .001, "gr": .001, "gram": .001, "grams": .001, "gramme": .001, "grammes": .001, "gramo": .001, "gramos": .001,
-         "pound": .4536, "pounds": .4536, "lb": .4536, "lbs": .4536, "libra": .4536, "libras": .4536}
+         "pound": .4536, "pounds": .4536, "lb": .4536, "lbs": .4536, "libra": .4536, "libras": .4536,
+         "كيلو جرام": 1, "كيلوجرام": 1, "كيلوغرام": 1, "كيلو": 1, "كجم": 1, "كغم": 1, "كلغ": 1, "طن": 1000, "جرام": .001, "غرام": .001,
+         "किलोग्राम": 1, "किलो": 1, "क्विंटल": 100, "टन": 1000, "ग्राम": .001, "кг": 1, "кило": 1, "公斤": 1, "千克": 1, "公吨": 1000, "吨": 1000, "克": .001, "キロ": 1, "トン": 1000, "tấn": 1000, "kilôgam": 1}
 
 
 def to_num(s):
@@ -244,8 +286,11 @@ def quantity(txt):
     """Plus grande quantité en kg trouvée dans le texte (les articles donnent souvent plusieurs chiffres),
     et à défaut la plus grande quantité en unités (comprimés, cigarettes, pièces)."""
     kg, other = None, None
-    for m in QTY.finditer(txt):
+    for m in QTY.finditer(txt.translate(ARABIC_DIGITS)):
         v, u = to_num(m[1]), m[2].lower()
+        if u.startswith("килограмм") or u.startswith("кило"): u = "кг"
+        elif u.startswith("тонн"): u = "طن"
+        elif u.startswith("грамм"): u = "جرام"
         if v is None: continue
         if u in TO_KG:
             v *= TO_KG[u]
@@ -298,7 +343,13 @@ def extract(a, kw, sig, cpats, sources, cat_label):
     src_name, src_country, nature = sources.get(dom, (a.get("source") or dom, a.get("src_country") or "", "customs" if OFFICIAL.search(dom + " " + str(a.get("source", ""))) else "media"))
     country, cf = find_country(title, summary, cpats), "text"
     if not country and src_country not in ("", "International"):
-        country, cf = src_country, "source"           # repli : pays de la source (douane nationale, média local)
+        country, cf = src_country, "source"           # repli 1 : pays de la source (douane nationale, média local connu)
+    if not country:
+        tld = dom.rsplit(".", 1)[-1] if "." in dom else ""
+        if tld in TLD_COUNTRY: country, cf = TLD_COUNTRY[tld], "domain"      # repli 2 : domaine national du média (.eg, .in, .vn ...)
+    if not country:
+        ed = str(a.get("query", "")).split(" | ")[0]
+        if ed in EDITION_COUNTRY: country, cf = EDITION_COUNTRY[ed], "edition"   # repli 3 : édition Google News à langue nationale
     cv = next((k for k, rx in TRANSPORT if rx.search(txt)), None)
     kg, other = quantity(txt)
     found = {name for name, rx in sig if rx.search(txt)}
