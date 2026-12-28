@@ -46,6 +46,12 @@ if drugs.exists():
     for _, r in pd.read_excel(drugs, sheet_name="Mapping", keep_default_na=False).iterrows():
         add(r["Label_EN"], r["Label_FR"], r["Label_ES"])
 
+# Libellés de marchandise produits par les règles d'extraction (DimCommodityKeywords.xlsx)
+keywords = pathlib.Path(SW_SHEET).parent / "DimCommodityKeywords.xlsx"
+if keywords.exists():
+    for _, r in pd.read_excel(keywords, keep_default_na=False).iterrows():
+        add(r["Label"], r.get("Label FR", ""), r.get("Label ES", ""))
+
 # Signaux e-commerce : nom technique du signal -> raison affichée (EN), et sa traduction
 sig = {}
 signals = pathlib.Path(SW_SHEET).parent / "DimEcommerceSignals.xlsx"
