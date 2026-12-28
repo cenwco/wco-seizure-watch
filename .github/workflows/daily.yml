@@ -1,10 +1,19 @@
 name: Daily seizure watch
 on:
   schedule:
-    - cron: "15 4 * * *"   # chaque nuit 04:15 UTC : nouvelles données
+    - cron: "15 4 * * *"   # chaque nuit 04:15 UTC : collecte, extraction, publication
   push:
     branches: [main]       # chaque version validée poussée sur main est déployée
-  workflow_dispatch:       # lancement manuel depuis l'onglet Actions
+  workflow_dispatch:       # lancement manuel ; avec from/to = reprise d'historique (mois par mois)
+    inputs:
+      from:
+        description: "Backfill from (YYYY-MM-DD), optional"
+        required: false
+        default: ""
+      to:
+        description: "Backfill to (YYYY-MM-DD), optional"
+        required: false
+        default: ""
 concurrency:
   group: pages
   cancel-in-progress: false
@@ -15,27 +24,34 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r scripts/requirements.txt
-      # Étape 1 : collecte des sources du registre (à activer quand collect.py est en place)
-      # - run: python scripts/collect.py sources/sources.yaml data/raw
-      # Étape 2 : extraction par règles (à activer quand extract_rules.py est en place)
-      # - run: python scripts/extract_rules.py data/raw data/processed
-      # Étape provisoire : reprise du fichier public de Seizure Watch
-      - run: python scripts/fetch_seizure_watch.py data/processed/events_latest.json
-      # Actualités e-commerce : requêtes Google News et flux institutionnels (un flux en panne est ignoré)
+      # Étape 1 : collecte des articles (Google News par édition et requête, GDELT, flux RSS du registre)
+      - name: Collect articles
+        run: |
+          if [ -n "${{ github.event.inputs.from }}" ]; then
+            python scripts/collect.py --from "${{ github.event.inputs.from }}" --to "${{ github.event.inputs.to }}" --max-requests 7000
+          else
+            python scripts/collect.py --days 3
+          fi
+      # Étape 2 : extraction par règles sur toute l'archive (rejouable à tout moment)
+      - name: Extract seizure cases
+        run: python scripts/extract_rules.py data/raw/articles.jsonl data/processed/events_latest.json
+      # Étape 3 : actualités e-commerce (un flux en panne est ignoré)
       - run: python scripts/collect_news.py data/processed/news_latest.json
+      # Étape 4 : site
       - run: python scripts/build_site.py data/processed/events_latest.json site/index.html data/processed/news_latest.json sources/curated.yaml
-      # L'archive des actualités est conservée dans le dépôt (un commit par nuit, qui ne relance pas le workflow)
-      - name: Keep the news archive
+      # L'archive des articles et les cas extraits sont conservés dans le dépôt (un commit par nuit)
+      - name: Keep the archive
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add data/processed/news_latest.json data/processed/news_archive.jsonl
-          git diff --cached --quiet || (git commit -m "data: nightly news update" && git push)
+          git add data/raw/articles.jsonl data/processed/events_latest.json data/processed/news_latest.json data/processed/news_archive.jsonl
+          git diff --cached --quiet || (git commit -m "data: nightly update" && git pull --rebase && git push)
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
   deploy:
