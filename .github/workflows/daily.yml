@@ -25,6 +25,9 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    concurrency:
+      group: seizure-watch-build   # jamais deux collectes en même temps (sinon les deux commits de données se heurtent)
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -51,7 +54,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
           git add -f data/raw/articles.jsonl data/processed/events_latest.json data/processed/news_latest.json data/processed/news_archive.jsonl
-          git diff --cached --quiet || (git commit -m "data: nightly update" && git pull --rebase --autostash && git push)
+          git diff --cached --quiet || (git commit -m "data: nightly update" && git pull --rebase --autostash -X theirs && git push)
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
   deploy:
