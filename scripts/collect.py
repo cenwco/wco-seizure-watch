@@ -75,7 +75,8 @@ def parse_rss(xml_text):
         g = lambda tag: (it.findtext(tag) or "").strip()
         src = it.find("source")
         items.append({"title": g("title"), "link": g("link"), "published": g("pubDate"),
-                      "summary": g("description"), "source": (src.text or "").strip() if src is not None else ""})
+                      "summary": g("description"), "source": (src.text or "").strip() if src is not None else "",
+                      "source_url": src.get("url", "") if src is not None else ""})   # Google News : adresse du média
     for it in root.iter("{http://www.w3.org/2005/Atom}entry"):
         g = lambda tag: (it.findtext("atom:" + tag, namespaces=ns) or "").strip()
         link = it.find("atom:link", ns)
@@ -188,6 +189,7 @@ def main():
                 rec = {"id": i, "date": to_date(it.get("published")), "title": strip_html(it["title"])[:300],
                        "summary": strip_html(it.get("summary", ""))[:600], "link": it["link"], "domain": dom,
                        "source": it.get("source") or dom, "lang": it.get("lang") or lang, "channel": channel,
+                       "source_domain": urllib.parse.urlparse(it.get("source_url", "")).netloc.lower().replace("www.", ""),
                        "query": name, "collected": dt.date.today().isoformat()}
                 new.append(rec); per_channel[channel] = per_channel.get(channel, 0) + 1
     with open(out, "a", encoding="utf-8") as f:
