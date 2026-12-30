@@ -3,7 +3,7 @@
 Chaque règle est lisible et relue dans un fichier Excel du dossier sources/ :
   - DimCommodityKeywords.xlsx : mots-clés -> marchandise CEN (et catégorie / niveau 1 pour les drogues)
   - DimEcommerceSignals.xlsx  : signaux e-commerce (score 0 à 3)
-  - Source_Registry_v2.xlsx et DimMediaOutlets.xlsx : nature et pays de la source
+  - Source_Registry.xlsx : nature et pays de la source officielle
   - WCO_Dashboard_Translations_Template.xlsx, feuille DimCountry : noms de pays EN / FR / ES
 Le pays, le transport, les quantités et les alias d'agences sont dans les tables de ce fichier,
 commentées pour être justifiables ; ils peuvent migrer vers Excel quand ils se stabilisent.
@@ -323,15 +323,12 @@ OFFICIAL = re.compile(r"customs|douane|aduana|police|polizei|policia|gendarmerie
 
 
 def load_sources():
-    """Domaine -> (nom, pays, nature) depuis le registre et la liste des médias."""
+    """Domaine -> (nom, pays, nature) depuis le registre des sources."""
     out = {}
-    R = pd.read_excel(SRC / "Source_Registry_v2.xlsx", keep_default_na=False)
+    R = pd.read_excel(SRC / "Source_Registry.xlsx", keep_default_na=False)
     for _, r in R.iterrows():
         cat = str(r["Source category"])
         out[str(r["Domain"]).lower()] = (r["Organization"] or r["Domain"], r["Country"], "customs" if cat.startswith(("Tier 1", "Tier 2")) else "media")
-    M = pd.read_excel(SRC / "DimMediaOutlets.xlsx", keep_default_na=False)
-    for _, r in M.iterrows():
-        out.setdefault(str(r["Domain"]).lower(), (r["Domain"], r["Main seizure country"], "media"))
     return out
 
 
@@ -399,7 +396,7 @@ def merge_duplicates(rows):
 
 def main(raw, out):
     kw, sig, cpats, sources = load_keywords(), load_signals(), load_countries(), load_sources()
-    c = pd.read_excel(SRC / "DimSeizureWatchDrugs.xlsx", sheet_name="CEN_categories", keep_default_na=False)
+    c = pd.read_excel(SRC / "DimDrugs.xlsx", sheet_name="CEN_categories", keep_default_na=False)
     cat_label = dict(zip(c["CEN_category"], c["Label_EN"]))      # "Psy drugs" -> "Psychotropic substances"
     rows, n_art = [], 0
     for line in open(raw, encoding="utf-8"):

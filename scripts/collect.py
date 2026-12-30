@@ -4,7 +4,7 @@ Trois canaux, tous gratuits et sans clé :
   1. Google News (flux RSS de recherche) : chaque requête de DimSeizureQueries.xlsx est lancée dans
      chaque édition de sa langue (DimGoogleEditions.xlsx). C'est le canal le plus productif.
   2. GDELT (API DOC 2.0) : requêtes du canal "gdelt" de DimSeizureQueries.xlsx, presse mondiale.
-  3. Flux RSS / Atom des sources du registre (Source_Registry_v2.xlsx, méthode "rss") et de
+  3. Flux RSS / Atom des sources du registre (Source_Registry.xlsx, méthode "rss") et de
      sources/news_feeds.yaml.
 
 Chaque article est archivé une seule fois dans data/raw/articles.jsonl (identifiant = empreinte du
@@ -131,7 +131,7 @@ def load_jobs(window_gn, gd_range, days):
     for _, q in Q[Q["Channel"] == "gdelt"].iterrows():
         jobs.append(("gdelt", f"{q['Lang']} | {q['Query'][:60]}",
                      lambda q=q: gdelt(q["Query"], q["Lang"], *gd_range, days=days), q["Lang"]))
-    R = pd.read_excel(SRC / "Source_Registry_v2.xlsx", keep_default_na=False)
+    R = pd.read_excel(SRC / "Source_Registry.xlsx", keep_default_na=False)
     for _, r in R[(R["Collection method"].str.lower() == "rss") & (R["Status"].str.lower() != "inactive")].iterrows():
         jobs.append(("rss", r["Organization"] or r["Domain"], lambda r=r: parse_rss(fetch(r["Press url"])), r["Language"] or "en"))
     feeds = SRC / "news_feeds.yaml"
