@@ -4,7 +4,7 @@ Sortie : {"map": {valeur Seizure Watch: clé CEN}, "lbl": {libellé EN: [FR, ES]
 import sys, json, pathlib, pandas as pd
 
 GLOSSARY = sys.argv[1]
-SW_SHEET = sys.argv[2]          # DimSeizureWatch.xlsx (feuille à coller dans le glossaire)
+SW_SHEET = sys.argv[2]          # DimLabels.xlsx (feuille à coller dans le glossaire)
 OUT = sys.argv[3]
 
 x = pd.ExcelFile(GLOSSARY)
@@ -39,7 +39,7 @@ for _, r in sw.iterrows():
         add(r["EN"], r["FR"], r["ES"])  # sinon elle garde son libellé propre, traduit ici
 
 # Classification CEN des drogues appliquée aux données Seizure Watch : libellés des catégories et des produits
-drugs = pathlib.Path(SW_SHEET).parent / "DimSeizureWatchDrugs.xlsx"
+drugs = pathlib.Path(SW_SHEET).parent / "DimDrugs.xlsx"
 if drugs.exists():
     for _, r in pd.read_excel(drugs, sheet_name="CEN_categories", keep_default_na=False).iterrows():
         add(r["Label_EN"], r["Label_FR"], r["Label_ES"])

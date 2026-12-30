@@ -37,7 +37,7 @@ for _r in _rows:
     if _r.get('d') and _r['d'] > _last.get(_k, ''): _last[_k] = _r['d']
     if _r.get('c'): _ctry[_k][_r['c']] += 1
     if _r.get('lang'): _lang[_k][_r['lang']] += 1
-_reg = _sheet('Source_Registry_v2.xlsx')
+_reg = _sheet('Source_Registry.xlsx')
 _off = [[_s(r.get('Organization')) or _s(r.get('Domain')), _s(r.get('Country')), _s(r.get('Org type')), _s(r.get('Source category')), _s(r.get('Domain')), _s(r.get('Press url')), _s(r.get('Language')), _s(r.get('Collection method')),
          _by_src.get(_s(r.get('Organization')).lower(), 0) + _by_dom.get(_s(r.get('Domain')).lower(), 0)] for r in _reg if _s(r.get('Status')) != 'inactive']
 _regnames = {_s(r.get('Organization')).lower() for r in _reg}
